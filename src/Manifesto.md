@@ -325,3 +325,6 @@ said to show is from memory. The rest is **recalled**.
 > *"It is the glory of God to conceal a thing: but the honour of kings is to search out a matter."*
 > — [Proverbs 25:2](https://www.biblegateway.com/passage/?search=Proverbs%2025%3A2&version=KJV)
 
+**Name the fear. Type the question. Find the cause.**
+
+Fork it, pick a node, and try to kill it.
