@@ -3,7 +3,7 @@
     <head>
         <!-- Book generated using mdBook -->
         <meta charset="UTF-8">
-        <title>Process Diary - MZB.me ... lab notebook for applying agentic BASB</title>
+        <title>Journal of Applied Curiosity - Improvement Of Applied Curiosity Discipline</title>
 
 
         <!-- Custom HTML head -->
@@ -12,21 +12,20 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="theme-color" content="#ffffff">
 
-        <link rel="icon" href="favicon.svg">
-        <link rel="shortcut icon" href="favicon.png">
-        <link rel="stylesheet" href="css/variables.css">
-        <link rel="stylesheet" href="css/general.css">
-        <link rel="stylesheet" href="css/chrome.css">
-        <link rel="stylesheet" href="css/print.css" media="print">
+        <link rel="icon" href="favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="favicon-8114d1fc.png">
+        <link rel="stylesheet" href="css/variables-8adf115d.css">
+        <link rel="stylesheet" href="css/general-e96d0476.css">
+        <link rel="stylesheet" href="css/chrome-d279d366.css">
+        <link rel="stylesheet" href="css/print-9e4910d8.css" media="print">
 
         <!-- Fonts -->
-        <link rel="stylesheet" href="FontAwesome/css/font-awesome.css">
-        <link rel="stylesheet" href="fonts/fonts.css">
+        <link rel="stylesheet" href="fonts/fonts-9644e21d.css">
 
         <!-- Highlight.js Stylesheets -->
-        <link rel="stylesheet" id="highlight-css" href="highlight.css">
-        <link rel="stylesheet" id="tomorrow-night-css" href="tomorrow-night.css">
-        <link rel="stylesheet" id="ayu-highlight-css" href="ayu-highlight.css">
+        <link rel="stylesheet" id="mdbook-highlight-css" href="highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="ayu-highlight-3fdfc3ac.css">
 
         <!-- Custom theme stylesheets -->
 
@@ -36,12 +35,24 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "searchindex-59e23366.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc.js"></script>
+        <script src="toc-69cfbfb2.js"></script>
     </head>
     <body>
-    <div id="body-container">
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
         <!-- Work around some values being stored in localStorage wrapped in quotes -->
         <script>
             try {
@@ -70,325 +81,821 @@
             html.classList.add("js");
         </script>
 
-        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
 
         <!-- Hide / unhide sidebar before it is displayed -->
         <script>
             let sidebar = null;
-            const sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
             if (document.body.clientWidth >= 1080) {
                 try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
                 sidebar = sidebar || 'visible';
             } else {
                 sidebar = 'hidden';
+                sidebar_toggle.checked = false;
             }
-            sidebar_toggle.checked = sidebar === 'visible';
-            html.classList.remove('sidebar-visible');
-            html.classList.add("sidebar-" + sidebar);
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
         </script>
 
-        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
             <!-- populated by js -->
             <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
             <noscript>
                 <iframe class="sidebar-iframe-outer" src="toc.html"></iframe>
             </noscript>
-            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
                 <div class="sidebar-resize-indicator"></div>
             </div>
         </nav>
 
-        <div id="page-wrapper" class="page-wrapper">
+        <div id="mdbook-page-wrapper" class="page-wrapper">
 
             <div class="page">
-                <div id="menu-bar-hover-placeholder"></div>
-                <div id="menu-bar" class="menu-bar sticky">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
                     <div class="left-buttons">
-                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
-                            <i class="fa fa-bars"></i>
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
                         </label>
-                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
-                            <i class="fa fa-paint-brush"></i>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
                         </button>
-                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
-                            <li role="none"><button role="menuitem" class="theme" id="default_theme">Auto</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
                         </ul>
-                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
-                            <i class="fa fa-search"></i>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
                         </button>
                     </div>
 
-                    <h1 class="menu-title">MZB.me ... lab notebook for applying agentic BASB</h1>
+                    <h1 class="menu-title">Improvement Of Applied Curiosity Discipline</h1>
 
                     <div class="right-buttons">
                         <a href="print.html" title="Print this book" aria-label="Print this book">
-                            <i id="print-button" class="fa fa-print"></i>
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
                         </a>
 
                     </div>
                 </div>
 
-                <div id="search-wrapper" class="hidden">
-                    <form id="searchbar-outer" class="searchbar-outer">
-                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
                     </form>
-                    <div id="searchresults-outer" class="searchresults-outer hidden">
-                        <div id="searchresults-header" class="searchresults-header"></div>
-                        <ul id="searchresults">
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
                         </ul>
                     </div>
                 </div>
 
                 <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
                 <script>
-                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
-                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
-                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
                         link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
                     });
                 </script>
 
-                <div id="content" class="content">
+                <div id="mdbook-content" class="content">
                     <main>
-                        <h1 id="2026-11-13--40-session-observability-engineering-for-multi-agent-harness-engineering"><a class="header" href="#2026-11-13--40-session-observability-engineering-for-multi-agent-harness-engineering"><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-13.md">2026-11-13</a> ... 40-session Observability Engineering For Multi-Agent Harness Engineering</a></h1>
-<p>This 40 workshop (*"W" is for "workshop", eg W1 is Workshop 1) curriculum deliberately does not make anyone "fluent" in anything.</p>
-<p>W0 that is implicitly part of any 40 W series like this, involves READING THROUGH THE FULL WORKSHOP SERIES first ... and then revising, refactoring, and rethinking the prompts that led to this series of workshops and asking for assistance, BASED ON A SERIOUS READ THROUGH OF THE SYLLABUS, for help in improving, deepening, re-focusing the workshop per your ruminations on what jumps out at you or concerns you or excites you, ie the workshop series is not yours until you re-mastered it to make it your own ... LEARN to be more critical, more autodidactic ... stop accepting the teacher's syllabus.</p>
-<p>Completing this serie's W1–W8 should give you a control group; W9–W18 make you go deep enough in one framework to generate real judgment; W19–W26 show you how the deployment environment rewrites the rules of security and evidence; W27–W34 turn security from "configuration" into "runtime adjudication"; W35–W40 compress experience into a transferable judgment tool ... that's the 40 workshop series as it currently exists, but your first assignment is to read through the whole thing and make it better.  Devise your own desired outcomes specific for your own needs -- for example: if the audit schemas you produce at W15 and W37 are solid, the 40 workshops have succeeded — because your first reaction to any new framework afterward will be something like "how do this system's checkpoint feed my schema," rather than just "how many GitHub stars does it have."</p>
-<p><strong>The course (see the <a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-13.md">full Workshop in the 2026-11-13 Journal entry</a>) is feasible, but tough -- first, understand what the goal is.</strong> 20 days × 6 hours = 120 hours, 40 workshops. Those are designed to be 120 <strong>intense</strong> hours, ie <em><strong>intense hours</strong></em> are <em>hours that make you almost want to give up, eg like trying to do ONE MORE push-up than you can actually do, thinking this is just a bit too hard for me</em> ... in other words, three hours/day in a workshop should be about as much as you want to dive into in a day, whereas four hours would be "my cup runneth over" time.</p>
-<p>40 X 3 hr workshop for the full 120 intense hours of dedicated project learning is still not going to be enough to reach production-grade fluency in any single framework, let alone "master" all competitors in that framework's industry. But it should be enough to build a <strong>transferable judgment framework</strong> in which you learn how to ask smarter, shrewder, tougher questions ... specifically, after completing this workshop [and extending it for your own specific interests/use cases], you should be able to ask useful questions about where each orchestration model leaks on observability and security, why it leaks, and what patches the leak. The take away should not be "I know LangGraph." It should be "I can tell, within an hour or two of experimenting and using, where a new framework's audit evidence chain breaks."</p>
-<p>The sequence below is <strong>depth first, breadth second, attack-and-defend throughout</strong>. LangGraph gets ~40%, competitors and contrasts ~30%, security and observability woven through ~30%.</p>
-<p>Every workshop has a concrete deliverable ... there's no "just watch some YouTube vids on how to do this" — to complete the workshop you have to build something concrete that actually works and you can show to others.</p>
-<h1 id="2026-11-07---optimal-stopping-for-multi-agent-and-iterative-agent-systems"><a class="header" href="#2026-11-07---optimal-stopping-for-multi-agent-and-iterative-agent-systems"><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-07.md">2026-11-07</a> ...  Optimal Stopping for Multi-Agent and Iterative Agent Systems</a></h1>
-<p><strong>Optimal stopping for multi-agent and iterative agent systems is best understood as a satisficing control problem under bounded rationality</strong>, not pure optimization. Herbert Simon’s satisficing (search until an option is “good enough” given aspiration levels and resource constraints) maps cleanly onto agent loops: the orchestrator or the agent itself monitors signals of marginal progress, evidence sufficiency, consensus irreversibility, semantic stability, and budget exhaustion, then intervenes before quality plateaus or degrades and before token costs compound.</p>
-<h2 id="the-core-empirical-reality-iteration-often-does-not-pay"><a class="header" href="#the-core-empirical-reality-iteration-often-does-not-pay">The Core Empirical Reality: Iteration Often Does Not Pay</a></h2>
-<p>Recent controlled studies show that fixed iteration is frequently wasteful and can be actively harmful:</p>
+                        <h1 id="causal-engineering-a-52-week-curriculum-in-applied-curiosity"><a class="header" href="#causal-engineering-a-52-week-curriculum-in-applied-curiosity">Causal Engineering: A 52-Week Curriculum in Applied Curiosity</a></h1>
+<p><strong>Objective:</strong> Maximize the discovery of surprises — new actionable insights and useful knowledge — by developing the discipline of applied curiosity and an engineering approach to causal inference.</p>
+<hr>
+<h1 id="part-one-the-design"><a class="header" href="#part-one-the-design">Part One: The Design</a></h1>
+<h2 id="1-what-this-document-is-and-what-it-is-not"><a class="header" href="#1-what-this-document-is-and-what-it-is-not">1. What this document is, and what it is not</a></h2>
+<p>This is a full year of weekly sessions for a small group of people who want to get better at asking causal questions and finding causal answers. It is written for people who work in business, science, engineering, policy, or any field where the difference between correlation and causation is the difference between a useful decision and an expensive mistake. It assumes you can read a paper, open a spreadsheet, and follow an argument. It assumes nothing else.</p>
+<p>It is not a statistics course. There are no proofs, no derivations, and no software tutorials. It is also not a reading group, though we read papers every week. It is a <strong>practice group</strong>: a place where people bring real problems, apply real methods, and get feedback from peers who are trying to do the same thing in different fields.</p>
+<p>Every week has four parts: a hands-on practice, an attention practice, one key idea, one reading, and about five sentences of teaching. The teaching is written out rather than summarized, because the aim is that nobody has to improvise a lesson they do not feel ready to give.</p>
+<h2 id="2-how-to-read-a-weeks-entry"><a class="header" href="#2-how-to-read-a-weeks-entry">2. How to read a week’s entry</a></h2>
 <ul>
-<li>
-<p>In the Semantic Early-Stopping study (arXiv:2606.27009, open implementation at SahilShrivastava-Dev/semantic-halting-problem), on HotpotQA multi-hop RAG, <strong>iteration did not improve measured Information Score—it slightly hurt it</strong>. The single best practical policy was <code>fixed_k1</code> (return the first grounded draft): ~86% token reduction versus <code>max_iterations</code> while matching or exceeding quality. A judge-free semantic stopper (cosine distance on local embeddings with patience window (k=2)) cut operational tokens ~38% at parity quality. The full quality-gated variant was counterproductive because per-round LLM judging dominated cost. An oracle that picks the best intermediate round still beats practical policies by a large margin (+0.115 Information Score), confirming that “when to stop” is relatively easy while “which round is best” remains open. The authors note a benchmark caveat: HotpotQA answers are short and often answerable from one draft, so long-form generation tasks are needed to test whether iteration ever accrues value.</p>
-</li>
-<li>
-<p>Multi-agent debate literature (including the debate-fatigue hypothesis and work on adaptive stopping) shows non-monotonic quality curves: early rounds improve reasoning, later rounds produce sycophantic conformity, problem drift, or “talk past” a correct answer. Adaptive rules can recover ~98.7% of oracle performance at up to ~50% cost reduction. Related findings indicate that stopping at the first correct prefix can improve accuracy substantially over letting the model continue.</p>
-</li>
-<li>
-<p>Harmful overthinking (flipping a correct intermediate answer to an incorrect one) is largely untouched by pure token-budget or simple patience windows. Token controls and syntactic kill-switches stop verbose overthinking but do little for logical drift. Training-time interventions or stronger probes are likely required for the latter.</p>
-</li>
+<li><strong>Practice.</strong> A hands-on exercise, done individually or in pairs, that trains a specific causal skill. It may use real data, synthetic data, or a structured reasoning exercise. The practice is the main event.</li>
+<li><strong>Attention practice.</strong> A short exercise that trains the discipline of noticing — of holding uncertainty, avoiding premature conclusions, and looking at familiar things with fresh eyes. It is not a warm-up and not a cooldown; it is a class inside the class.</li>
+<li><strong>Key idea.</strong> One concept, in a single sentence.</li>
+<li><strong>Reading.</strong> One paper, blog post, or book chapter — usually a pre-print or a foundational paper — that illustrates the week’s idea. Read it before the session if you can; read the abstract and the conclusion if you cannot.</li>
+<li><strong>Teaching.</strong> About five sentences to read aloud or paraphrase. It says what the idea means, why it matters to a person who is tired or confused or new, and how it connects to what you just did.</li>
 </ul>
-<p>These results support a practical rule of thumb: <strong>default to the earliest grounded or high-confidence output unless a cheap signal shows clear continued improvement</strong>. Additional Critic, debate, or refinement rounds are often pure cost on many RAG and short-answer tasks.</p>
-<h2 id="stronger-algorithmic-approaches-beyond-simple-patience"><a class="header" href="#stronger-algorithmic-approaches-beyond-simple-patience">Stronger Algorithmic Approaches Beyond Simple Patience</a></h2>
-<ul>
-<li>
-<p><strong>Re-FORC</strong> (Adaptive Reward Prediction for Efficient Chain-of-Thought, ICML 2026, arXiv:2511.02130). A lightweight adapter predicts expected future reward as a function of remaining thinking tokens. Combined with a greedy policy inspired by Pandora’s box / Gittins-index ideas, it enables early stopping of unpromising chains (up to ~24–26% compute reduction versus fixed budgets at maintained accuracy), dynamic model-size selection, and adaptive test-time scaling. It addresses the “which round / how much compute is best” question more directly than pure geometric convergence.</p>
-</li>
-<li>
-<p><strong>REFRAIN</strong> (“Stop When Enough: Adaptive Early-Stopping for Chain-of-Thought Reasoning”, ACL 2026 / arXiv:2510.10103). Training-free two-stage stop discriminator (reflective yet redundant reasoning via semantic similarity + trigger cues) plus a sliding-window Upper Confidence Bound (SW-UCB) multi-armed bandit that adapts thresholds by problem difficulty. Reports 20–55% token reduction while maintaining or improving accuracy across benchmarks and model families, shifting the accuracy–efficiency frontier.</p>
-</li>
-<li>
-<p><strong>EMS (Efficient Majority-then-Stopping)</strong> and related sequential voting / consensus mechanisms remain among the most practical for multi-agent aggregation: reliability-ordered invocation plus early termination once a majority cannot be overturned yields ~32–35% fewer agents and ~44% fewer tokens at preserved accuracy.</p>
-</li>
-<li>
-<p>Probe-based methods (hidden-state failure predictors, answer-stability probes, BELT-style belief probes) and early-abort cascades continue to show 40–60% token savings at high recall targets, with some transfer from math to coding/agentic environments.</p>
-</li>
-</ul>
-<p>Classical multi-agent optimal stopping / mean-field optimal stopping (MAOS/MFOS, ICML 2025) and Bayesian social-learning formulations provide theoretical grounding (threshold policies on belief space, dynamic programming principles), but they are farther from drop-in libraries.</p>
-<h2 id="pattern-libraries-orchestration-blueprints-and-guardrails"><a class="header" href="#pattern-libraries-orchestration-blueprints-and-guardrails">Pattern Libraries, Orchestration Blueprints, and Guardrails</a></h2>
-<p>Mature practical resources live in pattern catalogs and safety primitives rather than a single “optimal stopping library”:</p>
-<ul>
-<li>
-<p><strong>Awesome Agentic Patterns</strong> (nibzard/awesome-agentic-patterns, also agentic-patterns.com): Includes the Adaptive Sandbox Fan-Out Controller. Start a small batch (N=3–5), sample early signals (success rate, diversity, judge confidence/winner margin, error clustering), then decide to scale up, <strong>stop early</strong>, refine the prompt, or decompose. Uses hysteresis (asymmetric thresholds) to avoid oscillation and hard budget/no-progress guards. Directly useful for best-of-N or parallel sampling pipelines where fixed N wastes money. Related patterns cover circuit breakers, stop hooks, and sub-agent spawning with isolation.</p>
-</li>
-<li>
-<p><strong>EPIC Mode blueprint</strong> (Episodic Policy and Intention Control; DEV Community / frontier.catgameresearch.net): An architecture proposal for an orchestrator that sets per-subtask token/time/confidence budgets, computes a composite overthink score, and runs an intervention ladder (switch to System-1, refactor, spike-and-delegate, escalate). Frames the problem explicitly as bounded rationality / satisficing. Useful as a reference architecture with noted gaps.</p>
-</li>
-<li>
-<p>Hard safety and halt primitives:</p>
-<ul>
-<li><strong>agent-guardrails-mcp</strong> (samcsta/agent-guardrails-mcp): MCP server exposing pre-dispatch health gates, per-target circuit breakers, and halt primitives (single agent, group, or entire engagement). Agents check <code>check_halt</code> before actions. Persistent SQLite option. This is an external kill-switch, not a semantic quality detector—the necessary backstop.</li>
-<li><strong>SafeHarbor</strong> (ljj-cyber/SafeHarbor, ICML 2026): Training-free hierarchical memory-augmented guardrail that extracts context-aware defense rules, injects them dynamically, and self-evolves the memory tree. Aims at precise decision boundaries (high refusal on harmful requests while preserving benign utility). Relevant when “hallucination sets in” includes safety-critical drift.</li>
-<li>Other practical layers: agent-cost-guardrails, TokenOps, agent-budget-guard, MCP proxies (mcp-guard, agent-guardrail), Microsoft Agent Governance Toolkit cost controls, LangGraph recursion_limit + conditional edges/interrupts, and tool-call similarity loop detectors.</li>
-</ul>
-</li>
-</ul>
-<p>Other pattern catalogs (koydas/agent-patterns with loop-with-guard and validator-first, reaatech/agentic-arch-patterns with confidence gates and circuit breakers, various Agentic Design Patterns collections) reinforce the same primitives: explicit terminal states, budget caps, similarity/loop breakers, and external halt capability.</p>
-<h2 id="practical-synthesis-for-99-value-at-33-token-cost"><a class="header" href="#practical-synthesis-for-99-value-at-33-token-cost">Practical Synthesis for 99% Value at ~33% Token Cost</a></h2>
-<p>The efficiency half of the goal is achievable today with relatively simple, judge-free signals plus hard envelopes:</p>
+<h2 id="3-the-whole-person-four-things-we-are-training"><a class="header" href="#3-the-whole-person-four-things-we-are-training">3. The whole person: four things we are training</a></h2>
+<p><strong>The technical dimension</strong> is the methods — DAGs, experiments, quasi-experiments, machine learning, sensitivity analysis. These are trainable in a year and measurable in a career.</p>
+<p><strong>The curiosity dimension</strong> is the habit of asking “why?” and “what would change my mind?” before asking “how do I prove I’m right?” This is the hardest dimension to train and the one that matters most.</p>
+<p><strong>The engineering dimension</strong> is the discipline of making causal claims reproducible, scalable, and useful — not just publishable. An engineering approach to causal inference means that every claim has a design, every design has assumptions, and every assumption is stated.</p>
+<p><strong>The communication dimension</strong> is the ability to explain a causal finding to someone who will make a decision based on it, without overselling and without hedging into uselessness.</p>
+<p>The attention practice is the hinge between all four. It trains the ability to sit with a question long enough to understand it, rather than jumping to the first plausible answer.</p>
+<h2 id="4-the-fixed-shape-of-every-session"><a class="header" href="#4-the-fixed-shape-of-every-session">4. The fixed shape of every session</a></h2>
+<p>The session is the same every week. That sameness is not laziness; it is the single most important design decision in this document. A person who drops in twice a year should recognize the shape immediately.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Minutes</th><th>Segment</th><th>What happens</th></tr>
+</thead>
+<tbody>
+<tr><td>0–5</td><td>Arrival</td><td>Check-in: one surprise from the week — something that did not match your expectation.</td></tr>
+<tr><td>5–10</td><td>Circle</td><td>Welcome. One framing sentence. The week’s question, written where everyone can see it.</td></tr>
+<tr><td>10–20</td><td>Review</td><td>Quick review of last week’s concept and practice. One person explains it in their own words.</td></tr>
+<tr><td>20–45</td><td>Main practice</td><td>The week’s exercise, done individually or in pairs.</td></tr>
+<tr><td>45–52</td><td><strong>Attention practice</strong></td><td>The week’s attention exercise, done as its own segment.</td></tr>
+<tr><td>52–62</td><td>Reading circle</td><td>The reading, summarized by one person, then discussed. One question.</td></tr>
+<tr><td>62–72</td><td>Application</td><td>How would you use this in your work this week? One sentence each.</td></tr>
+<tr><td>72–75</td><td>Close</td><td>One commitment for the week.</td></tr>
+</tbody>
+</table>
+</div>
+<p>That is seventy-five minutes. In practice, it often runs longer, and that is fine.</p>
+<h2 id="5-the-four-week-rhythm-inside-every-block"><a class="header" href="#5-the-four-week-rhythm-inside-every-block">5. The four-week rhythm inside every block</a></h2>
+<p>The year is divided into thirteen blocks of four weeks. Each block has one theme — noticing, foundations, experiments, quasi-experiments, and so on — and inside each block the four weeks follow the same pattern.</p>
+<p><strong>Week one of a block: Teach.</strong> New concept, slow, with many examples. The goal is that everyone leaves able to explain the concept in their own words. If people are confused, the teaching was too fast. If people can explain it, the teaching was right.</p>
+<p><strong>Week two of a block: Repetition.</strong> The same concept, applied to multiple datasets or scenarios. Volume without speed. This is where the idea becomes a habit.</p>
+<p><strong>Week three of a block: Capacity.</strong> The same concept, applied under constraints — time pressure, incomplete data, ambiguous questions, a decision that has to be made by Friday. This is the week that trains the engineering dimension, because constraints are what make causal inference useful rather than merely correct.</p>
+<p><strong>Week four of a block: Flow.</strong> Integration with previous material, and teaching it to someone else. This is the week where a person can bring a colleague, miss half the session, or arrive late without disrupting anything.</p>
+<h2 id="6-why-the-attention-practice-sits-where-it-does"><a class="header" href="#6-why-the-attention-practice-sits-where-it-does">6. Why the attention practice sits where it does</a></h2>
+<p>The attention practice comes after the main exercise and before the reading. After forty-five minutes of problem-solving, most people are in <strong>answer mode</strong> — looking for the solution, defending the approach, tidying the result. The attention practice shifts them into <strong>question mode</strong> — noticing what they assumed, what they ignored, what surprised them.</p>
+<p>Each attention practice has three jobs, and the leader should name them out loud the first time a practice is introduced:</p>
 <ol>
-<li>Hard envelope always on (step/token/USD budgets, recursion limits, tool-call similarity breakers, circuit breakers, external halt MCP).</li>
-<li>Cheap semantic or consensus signal (embedding cosine-distance patience, answer stability, irreversible majority, critic approval, or a lightweight probe).</li>
-<li>Prefer the earliest grounded output unless clear improvement is detected; default to <code>fixed_k1</code> or short patience on many RAG-style tasks.</li>
-<li>For parallel best-of-N or sandboxed fan-out, use the adaptive controller pattern with hysteresis and early-signal sampling rather than fixed N.</li>
-<li>Log full trajectories for later oracle-style analysis and to distill reusable stopping rules (CONVOLVE-style context engineering or playbooks).</li>
-<li>Treat “find the best intermediate state” as an open research problem; oracles still win substantially. Re-FORC-style future-reward predictors or learned best-round models are promising but heavier to implement.</li>
+<li><strong>Defamiliarize.</strong> Look at something familiar — a dataset, a process, a result — as if for the first time. This is the cure for expertise blindness.</li>
+<li><strong>Widen.</strong> Consider alternative explanations, broader context, what is missing from the frame. This is the cure for tunnel vision.</li>
+<li><strong>Attend.</strong> Focus on one specific thing with full attention, without trying to solve it. This is the cure for premature closure.</li>
 </ol>
-<p>Communities and ongoing work are concentrated in arXiv (cs.AI, cs.MA, cs.LG), ICML/NeurIPS/ACL workshops on efficient reasoning and agentic uncertainty, Reddit r/AI_Agents and r/LLMDevs (tokenomics lists, runaway-loop post-mortems, concrete threshold checklists), the Awesome Agentic Patterns ecosystem, and framework Discord/GitHub discussions around LangGraph, AutoGen, CrewAI, Hermes, and MCP. The field is moving from fixed caps toward signal-driven satisficing, but the largest remaining gap is reliably identifying the single best intermediate output rather than merely detecting that further iteration has stopped helping.</p>
-<p>Start with the SHP repo + Adaptive Sandbox Fan-Out pattern + one cost/halt MCP for immediate leverage, then layer Re-FORC- or REFRAIN-style predictors if you need finer control over the accuracy–cost frontier. The “plenty good enough” point is usually earlier than intuition suggests.</p>
-<hr />
-<h2 id="sources-and-references"><a class="header" href="#sources-and-references">Sources and References</a></h2>
-<h3 id="core-papers"><a class="header" href="#core-papers">Core Papers</a></h3>
+<p>If a practice only does the first job, it is a curiosity exercise. If it only does the second, it is a red-team exercise. If it only does the third, it is a meditation. All three together is what this program is trying to build.</p>
+<h2 id="7-words-we-use-and-what-they-mean"><a class="header" href="#7-words-we-use-and-what-they-mean">7. Words we use, and what they mean</a></h2>
+<p>Nothing in this document assumes prior training. If you are leading and you use a word your group does not know, define it before you use it again.</p>
+<p><strong>Causal structure</strong></p>
 <ul>
-<li>
-<p>Semantic Early-Stopping for Iterative LLM Agent Loops (SHP). arXiv:2606.27009. https://arxiv.org/abs/2606.27009<br />
-Open implementation: https://github.com/SahilShrivastava-Dev/semantic-halting-problem</p>
-</li>
-<li>
-<p>Re-FORC: Adaptive Reward Prediction for Efficient Chain-of-Thought Reasoning. ICML 2026. arXiv:2511.02130. https://arxiv.org/abs/2511.02130</p>
-</li>
-<li>
-<p>Stop When Enough: Adaptive Early-Stopping for Chain-of-Thought Reasoning (REFRAIN). ACL 2026. arXiv:2510.10103. https://arxiv.org/abs/2510.10103</p>
-</li>
-<li>
-<p>SafeHarbor: Defining Precise Decision Boundaries via Hierarchical Memory-Augmented Guardrail for LLM Agent Safety. ICML 2026. arXiv:2605.05704. https://arxiv.org/abs/2605.05704</p>
-</li>
+<li><strong>Treatment</strong> — the thing you are asking about. The cause. It can be a drug, a policy, a marketing campaign, a design change, or a training program.</li>
+<li><strong>Outcome</strong> — the thing you are trying to explain or predict. The effect.</li>
+<li><strong>Confounder</strong> — a variable that affects both treatment and outcome, creating a spurious association. The classic example: ice cream sales and drowning both increase in summer, but summer is the confounder.</li>
+<li><strong>Collider</strong> — a variable that is caused by both treatment and outcome. Conditioning on a collider creates a spurious association. This is the most common mistake in observational analysis.</li>
+<li><strong>Mediator</strong> — a variable that lies on the causal path between treatment and outcome. It explains the mechanism.</li>
+<li><strong>DAG</strong> — directed acyclic graph. A diagram of your causal assumptions, with arrows showing the direction of causation. Drawing the DAG forces you to state what you believe.</li>
+<li><strong>Backdoor criterion</strong> — a graphical rule for identifying a set of variables to adjust for so that the remaining association is causal. If you can block all backdoor paths, you can estimate the effect.</li>
+<li><strong>Frontdoor criterion</strong> — a graphical rule for identifying a causal effect when the backdoor is blocked but a mediator is available.</li>
 </ul>
-<h3 id="pattern-libraries-and-blueprints"><a class="header" href="#pattern-libraries-and-blueprints">Pattern Libraries and Blueprints</a></h3>
+<p><strong>Estimands</strong></p>
 <ul>
-<li>
-<p>Awesome Agentic Patterns (including Adaptive Sandbox Fan-Out Controller). https://github.com/nibzard/awesome-agentic-patterns<br />
-Website: https://agentic-patterns.com</p>
-</li>
-<li>
-<p>EPIC Mode: A Blueprint for Stopping Agent Overthinking. https://dev.to/p3ngu1nzz/epic-mode-a-blueprint-for-stopping-agent-overthinking-1ahc<br />
-Full article: https://frontier.catgameresearch.net/epic-mode.html</p>
-</li>
-<li>
-<p>agent-patterns (koydas). https://github.com/koydas/agent-patterns</p>
-</li>
-<li>
-<p>agentic-arch-patterns (reaatech). https://github.com/reaatech/agentic-arch-patterns</p>
-</li>
+<li><strong>ATE</strong> — average treatment effect. The average effect of the treatment on the whole population.</li>
+<li><strong>ATT</strong> — average treatment effect on the treated. The average effect for those who actually received the treatment.</li>
+<li><strong>CATE</strong> — conditional average treatment effect. The effect for a subgroup defined by covariates.</li>
+<li><strong>LATE</strong> — local average treatment effect. The effect for the subgroup whose treatment status is affected by the instrument.</li>
+<li><strong>Counterfactual</strong> — what would have happened under a different treatment. Causal inference is the science of estimating counterfactuals.</li>
 </ul>
-<h3 id="guardrails-and-mcp-servers"><a class="header" href="#guardrails-and-mcp-servers">Guardrails and MCP Servers</a></h3>
+<p><strong>Methods</strong></p>
 <ul>
-<li>
-<p>agent-guardrails-mcp (samcsta). https://github.com/samcsta/agent-guardrails-mcp<br />
-MCP listing: https://lobehub.com/pl/mcp/samcsta-agent-guardrails-mcp</p>
-</li>
-<li>
-<p>SafeHarbor repository. https://github.com/ljj-cyber/SafeHarbor</p>
-</li>
-<li>
-<p>Additional practical guardrail projects referenced: mcp-guard (sidclawhq), agent-guardrail (rudimentall1), and related MCP proxies.</p>
-</li>
+<li><strong>RCT</strong> — randomized controlled trial. The gold standard, because randomization breaks the link between treatment and confounders.</li>
+<li><strong>A/B test</strong> — an online RCT, usually comparing two versions of a product or campaign.</li>
+<li><strong>Factorial design</strong> — an experiment that tests multiple treatments and their interactions at once.</li>
+<li><strong>Difference-in-differences (DiD)</strong> — compares the change in outcome over time between a treated group and an untreated group. Requires parallel trends.</li>
+<li><strong>Instrumental variable (IV)</strong> — a variable that affects treatment but has no direct effect on the outcome except through treatment. Used when randomization is impossible.</li>
+<li><strong>Regression discontinuity (RDD)</strong> — exploits a threshold rule (e.g., a test score cutoff) to compare units just above and just below the threshold.</li>
+<li><strong>Synthetic control</strong> — constructs a weighted combination of untreated units to serve as a counterfactual for a single treated unit.</li>
+<li><strong>Propensity score</strong> — the probability of receiving treatment given covariates. Used for matching or weighting.</li>
+<li><strong>Double/debiased machine learning</strong> — uses ML to estimate nuisance functions while preserving valid inference on the causal parameter.</li>
+<li><strong>Causal forest</strong> — an ML method for estimating heterogeneous treatment effects.</li>
+<li><strong>TMLE</strong> — targeted maximum likelihood estimation. A doubly robust method for causal effect estimation.</li>
 </ul>
-<h3 id="related-concepts-and-communities"><a class="header" href="#related-concepts-and-communities">Related Concepts and Communities</a></h3>
+<p><strong>Validity and sensitivity</strong></p>
 <ul>
-<li>Multi-agent optimal stopping / mean-field optimal stopping literature (ICML 2025 and related works).</li>
-<li>Debate-fatigue and adaptive stopping results in multi-agent debate papers.</li>
-<li>Communities: arXiv (cs.AI, cs.MA, cs.LG), Reddit r/AI_Agents and r/LLMDevs, framework discussions (LangGraph, AutoGen, CrewAI, Hermes, MCP).</li>
+<li><strong>Sensitivity analysis</strong> — how strong would an unmeasured confounder have to be to explain away your result? E-values and Rosenbaum bounds are common tools.</li>
+<li><strong>Negative control</strong> — an outcome or treatment that should show no effect if your design is valid. If it does show an effect, something is wrong.</li>
+<li><strong>Falsification test</strong> — a test that your design should pass if the assumptions hold. A placebo test is a common example.</li>
+<li><strong>Transportability</strong> — whether a causal effect estimated in one population applies to another.</li>
+<li><strong>External validity</strong> — the generalizability of a causal finding beyond the study sample.</li>
+<li><strong>Pre-registration</strong> — writing down your analysis plan before looking at the data. The cure for garden-of-forking-paths.</li>
+<li><strong>Replication</strong> — repeating a study with new data. The cure for false positives.</li>
 </ul>
-<hr />
-<h1 id="2026-11-06"><a class="header" href="#2026-11-06"><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-06.md">2026-11-06</a></a></h1>
-<p>Agents have made me more conscious of how my words might cause others to think or how articulating the thoughts shapes/clarifies how I think ... thinking is fundamentally about sharing the gratitude and joy and faith in Jesus Christ ... it all comes back to imitation and adoration of Jesus Christ, and how Jesus Christ reached out to others, made friends and humbly stayed as anonymous as possible, EXCEPT for the part of encouraging his agents to go forth and share the message.</p>
-<p>This is about sharing a message of intense gratitude!</p>
-<p><em>Am I grateful enough?</em> Clearly, NO ... of course not! It's really quite impossible to sufficiently grateful to God for all of the blessing of this existence.</p>
-<p><strong>Most</strong> of my new interactions now have become agentic in nature ... that is to say that the connection was initiated by an agent or as the result of my agentic intelligence gathering and prospecting process ... I prospect, engage, make friends agentically. It is so remarkably better than the OLD way, from 2026 and before that I cannot contain my enthusiasm for importance of <em><strong>agentifying</strong></em> one's processes.</p>
-<p><strong>Agentic prospecting so works much better than the inefficient, tedious and wasteful process of travelling, attending conferences, going to seminars</strong> ... agentic intelligence gather opens up vast new frontiers of opportunities to meet people who are working DIRECTLY on extremely interesting things and also happen to be too busy to commute, travel, blow time on non-value-added activities.</p>
-<p>It's NOT really about the automation of processes ... what it's really about is being much, much, much more mindful of the process and improving the process so as not to waste anyone's time or attention.</p>
-<p>From the start of any interaction, I need to work at making my agents more <em>grateful</em> yet more shrewd as they gather the kind of basic intelligence, eg contact information, what they excel at, which I use to meet people, do business and explore new things.</p>
-<p>Gratitude has always been the most important point of attempting to be a high-agency person ... <em>otherwise, one is just demanding and manipulative</em> and interactions are merely transactional ... the world of agents has shift all of us who aggressively use them into having to up our agency game.</p>
-<p>A shift toward a more gratitude-driven lifestyle has made my life far better, but it's also made far less willing to waste even <strong>any</strong> time on those who are ungrateful ... lack of gratitude is effectively a lack of faith and it's not just not possible to fix those who lack faith, who fail to exhibit gratitude.</p>
-<p>I need to be MORE grateful, more <strong>publicly</strong> and <strong>genuinely</strong> grateful ... among other things, this realization drives home the point that that <em><strong>I need to do a much better job of <a href="https://x.com/MarkBruns">microblogging on X</a> ... OR maintaining my <a href="https://gist.github.com/MarkBruns/4b3290aaff421f167b8e47ee59c7b25b">Gist of Gists</a>, or open source dev skills templates for multi-agent harness engineering.</strong></em></p>
-<hr />
-<h1 id="2026-11-05"><a class="header" href="#2026-11-05"><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-05.md">2026-11-05</a></a></h1>
-<p>I have been duly impressed by the additional pummelling of semiconductor and AI stocks ... in fact, it's actually has sort of made me re-think whether or not there was EVER any reason for optimism about the resiliency of affluent Americans. Those selling stocks might be right -- maybe we should worry about whether or not most people can ever really develop the skills to use AI. Most can't ... they are intellectually capable, but they have been so completely programmed by their media consumption that they cannot develop new skills ... in much of anything.  Teevee watchers,flix watchers or even sports spectators are overwhelming unable to function or learn BECAUSE THEY PASSIVELY CONSUME, ie just watch too much of their content ... PASSIVE content swallowers are always going to make themselves into LOSERS in any environment ... the passive watchers have made themselves psychologically incapable of being high agency people -- they are PROGRAMMED to be helpless victims.</p>
-<hr />
-<h1 id="2026-11-04---cicd-pipelines-observability-and-ai-assistance-in-debugging-flow"><a class="header" href="#2026-11-04---cicd-pipelines-observability-and-ai-assistance-in-debugging-flow"><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-04.md">2026-11-04</a> ...  CI/CD pipelines, observability and AI assistance in debugging flow</a></h1>
-<p>Today I had reason to think about WTF <a href="https://yarnpkg.com/">Yarn</a> is and why do the detailed intracies of package managers matter so much more now for understanding CI/CD pipelines and telemetry or this agentic BASB</p>
-<hr />
-<h1 id="2026-11-03--ive-won-the-polyglottery--i-am-using-pidev-cloudfare-openrouter-langsmith-nous-research-portal-and--amazed-bewildered-and-empowered-is-an-understatement"><a class="header" href="#2026-11-03--ive-won-the-polyglottery--i-am-using-pidev-cloudfare-openrouter-langsmith-nous-research-portal-and--amazed-bewildered-and-empowered-is-an-understatement"><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-03.md">2026-11-03</a> ... I've WON the polyglottery!  I am using pi.dev, Cloudfare, OpenRouter, LangSmith, Nous Research Portal and ... amazed, bewildered and empowered is an understatement!</a></h1>
-<hr />
-<h1 id="2026-11-02--trading-data-intelligence-gathering-and-ai-assisted-screening----a-practical-example-that-begins-to-illustrate-why-theres-so-much-incredibly-much-demand-for-compute-and-why-that-demand-is-more-than-ready-and-willing-to-pay-for-services--and-now-dammit"><a class="header" href="#2026-11-02--trading-data-intelligence-gathering-and-ai-assisted-screening----a-practical-example-that-begins-to-illustrate-why-theres-so-much-incredibly-much-demand-for-compute-and-why-that-demand-is-more-than-ready-and-willing-to-pay-for-services--and-now-dammit"><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-02.md">2026-11-02</a> ... trading data, intelligence gathering and AI assisted screening -- a PRACTICAL example that begins to illustrate why there's so much incredibly much demand for compute and why that demand is more than ready and willing to pay for services ... and NOW, dammit!</a></h1>
-<hr />
-<h1 id="2026-11-01--november-is-month-set-aside-for-just-improving-agentic-harness-engineering-skills-with-practical-examples"><a class="header" href="#2026-11-01--november-is-month-set-aside-for-just-improving-agentic-harness-engineering-skills-with-practical-examples"><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-01.md">2026-11-01</a> ... November is month "set aside" for just improving agentic harness engineering skills with practical examples</a></h1>
-<hr />
-<h2 id="previous-daily-journal-archives"><a class="header" href="#previous-daily-journal-archives">PREVIOUS Daily Journal Archives</a></h2>
+<h2 id="8-the-four-rules-that-make-a-practice-group-work"><a class="header" href="#8-the-four-rules-that-make-a-practice-group-work">8. The four rules that make a practice group work</a></h2>
+<p><strong>Rule one: no gatekeeping.</strong> Anyone can learn this. There are no prerequisites, no entrance exam, and no hierarchy of expertise. The person who has been doing causal inference for twenty years and the person who learned what a DAG is last week are both welcome, and neither is more important.</p>
+<p><strong>Rule two: every week is complete.</strong> No week assumes the previous week happened. If a person attends only week thirty-four all year, they should have received a full session: a useful skill, an attention practice they can use that night, one idea, one paper, and one honest conversation.</p>
+<p><strong>Rule three: the leader rotates.</strong> Any regular participant can lead, using this document. Rotating leadership prevents a personality cult, prevents burnout, and keeps the group from becoming one person’s project.</p>
+<p><strong>Rule four: nothing is for sale.</strong> No fees, no donations, no merchandise, no curriculum for purchase, no fundraising, no sponsor logo. The group is free, open, and independent. If someone offers money, the answer is “no, but come back next week.”</p>
+<h2 id="9-operating-modes"><a class="header" href="#9-operating-modes">9. Operating modes</a></h2>
+<p>This curriculum assumes you will be working with different kinds of data and different kinds of constraints. The mode changes what you emphasize, not the shape of the session.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Mode</th><th>When you are in it</th><th>What the program emphasizes</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Experimental</strong></td><td>You can randomize</td><td>Design, power, heterogeneity, pre-registration</td></tr>
+<tr><td><strong>Observational</strong></td><td>You cannot randomize</td><td>Identification, DAGs, sensitivity, falsification</td></tr>
+<tr><td><strong>No data yet</strong></td><td>You are still formulating the question</td><td>Curiosity, DAG construction, study design, power analysis</td></tr>
+<tr><td><strong>Decision mode</strong></td><td>A decision has to be made by Friday</td><td>Value of information, robustness, communication</td></tr>
+<tr><td><strong>Learning mode</strong></td><td>You are reading the literature</td><td>Pre-prints, replication, meta-analysis, reaching out to authors</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="10-the-eleven-things-that-never-change"><a class="header" href="#10-the-eleven-things-that-never-change">10. The eleven things that never change</a></h2>
+<ol>
+<li>It is free, and there is no collection.</li>
+<li>There is no required software, no required textbook, and no required background.</li>
+<li>Every claim is falsifiable. If you cannot say what would change your mind, you do not have a claim.</li>
+<li>Every method has assumptions. State them before you use the method.</li>
+<li>Every result has uncertainty. Quantify it before you communicate it.</li>
+<li>No one is called “expert,” “guru,” “sensei,” or “professor.” First names.</li>
+<li>One person speaks at a time in the circle, and no one is required to speak.</li>
+<li>Nothing is posted publicly without the specific, spoken permission of every person involved.</li>
+<li>The last five minutes belong to commitments. They are not cut for time.</li>
+<li>The goal is surprise, not confirmation. A result that confirms what you already believed is less valuable than a result that challenges it.</li>
+<li>The group does not belong to the person who started it.</li>
+</ol>
+<h2 id="11-what-we-say-and-what-we-refuse-to-say"><a class="header" href="#11-what-we-say-and-what-we-refuse-to-say">11. What we say and what we refuse to say</a></h2>
+<p><strong>We say:</strong> this is a practice group for people who want to get better at causal reasoning. We say that people who come every week tend to ask better questions, design better studies, and make better decisions. We say that the methods are learnable and the discipline is trainable.</p>
+<p><strong>We do not say:</strong> that this is a substitute for formal training, that any single method is always right, that causal inference is easy, or that a result is true because it was published. We do not put a number on how many decisions this has improved.</p>
+<p>And when somebody asks whether the program works, the honest answer is the one that costs the least and is worth the most: <em>“Come for eight weeks and tell me.”</em></p>
+<h2 id="12-the-year-at-a-glance"><a class="header" href="#12-the-year-at-a-glance">12. The year, at a glance</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Block</th><th>Weeks</th><th>Theme</th><th>Core question</th><th>Attention practice</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1–4</td><td>The discipline of noticing</td><td>What makes something worth investigating?</td><td>The prediction journal</td></tr>
+<tr><td>2</td><td>5–8</td><td>Causal foundations</td><td>What is the grammar of causation?</td><td>The DAG sketch</td></tr>
+<tr><td>3</td><td>9–12</td><td>Experimental design</td><td>What can randomization tell us?</td><td>What would change my mind?</td></tr>
+<tr><td>4</td><td>13–16</td><td>Quasi-experiments</td><td>What can nature tell us?</td><td>The parallel trends test</td></tr>
+<tr><td>5</td><td>17–20</td><td>Observational methods</td><td>What can we learn when we can only watch?</td><td>The sensitivity audit</td></tr>
+<tr><td>6</td><td>21–24</td><td>Machine learning and causality</td><td>Can we scale causal inference?</td><td>The held-out surprise</td></tr>
+<tr><td>7</td><td>25–28</td><td>Measurement and data quality</td><td>Is the data telling the truth?</td><td>The missing data scan</td></tr>
+<tr><td>8</td><td>29–32</td><td>Applied domains: science and engineering</td><td>What do other fields know?</td><td>The outside view</td></tr>
+<tr><td>9</td><td>33–36</td><td>Applied domains: business and industry</td><td>What makes a decision better?</td><td>The decision journal</td></tr>
+<tr><td>10</td><td>37–40</td><td>Communication and decision-making</td><td>How do we move from insight to action?</td><td>The one-sentence test</td></tr>
+<tr><td>11</td><td>41–44</td><td>Building a learning organization</td><td>How do we scale curiosity?</td><td>The learning agenda</td></tr>
+<tr><td>12</td><td>45–48</td><td>Advanced topics</td><td>What is at the frontier?</td><td>The pre-print scan</td></tr>
+<tr><td>13</td><td>49–52</td><td>Teaching back and sending</td><td>How do we close the loop?</td><td>The teach-back</td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h1 id="part-two-the-weeks"><a class="header" href="#part-two-the-weeks">Part Two: The Weeks</a></h1>
+<hr>
+<h2 id="block-1--the-discipline-of-noticing"><a class="header" href="#block-1--the-discipline-of-noticing">Block 1 — The Discipline of Noticing</a></h2>
+<p><strong>Weeks 1–4 · Theme: Applied curiosity · Body-work rhythm: teach, repetition, capacity, flow</strong></p>
+<p><strong>Why this block, why now.</strong> Most people who want to get better at causal inference start with methods. They learn about DAGs, instrumental variables, and sensitivity analysis, and then they apply those methods to questions that were never worth asking. This block starts somewhere else: with the discipline of noticing. A causal engineer who cannot notice a surprising observation is a technician, not an engineer. The first month is about training the habit of asking “why?” before asking “how?”</p>
+<p><strong>What a newcomer should expect.</strong> No math this month. No software. You will read papers, ask questions, and practice noticing. If you can read a newspaper article and ask “what would have happened otherwise?” you can do every session in January.</p>
+<hr>
+<h3 id="week-1--the-surprising-observation"><a class="header" href="#week-1--the-surprising-observation">Week 1 · The surprising observation</a></h3>
+<p><strong>Practice — teach week.</strong> Take a dataset you already have access to — sales figures, website analytics, a spreadsheet from work, a public dataset — and find one thing that surprises you. Not one thing that confirms what you expected; one thing that does not match your mental model. Write down what you expected, what you found, and why the gap matters. Then try to explain the gap with three different hypotheses.</p>
+<p><strong>Attention practice — The prediction journal.</strong> Before you look at the data, write down three things you expect to find and why. Then look. Compare your predictions to the results. The gap between prediction and result is the most valuable data you will collect all week.</p>
+<p><strong>Key idea.</strong> The most valuable observation is the one that does not fit.</p>
+<p><strong>Reading.</strong> “The Garden of Forking Paths” — Gelman &amp; Loken (2014). Available on arXiv. A short, readable paper about how researchers unconsciously fish for surprising results, and why pre-registration matters.</p>
+<p><strong>Teaching.</strong> Every field has a version of the same problem: we see what we expect to see, and we explain away what we do not. The discipline of noticing is the practice of catching yourself in the act. Before you look at data, write down what you expect. After you look, write down what surprised you. The surprise is not an error in the data; it is an error in your model of the world, and that is the most useful thing you can find. Today’s practice is simple: find one surprise, and resist the urge to explain it away.</p>
+<hr>
+<h3 id="week-2--the-five-whys"><a class="header" href="#week-2--the-five-whys">Week 2 · The five whys</a></h3>
+<p><strong>Practice — repetition week.</strong> Take a correlation you have observed — in your work, in the news, in a paper — and ask “why?” five times. Each answer becomes the input to the next question. Write down the chain. Then draw a DAG of the causal structure you have uncovered. Repeat with three different correlations.</p>
+<p><strong>Attention practice — The five whys.</strong> The practice is the exercise. Do it slowly. The first “why” is usually obvious. The second is harder. By the fifth, you are usually in territory you had not considered.</p>
+<p><strong>Key idea.</strong> Every correlation has a causal story underneath it. The question is whether you have bothered to find it.</p>
+<p><strong>Reading.</strong> Chapter 1 of <em>Causal Inference: What If</em> by Hernán and Robins. Available free online. A clear, non-technical introduction to the counterfactual approach.</p>
+<p><strong>Teaching.</strong> A correlation is a fact about the world. A causal explanation is a story about why that fact is true. Most people stop at the correlation because the story is hard and the fact is easy. The five whys is a simple discipline for pushing past the first plausible explanation. It works because the first explanation is usually a restatement of the correlation, the second is usually a confounder you already knew about, and the third or fourth is usually the thing you actually needed to know. Today we practice asking until we get there.</p>
+<hr>
+<h3 id="week-3--what-would-change-my-mind"><a class="header" href="#week-3--what-would-change-my-mind">Week 3 · What would change my mind?</a></h3>
+<p><strong>Practice — capacity week.</strong> Take a causal claim you believe — something from your work, your field, or your personal life — and write down three specific results that would change your mind. Be concrete. “If the effect were smaller than X” is not specific enough. “If the effect disappeared when we controlled for Y” is better. Then design a study that could produce one of those results. You will not run the study this week; you will only design it.</p>
+<p><strong>Attention practice — What would change my mind?</strong> Before you analyze anything this week, write down the result that would falsify your hypothesis. Keep it in front of you while you work. If you find yourself hoping for a particular result, you have found the thing this practice is for.</p>
+<p><strong>Key idea.</strong> A claim that cannot be falsified is not a claim; it is a belief.</p>
+<p><strong>Reading.</strong> “False-Positive Psychology” — Simmons, Nelson, &amp; Simonsohn (2011). A short paper about how flexible analysis choices inflate false positives. Read it as a checklist of things to avoid.</p>
+<p><strong>Teaching.</strong> The most important question in causal inference is not “what is the effect?” It is “what result would convince me that I am wrong?” If you cannot answer that question, you are not doing science; you are doing advocacy. Today’s practice is to take a belief you hold and write down the specific evidence that would change your mind. The exercise is uncomfortable, which is the point. The discomfort is the feeling of your belief becoming a claim.</p>
+<hr>
+<h3 id="week-4--reading-pre-prints-and-reaching-out"><a class="header" href="#week-4--reading-pre-prints-and-reaching-out">Week 4 · Reading pre-prints and reaching out</a></h3>
+<p><strong>Practice — flow and circle week.</strong> Find a recent pre-print on arXiv, SSRN, bioRxiv, or medRxiv in a field adjacent to your own — not your own field, an adjacent one. Read the abstract, the introduction, and the conclusion. Write down one question you would ask the authors. Then send it to them. A short, polite email with a specific question is the entire practice. If you do not get a response, that is fine; the practice is the sending, not the reply.</p>
+<p><strong>Attention practice — The outside view.</strong> Before you read the pre-print, write down what you expect the paper to find, based on what you know about the field. Then read it. Compare. The outside view is what you know before you know the specifics.</p>
+<p><strong>Key idea.</strong> The frontier of your field is not in your field.</p>
+<p><strong>Reading.</strong> Any recent pre-print from arXiv stat.ME, arXiv stat.ML, SSRN, or bioRxiv that looks interesting to you. The reading is the practice this week.</p>
+<p><strong>Teaching.</strong> Most people learn from textbooks and published papers, which means they learn what the field knew five years ago. The frontier is in pre-prints, and the people doing the work are reachable. A short email with a specific question is not an imposition; it is a compliment. The worst that happens is silence. The best that happens is a conversation that changes how you think about your own work. This week’s practice is to send one email to one author of one pre-print. That is the whole assignment.</p>
+<hr>
+<h2 id="block-2--causal-foundations"><a class="header" href="#block-2--causal-foundations">Block 2 — Causal Foundations</a></h2>
+<p><strong>Weeks 5–8 · Theme: The grammar of causation · Body-work rhythm: teach, repetition, capacity, flow</strong></p>
+<p><strong>Why this block, why now.</strong> January was about noticing. February is about the vocabulary and the diagrams that let you say precisely what you mean. This block is the grammar of causal inference: the difference between association and causation, the DAG as a tool for stating assumptions, and the potential outcomes framework as a way of defining what you are trying to estimate. None of it is mathematically hard. All of it is conceptually demanding.</p>
+<p><strong>What a newcomer should expect.</strong> Diagrams and definitions. No equations. By the end of the month, you will be able to draw a DAG for a simple problem and explain why a particular variable is a confounder and not a collider.</p>
+<hr>
+<h3 id="week-5--correlation-causation-and-the-ladder-of-causation"><a class="header" href="#week-5--correlation-causation-and-the-ladder-of-causation">Week 5 · Correlation, causation, and the ladder of causation</a></h3>
+<p><strong>Practice — teach week.</strong> Take three correlations from the news or from your work. For each one, draw a DAG with three variables: the treatment, the outcome, and one plausible third variable. Then answer: is the third variable a confounder, a collider, or a mediator? Draw the arrows. Repeat until you can do it without thinking.</p>
+<p><strong>Attention practice — The DAG sketch.</strong> Before you analyze any relationship, draw a DAG. The DAG does not have to be right; it has to be explicit. The act of drawing forces you to state what you believe about the causal structure.</p>
+<p><strong>Key idea.</strong> Correlation is a fact. Causation is a claim about a counterfactual.</p>
+<p><strong>Reading.</strong> “The Book of Why” — Pearl &amp; Mackenzie, Chapter 1. Or, if you prefer a paper: “Causal Diagrams for Empirical Research” — Pearl (1995). The book chapter is more readable.</p>
+<p><strong>Teaching.</strong> The ladder of causation has three rungs: association, intervention, and counterfactual. Most data analysis stops at the first rung. Causal inference is about climbing to the second and third. The DAG is the tool that lets you see which rung you are on. A correlation between two variables is an association. An arrow between them is a claim about intervention. A counterfactual is a claim about what would have happened if things had been different. Today we practice drawing the arrows.</p>
+<hr>
+<h3 id="week-6--dags--drawing-your-assumptions"><a class="header" href="#week-6--dags--drawing-your-assumptions">Week 6 · DAGs — drawing your assumptions</a></h3>
+<p><strong>Practice — repetition week.</strong> Draw DAGs for five different problems from your work or your field. For each one, identify the backdoor paths and the variables you would need to adjust for. Then identify one variable you cannot measure and explain what that means for your analysis. Repeat until drawing a DAG takes less than five minutes.</p>
+<p><strong>Attention practice — The DAG sketch (continued).</strong> This week, draw the DAG before you look at the data. Then draw it again after. Compare. The difference between the two DAGs is what you learned from the data.</p>
+<p><strong>Key idea.</strong> A DAG is a confession of your assumptions.</p>
+<p><strong>Reading.</strong> “Causal Diagrams for Empirical Research” — Pearl (1995). Focus on the backdoor criterion and the examples.</p>
+<p><strong>Teaching.</strong> A DAG is not a picture of reality. It is a picture of what you believe about reality, stated precisely enough that someone else can disagree with you. The backdoor criterion is a rule for identifying a set of variables to adjust for so that the remaining association is causal. If you can block all backdoor paths, you can estimate the effect. If you cannot, you need a different design. Today we practice drawing DAGs until they become a habit.</p>
+<hr>
+<h3 id="week-7--confounders-colliders-and-mediators"><a class="header" href="#week-7--confounders-colliders-and-mediators">Week 7 · Confounders, colliders, and mediators</a></h3>
+<p><strong>Practice — capacity week.</strong> Take a dataset with at least five variables. For each pair of variables, classify the relationship as confounded, collided, or mediated. Then run a simple regression with and without controlling for the third variable. Notice how the coefficient changes. The change is the signature of the causal structure.</p>
+<p><strong>Attention practice — The collider check.</strong> Before you control for a variable, ask: is this a confounder, a collider, or a mediator? If it is a collider, controlling for it will make things worse. If it is a mediator, controlling for it will hide the effect you are trying to measure.</p>
+<p><strong>Key idea.</strong> Controlling for the wrong variable is worse than not controlling at all.</p>
+<p><strong>Reading.</strong> “A Crash Course in Good and Bad Controls” — Cinelli, Forney, &amp; Pearl (2022). A practical guide to the most common mistakes in regression analysis.</p>
+<p><strong>Teaching.</strong> The most common mistake in observational analysis is controlling for a collider. A collider is a variable that is caused by both treatment and outcome. Controlling for it creates a spurious association where none existed. The second most common mistake is controlling for a mediator, which hides the effect you are trying to measure. Today’s practice is to classify every control variable before you use it. If you cannot classify it, do not control for it.</p>
+<hr>
+<h3 id="week-8--potential-outcomes-and-counterfactuals"><a class="header" href="#week-8--potential-outcomes-and-counterfactuals">Week 8 · Potential outcomes and counterfactuals</a></h3>
+<p><strong>Practice — flow and circle week.</strong> Take a causal question from your work. Define the treatment, the outcome, and the potential outcomes under treatment and control. Write down the fundamental problem of causal inference: you can never observe both potential outcomes for the same unit. Then explain how your study design addresses that problem. The circle afterward runs long.</p>
+<p><strong>Attention practice — The counterfactual question.</strong> Before you analyze any effect, ask: what is the counterfactual? What would have happened if the treatment had not occurred? If you cannot answer that question, you do not have a causal question.</p>
+<p><strong>Key idea.</strong> Causal inference is the science of estimating what did not happen.</p>
+<p><strong>Reading.</strong> Chapter 1 of <em>Causal Inference: What If</em> by Hernán and Robins. Focus on the potential outcomes framework and the fundamental problem.</p>
+<p><strong>Teaching.</strong> The potential outcomes framework is the cleanest way to state a causal question. For each unit, there are two potential outcomes: the outcome under treatment and the outcome under control. We can only observe one. The causal effect is the difference between them, and it is fundamentally unobservable for any single unit. The whole enterprise of causal inference is about estimating that difference from groups of units, under assumptions that we state explicitly. Today we practice stating those assumptions.</p>
+<hr>
+<h2 id="block-3--experimental-design"><a class="header" href="#block-3--experimental-design">Block 3 — Experimental Design</a></h2>
+<p><strong>Weeks 9–12 · Theme: The gold standard and its limits · Body-work rhythm: teach, repetition, capacity, flow</strong></p>
+<p><strong>Why this block, why now.</strong> March is when we start designing studies. Randomization is the most powerful tool in the causal inference toolkit, and it is also the most misunderstood. This block is about what randomization buys you, what it does not buy you, and how to design an experiment that answers a question worth asking.</p>
+<p><strong>What a newcomer should expect.</strong> Experimental design, power analysis, and the logic of A/B testing. You will design an experiment, but you will not run one. The design is the practice.</p>
+<hr>
+<h3 id="week-9--rcts--what-they-do-and-dont-tell-you"><a class="header" href="#week-9--rcts--what-they-do-and-dont-tell-you">Week 9 · RCTs — what they do and don’t tell you</a></h3>
+<p><strong>Practice — teach week.</strong> Design a randomized controlled trial for a question from your work. Define the treatment, the control, the outcome, the randomization unit, and the sample size. Then write down three things the trial will not tell you. The list of what it will not tell you is usually longer than the list of what it will.</p>
+<p><strong>Attention practice — The external validity check.</strong> Before you design a trial, ask: who is in the sample, and who is not? What population do you want to generalize to, and how does the sample differ?</p>
+<p><strong>Key idea.</strong> Randomization solves the confounding problem. It does not solve the generalization problem.</p>
+<p><strong>Reading.</strong> “The Surprising World of RCTs” — Deaton &amp; Cartwright (2018). A critical but fair look at what RCTs can and cannot tell us.</p>
+<p><strong>Teaching.</strong> A randomized controlled trial is the gold standard for estimating causal effects, but it is not a magic wand. Randomization breaks the link between treatment and confounders, which means the difference in outcomes between treatment and control is an unbiased estimate of the average treatment effect for the sample. But the sample is not the population, the treatment in the trial is not the treatment in the world, and the outcome in the trial is not the outcome that matters. Today we design a trial and then list everything it will not tell us.</p>
+<hr>
+<h3 id="week-10--ab-testing-and-online-experiments"><a class="header" href="#week-10--ab-testing-and-online-experiments">Week 10 · A/B testing and online experiments</a></h3>
+<p><strong>Practice — repetition week.</strong> Take three A/B tests from your work or from a public case study. For each one, identify the treatment, the outcome, the randomization unit, and the metric. Then ask: what is the counterfactual? What would have happened if the treatment had not been deployed? Write down one way the test could be misleading.</p>
+<p><strong>Attention practice — The metric check.</strong> Before you run an A/B test, ask: is this metric a proxy for what we actually care about? If it is a proxy, what is the gap between the proxy and the thing itself?</p>
+<p><strong>Key idea.</strong> An A/B test is an RCT with a business model attached.</p>
+<p><strong>Reading.</strong> “Trustworthy Online Controlled Experiments” — Kohavi, Tang, &amp; Xu, Chapter 1. A practical guide to the design and analysis of online experiments.</p>
+<p><strong>Teaching.</strong> A/B testing is the most common form of experimentation in industry, and it is also the most commonly misused. The treatment is usually a product change, the outcome is usually a click or a purchase, and the randomization unit is usually the user. The fundamental problem is the same as in any RCT: you can only observe one potential outcome per unit. The difference is that the stakes are lower, the sample sizes are larger, and the metrics are often proxies. Today we practice identifying the proxy and asking what it misses.</p>
+<hr>
+<h3 id="week-11--factorial-designs-and-heterogeneous-effects"><a class="header" href="#week-11--factorial-designs-and-heterogeneous-effects">Week 11 · Factorial designs and heterogeneous effects</a></h3>
+<p><strong>Practice — capacity week.</strong> Design a 2×2 factorial experiment for a question from your work. Define the two treatments, the four conditions, and the outcome. Then write down what you expect the interaction effect to be. The interaction is usually the most interesting part of a factorial design.</p>
+<p><strong>Attention practice — The heterogeneity question.</strong> Before you analyze an experiment, ask: for whom is this effect largest? The average effect is a summary, not a story.</p>
+<p><strong>Key idea.</strong> The average effect is a useful summary. The heterogeneous effect is a useful decision tool.</p>
+<p><strong>Reading.</strong> “Causal Inference for Statistics, Social, and Biomedical Sciences” — Imbens &amp; Rubin, Chapter 1. Or, for a shorter read: “Heterogeneous Treatment Effects” — Athey &amp; Imbens (2017).</p>
+<p><strong>Teaching.</strong> Most experiments are designed to estimate an average treatment effect. But the average is rarely what a decision-maker needs. They need to know who benefits most, who benefits least, and whether the effect is large enough to justify the cost for a particular subgroup. Factorial designs let you test multiple treatments and their interactions at once. Heterogeneous effects let you see whether the average is hiding a story. Today we design a factorial and predict the interaction.</p>
+<hr>
+<h3 id="week-12--power-analysis-and-sample-size"><a class="header" href="#week-12--power-analysis-and-sample-size">Week 12 · Power analysis and sample size</a></h3>
+<p><strong>Practice — flow and circle week.</strong> Take an experiment you are planning or would like to plan. Run a power analysis: what sample size do you need to detect an effect of the size you care about, with the level of confidence you need? Then ask: what would you do if you could only afford half that sample? The answer is usually a different design.</p>
+<p><strong>Attention practice — The minimum detectable effect.</strong> Before you run any experiment, ask: what is the smallest effect that would change my decision? That is the effect you need to be powered to detect.</p>
+<p><strong>Key idea.</strong> An underpowered study is worse than no study, because it produces a result that looks like evidence but is actually noise.</p>
+<p><strong>Reading.</strong> “Statistical Power and Why It Matters” — any good introduction. Or: Chapter 2 of <em>Mostly Harmless Econometrics</em> by Angrist &amp; Pischke.</p>
+<p><strong>Teaching.</strong> Power analysis is the discipline of asking, before you run the study, whether the study can answer the question. An underpowered study is a waste of time and money, and it is also an ethical problem, because it exposes participants to risk without a reasonable chance of producing useful knowledge. Today we run power analyses for experiments we would actually like to run, and we practice the hard conversation about what to do when the sample is too small.</p>
+<hr>
+<h2 id="block-4--quasi-experimental-methods"><a class="header" href="#block-4--quasi-experimental-methods">Block 4 — Quasi-Experimental Methods</a></h2>
+<p><strong>Weeks 13–16 · Theme: Natural experiments · Body-work rhythm: teach, repetition, capacity, flow</strong></p>
+<p><strong>Why this block, why now.</strong> April is when we learn to find experiments that nature has already run. Most causal questions cannot be answered with randomization, either because it is unethical, impractical, or too expensive. Quasi-experimental methods exploit variation that is as-good-as-random — policy changes, thresholds, timing, and instruments — to estimate causal effects. This is the block that turns a data analyst into a causal engineer.</p>
+<p><strong>What a newcomer should expect.</strong> Four methods in four weeks: difference-in-differences, instrumental variables, regression discontinuity, and synthetic control. Each one has a different logic and a different set of assumptions. The practice is to apply each method to a real or simulated dataset.</p>
+<hr>
+<h3 id="week-13--difference-in-differences"><a class="header" href="#week-13--difference-in-differences">Week 13 · Difference-in-differences</a></h3>
+<p><strong>Practice — teach week.</strong> Find a policy change that affected one group but not another — a minimum wage increase, a new regulation, a marketing campaign in one region but not another. Construct a 2×2 table of treated/untreated and before/after. Calculate the difference-in-differences estimate. Then plot the pre-trends and ask: do they look parallel?</p>
+<p><strong>Attention practice — The parallel trends test.</strong> Before you trust a DiD estimate, plot the outcome over time for both groups. If the trends are not parallel before the treatment, the DiD estimate is suspect.</p>
+<p><strong>Key idea.</strong> Difference-in-differences is a comparison of changes, not a comparison of levels.</p>
+<p><strong>Reading.</strong> “Difference-in-Differences with Variation in Treatment Timing” — Goodman-Bacon (2021). A modern treatment of a classic method.</p>
+<p><strong>Teaching.</strong> Difference-in-differences is the workhorse of policy evaluation. The logic is simple: if the treated group and the control group were on parallel trends before the treatment, then any divergence after the treatment can be attributed to the treatment. The key assumption is parallel trends, and it is untestable. But you can test the pre-trends, and you can run placebo tests. Today we calculate a DiD estimate and then try to break it.</p>
+<hr>
+<h3 id="week-14--instrumental-variables"><a class="header" href="#week-14--instrumental-variables">Week 14 · Instrumental variables</a></h3>
+<p><strong>Practice — repetition week.</strong> Find a candidate instrument for a causal question. The instrument must affect the treatment but have no direct effect on the outcome except through the treatment. Write down the exclusion restriction and the relevance condition. Then ask: is the instrument plausible? What would violate the exclusion restriction?</p>
+<p><strong>Attention practice — The exclusion restriction check.</strong> Before you use an instrument, ask: is there any plausible path from the instrument to the outcome that does not go through the treatment? If there is, the instrument is invalid.</p>
+<p><strong>Key idea.</strong> An instrument is a source of variation that is as-good-as-random.</p>
+<p><strong>Reading.</strong> “Instrumental Variables” — Angrist, Imbens, &amp; Rubin (1996). The classic paper on the LATE framework.</p>
+<p><strong>Teaching.</strong> Instrumental variables is the method you use when you cannot randomize but you can find a source of variation that is as-good-as-random. The classic example is the draft lottery: whether you were drafted is an instrument for military service, because the lottery is random and the draft affects service. The key assumption is the exclusion restriction: the instrument affects the outcome only through the treatment. Today we find instruments and try to break them.</p>
+<hr>
+<h3 id="week-15--regression-discontinuity"><a class="header" href="#week-15--regression-discontinuity">Week 15 · Regression discontinuity</a></h3>
+<p><strong>Practice — capacity week.</strong> Find a threshold rule — a test score cutoff, an age cutoff, a size cutoff — that determines treatment. Plot the outcome against the running variable. Look for a discontinuity at the threshold. If there is one, estimate the effect. If there is not, explain why.</p>
+<p><strong>Attention practice — The continuity check.</strong> Before you trust an RDD estimate, check that the running variable is continuous at the threshold. If units can manipulate their position relative to the threshold, the design is invalid.</p>
+<p><strong>Key idea.</strong> Regression discontinuity exploits the fact that units just above and just below a threshold are nearly identical, except for the treatment.</p>
+<p><strong>Reading.</strong> “Regression Discontinuity Designs: A Guide to Practice” — Imbens &amp; Lemieux (2008). A practical guide.</p>
+<p><strong>Teaching.</strong> Regression discontinuity is the closest thing to a randomized experiment that you can find in observational data. The logic is that units just above the threshold and just below the threshold are nearly identical in every way except for the treatment. The key assumption is that the running variable is continuous at the threshold, which means nobody can manipulate their position. Today we plot the running variable and look for the discontinuity.</p>
+<hr>
+<h3 id="week-16--synthetic-control"><a class="header" href="#week-16--synthetic-control">Week 16 · Synthetic control</a></h3>
+<p><strong>Practice — flow and circle week.</strong> Find a case where a single unit received a treatment — a city, a country, a company — and many other units did not. Construct a synthetic control: a weighted combination of untreated units that matches the treated unit on pre-treatment outcomes. Then compare the treated unit to its synthetic control after the treatment. The difference is the effect.</p>
+<p><strong>Attention practice — The pre-treatment fit.</strong> Before you trust a synthetic control estimate, check the pre-treatment fit. If the synthetic control does not match the treated unit before the treatment, it is not a valid counterfactual.</p>
+<p><strong>Key idea.</strong> Synthetic control is a way to construct a counterfactual for a single treated unit.</p>
+<p><strong>Reading.</strong> “Synthetic Control Methods for Comparative Case Studies” — Abadie, Diamond, &amp; Hainmueller (2010). The classic paper.</p>
+<p><strong>Teaching.</strong> Synthetic control is the method you use when you have one treated unit and many untreated units, and you want to know what would have happened to the treated unit if it had not been treated. The synthetic control is a weighted average of the untreated units that matches the treated unit on pre-treatment outcomes. The key assumption is that the synthetic control is a valid counterfactual, which you check by looking at the pre-treatment fit. Today we build a synthetic control and try to break it.</p>
+<hr>
+<h2 id="block-5--observational-methods"><a class="header" href="#block-5--observational-methods">Block 5 — Observational Methods</a></h2>
+<p><strong>Weeks 17–20 · Theme: When you can only observe · Body-work rhythm: teach, repetition, capacity, flow</strong></p>
+<p><strong>Why this block, why now.</strong> May is when we confront the hardest problem in causal inference: what do you do when you cannot randomize, cannot find a natural experiment, and can only observe? This block is about the methods that let you make causal claims from observational data, and the sensitivity analyses that tell you how much those claims depend on assumptions you cannot test.</p>
+<p><strong>What a newcomer should expect.</strong> Propensity scores, matching, weighting, sensitivity analysis, and negative controls. This is the most technically demanding block of the year, and it is also the most practically useful for people working with real-world data.</p>
+<hr>
+<h3 id="week-17--propensity-scores-and-matching"><a class="header" href="#week-17--propensity-scores-and-matching">Week 17 · Propensity scores and matching</a></h3>
+<p><strong>Practice — teach week.</strong> Take an observational dataset with a binary treatment. Estimate the propensity score: the probability of treatment given covariates. Then match treated units to control units with similar propensity scores. Compare the matched sample to the full sample. Did matching change the estimate?</p>
+<p><strong>Attention practice — The balance check.</strong> After matching, check whether the covariates are balanced between treated and control. If they are not, the matching did not work.</p>
+<p><strong>Key idea.</strong> The propensity score is a way to summarize many covariates into one dimension.</p>
+<p><strong>Reading.</strong> “The Central Role of the Propensity Score in Observational Studies for Causal Effects” — Rosenbaum &amp; Rubin (1983). The classic paper.</p>
+<p><strong>Teaching.</strong> The propensity score is the probability of receiving treatment given a set of covariates. It is a way to reduce a high-dimensional matching problem to a one-dimensional problem. If two units have the same propensity score, they are equally likely to receive treatment, which means the treatment assignment is as-good-as-random within propensity score strata. Today we estimate propensity scores and check balance.</p>
+<hr>
+<h3 id="week-18--weighting-and-doubly-robust-methods"><a class="header" href="#week-18--weighting-and-doubly-robust-methods">Week 18 · Weighting and doubly robust methods</a></h3>
+<p><strong>Practice — repetition week.</strong> Take the same dataset from last week. Instead of matching, use inverse probability weighting: weight each unit by the inverse of its propensity score. Then estimate the treatment effect. Compare the weighted estimate to the matched estimate. Then try a doubly robust method, which combines weighting and regression. Compare all three.</p>
+<p><strong>Attention practice — The weight check.</strong> After weighting, check the distribution of weights. If a few units have very large weights, the estimate is fragile.</p>
+<p><strong>Key idea.</strong> Doubly robust methods give you two chances to be right.</p>
+<p><strong>Reading.</strong> “Doubly Robust Estimation of Causal Effects” — Funk et al. (2011). A clear introduction.</p>
+<p><strong>Teaching.</strong> Inverse probability weighting is a way to create a pseudo-population in which treatment is independent of covariates. Doubly robust methods combine weighting and regression, so that the estimate is consistent if either the propensity model or the outcome model is correct. This is a useful property, but it is not a license to be sloppy. Today we compare matching, weighting, and doubly robust estimation on the same data.</p>
+<hr>
+<h3 id="week-19--sensitivity-analysis"><a class="header" href="#week-19--sensitivity-analysis">Week 19 · Sensitivity analysis</a></h3>
+<p><strong>Practice — capacity week.</strong> Take a causal estimate from your work. Run a sensitivity analysis: how strong would an unmeasured confounder have to be to explain away the effect? Use the E-value, which is the minimum strength of association that an unmeasured confounder would need to have with both treatment and outcome to fully explain away the observed effect. Calculate it. Then ask: is that plausible?</p>
+<p><strong>Attention practice — The sensitivity audit.</strong> After every observational estimate, ask: how much would the result change if there were an unmeasured confounder? If the answer is “a little,” you have a robust result. If the answer is “a lot,” you have a fragile one.</p>
+<p><strong>Key idea.</strong> Every observational estimate is a claim that depends on assumptions. Sensitivity analysis tells you how much.</p>
+<p><strong>Reading.</strong> “Sensitivity Analysis in Observational Research: Introducing the E-Value” — VanderWeele &amp; Ding (2017). A practical guide.</p>
+<p><strong>Teaching.</strong> Sensitivity analysis is the discipline of asking how wrong you could be. The E-value is a simple tool: it tells you how strong an unmeasured confounder would have to be to explain away the observed effect. If the E-value is large, the result is robust. If it is small, the result is fragile. Today we calculate E-values for real estimates and have the hard conversation about what they mean.</p>
+<hr>
+<h3 id="week-20--negative-controls-and-falsification-tests"><a class="header" href="#week-20--negative-controls-and-falsification-tests">Week 20 · Negative controls and falsification tests</a></h3>
+<p><strong>Practice — flow and circle week.</strong> Take a causal design from your work. Identify a negative control outcome — an outcome that should not be affected by the treatment if your design is valid. Test it. If the treatment affects the negative control, your design has a problem. Then identify a placebo test — a fake treatment that should show no effect. Run it. The circle afterward runs long.</p>
+<p><strong>Attention practice — The falsification test.</strong> Before you trust a causal design, ask: what test would this design fail if the assumptions were wrong? Then run that test.</p>
+<p><strong>Key idea.</strong> A design that cannot fail is not a design.</p>
+<p><strong>Reading.</strong> “Negative Controls: A Tool for Detecting Confounding and Bias in Observational Studies” — Lipsitch, Tchetgen, &amp; Cohen (2010). A clear introduction.</p>
+<p><strong>Teaching.</strong> Negative controls are the cheapest and most powerful falsification tests available. A negative control outcome is an outcome that should not be affected by the treatment if the causal design is valid. If the treatment affects the negative control, the design is broken. A placebo test is the same idea with a fake treatment. Today we design negative controls and placebo tests for real studies, and we practice the discipline of trying to break our own results.</p>
+<hr>
+<h2 id="block-6--machine-learning-and-causality"><a class="header" href="#block-6--machine-learning-and-causality">Block 6 — Machine Learning and Causality</a></h2>
+<p><strong>Weeks 21–24 · Theme: Scaling causal inference · Body-work rhythm: teach, repetition, capacity, flow</strong></p>
+<p><strong>Why this block, why now.</strong> June is when we bring in the machines. Machine learning has transformed causal inference in the last decade, mostly by making it possible to estimate heterogeneous treatment effects at scale. This block is about the intersection of ML and causality: causal forests, double/debiased machine learning, targeted maximum likelihood estimation, and causal discovery.</p>
+<p><strong>What a newcomer should expect.</strong> This is the most technical block of the year. You will need to be comfortable with basic regression and basic ML concepts. If you are not, pair up with someone who is.</p>
+<hr>
+<h3 id="week-21--causal-forests-and-heterogeneous-treatment-effects"><a class="header" href="#week-21--causal-forests-and-heterogeneous-treatment-effects">Week 21 · Causal forests and heterogeneous treatment effects</a></h3>
+<p><strong>Practice — teach week.</strong> Take an experiment or observational study with a binary treatment. Use a causal forest (or a similar method) to estimate the conditional average treatment effect for each unit. Then plot the distribution of estimated effects. Is the effect homogeneous or heterogeneous? Who benefits most?</p>
+<p><strong>Attention practice — The heterogeneity plot.</strong> Before you report an average effect, plot the distribution of effects. The average is a summary; the distribution is the story.</p>
+<p><strong>Key idea.</strong> Machine learning can find the subgroups where the effect is largest.</p>
+<p><strong>Reading.</strong> “Estimation and Inference of Heterogeneous Treatment Effects using Random Forests” — Wager &amp; Athey (2018). The paper that introduced causal forests.</p>
+<p><strong>Teaching.</strong> Causal forests are a machine learning method for estimating heterogeneous treatment effects. They work by recursively partitioning the data into subgroups with similar treatment effects, and then estimating the effect within each subgroup. The result is a distribution of effects rather than a single average. This is useful for targeting: if you know who benefits most, you can allocate resources more efficiently. Today we estimate a causal forest and plot the distribution.</p>
+<hr>
+<h3 id="week-22--doubledebiased-machine-learning"><a class="header" href="#week-22--doubledebiased-machine-learning">Week 22 · Double/debiased machine learning</a></h3>
+<p><strong>Practice — repetition week.</strong> Take an observational dataset with many covariates. Use double/debiased machine learning to estimate the treatment effect. The method uses ML to estimate the nuisance functions — the propensity score and the outcome model — while preserving valid inference on the causal parameter. Compare the estimate to a simple regression.</p>
+<p><strong>Attention practice — The nuisance check.</strong> Before you trust a double ML estimate, check that the nuisance models are well-specified. If they are not, the estimate may be biased.</p>
+<p><strong>Key idea.</strong> Double ML lets you use flexible models without sacrificing valid inference.</p>
+<p><strong>Reading.</strong> “Double/Debiased Machine Learning for Treatment and Structural Parameters” — Chernozhukov et al. (2018). The foundational paper.</p>
+<p><strong>Teaching.</strong> Double/debiased machine learning solves a problem that has plagued causal inference for decades: how do you use flexible models to control for confounders without overfitting? The answer is sample splitting and orthogonalization. The method uses one part of the data to estimate the nuisance functions and another part to estimate the causal parameter, and it debiases the estimate so that inference is valid. Today we run double ML on a real dataset and compare it to a simple regression.</p>
+<hr>
+<h3 id="week-23--targeted-maximum-likelihood-estimation"><a class="header" href="#week-23--targeted-maximum-likelihood-estimation">Week 23 · Targeted maximum likelihood estimation</a></h3>
+<p><strong>Practice — capacity week.</strong> Use targeted maximum likelihood estimation (TMLE) to estimate a causal effect from an observational dataset. TMLE is a doubly robust method that combines outcome regression and propensity score weighting, and it is particularly useful when the outcome is bounded or when the effect is heterogeneous. Compare the TMLE estimate to the double ML estimate.</p>
+<p><strong>Attention practice — The bounds check.</strong> Before you trust a TMLE estimate, check whether the estimate is within the bounds of the outcome. If it is not, something is wrong.</p>
+<p><strong>Key idea.</strong> TMLE is a flexible, doubly robust method for causal effect estimation.</p>
+<p><strong>Reading.</strong> “Targeted Maximum Likelihood Learning” — van der Laan &amp; Rubin (2006). The foundational paper.</p>
+<p><strong>Teaching.</strong> TMLE is a doubly robust method that is particularly useful when the outcome is bounded or when the effect is heterogeneous. It works by updating an initial estimate of the outcome model in a way that targets the causal parameter of interest. The result is an estimate that is consistent if either the outcome model or the propensity model is correct. Today we run TMLE on a real dataset and compare it to other methods.</p>
+<hr>
+<h3 id="week-24--causal-discovery-from-observational-data"><a class="header" href="#week-24--causal-discovery-from-observational-data">Week 24 · Causal discovery from observational data</a></h3>
+<p><strong>Practice — flow and circle week.</strong> Take an observational dataset with many variables. Use a causal discovery algorithm — PC, GES, or LiNGAM — to learn the causal graph from the data. Then compare the learned graph to your prior beliefs. Where do they differ? The differences are the surprises.</p>
+<p><strong>Attention practice — The prior graph.</strong> Before you run causal discovery, draw the graph you believe. Then compare it to the learned graph. The comparison is the lesson.</p>
+<p><strong>Key idea.</strong> Causal discovery is the art of learning the graph from the data, rather than assuming it.</p>
+<p><strong>Reading.</strong> “Causation, Prediction, and Search” — Spirtes, Glymour, &amp; Scheines, Chapter 1. Or, for a shorter read: “Causal Discovery” — any recent review.</p>
+<p><strong>Teaching.</strong> Causal discovery is the most ambitious part of causal inference: instead of assuming a causal graph and estimating the effect, you learn the graph from the data. The algorithms are based on conditional independence tests, score functions, or non-Gaussianity assumptions. The results are often unstable, and they should always be compared to prior knowledge. But the exercise of comparing the learned graph to your prior beliefs is one of the most useful ways to find surprises. Today we run causal discovery and compare the results to our priors.</p>
+<hr>
+<h2 id="block-7--measurement-and-data-quality"><a class="header" href="#block-7--measurement-and-data-quality">Block 7 — Measurement and Data Quality</a></h2>
+<p><strong>Weeks 25–28 · Theme: Is the data telling the truth? · Body-work rhythm: teach, repetition, capacity, flow</strong></p>
+<p><strong>Why this block, why now.</strong> July is when we confront the least glamorous and most important part of causal inference: the data itself. Measurement error, missing data, data provenance, and reproducibility are not optional topics. They are the foundation on which every causal claim rests. A brilliant analysis of bad data is worse than a simple analysis of good data.</p>
+<p><strong>What a newcomer should expect.</strong> Practical data quality work. You will audit a dataset, trace its provenance, and run a missing data analysis. This is the block that separates people who do causal inference from people who talk about it.</p>
+<hr>
+<h3 id="week-25--measurement-error-and-its-consequences"><a class="header" href="#week-25--measurement-error-and-its-consequences">Week 25 · Measurement error and its consequences</a></h3>
+<p><strong>Practice — teach week.</strong> Take a dataset with a continuous variable. Add measurement error to it — random noise, systematic bias, or both. Then estimate a causal effect with and without the error. How much does the estimate change? The answer is usually more than you expect.</p>
+<p><strong>Attention practice — The measurement audit.</strong> Before you analyze any variable, ask: how was this measured? What is the error rate? Is the error random or systematic?</p>
+<p><strong>Key idea.</strong> Measurement error attenuates effects and inflates uncertainty.</p>
+<p><strong>Reading.</strong> “Measurement Error and Misclassification” — any good introduction. Or: Chapter 9 of <em>Causal Inference: What If</em>.</p>
+<p><strong>Teaching.</strong> Measurement error is the silent killer of causal inference. Random error attenuates effects toward zero; systematic error can bias effects in any direction. Most datasets have both. The practical consequence is that many published effects are smaller than the true effects, and many null results are actually attenuated true effects. Today we add measurement error to a dataset and watch what happens.</p>
+<hr>
+<h3 id="week-26--missing-data-and-multiple-imputation"><a class="header" href="#week-26--missing-data-and-multiple-imputation">Week 26 · Missing data and multiple imputation</a></h3>
+<p><strong>Practice — repetition week.</strong> Take a dataset with missing values. Analyze it three ways: complete case analysis, mean imputation, and multiple imputation. Compare the estimates. Then ask: what is the missingness mechanism? Is it missing at random, missing completely at random, or missing not at random? The answer determines which method is valid.</p>
+<p><strong>Attention practice — The missingness question.</strong> Before you analyze any dataset, ask: why is this data missing? The answer is often more important than the data itself.</p>
+<p><strong>Key idea.</strong> Missing data is not a nuisance; it is a source of information.</p>
+<p><strong>Reading.</strong> “Missing Data: A Gentle Introduction” — any good introduction. Or: Chapter 10 of <em>Causal Inference: What If</em>.</p>
+<p><strong>Teaching.</strong> Missing data is ubiquitous and almost always mishandled. Complete case analysis is the default in most software, and it is only valid when the data are missing completely at random, which is almost never. Multiple imputation is the modern standard, but it requires the missingness mechanism to be missing at random. If the data are missing not at random, no method can fully correct the bias. Today we analyze a dataset three ways and compare the results.</p>
+<hr>
+<h3 id="week-27--data-provenance-and-reproducibility"><a class="header" href="#week-27--data-provenance-and-reproducibility">Week 27 · Data provenance and reproducibility</a></h3>
+<p><strong>Practice — capacity week.</strong> Take a published paper with a causal claim. Trace the data back to its source. Where did it come from? Who collected it? How was it processed? Can you reproduce the analysis? If you cannot, what is missing?</p>
+<p><strong>Attention practice — The provenance question.</strong> Before you trust any analysis, ask: where did the data come from? The answer is often more interesting than the analysis.</p>
+<p><strong>Key idea.</strong> A result that cannot be reproduced is not a result.</p>
+<p><strong>Reading.</strong> “Reproducibility and Replicability in Science” — any recent review. Or: “The ReproNim Perspective” — any paper on reproducible neuroimaging.</p>
+<p><strong>Teaching.</strong> Data provenance is the chain of custody from the real world to the dataset. Most published analyses do not include enough information to reproduce the result, which means the result is not verifiable. This is not a minor problem. It is the difference between science and storytelling. Today we trace a published analysis back to its source and try to reproduce it.</p>
+<hr>
+<h3 id="week-28--auditing-data-pipelines"><a class="header" href="#week-28--auditing-data-pipelines">Week 28 · Auditing data pipelines</a></h3>
+<p><strong>Practice — flow and circle week.</strong> Take a data pipeline from your work. Map every step: where the data comes from, how it is cleaned, how it is transformed, how it is analyzed. Then identify the points where errors could be introduced. The map is the audit. The circle afterward runs long.</p>
+<p><strong>Attention practice — The pipeline map.</strong> Before you trust any dataset, map the pipeline that produced it. The map is the first step in the audit.</p>
+<p><strong>Key idea.</strong> Data quality is a process, not a property.</p>
+<p><strong>Reading.</strong> “Data Pipeline Auditing” — any practical guide. Or: “The Data Linter” — any paper on automated data quality checks.</p>
+<p><strong>Teaching.</strong> Data quality is not something a dataset has or does not have. It is something a pipeline produces or fails to produce. Auditing a data pipeline means mapping every step and identifying the points where errors could be introduced. This is the least glamorous work in causal inference, and it is the work that prevents the most embarrassing mistakes. Today we map a pipeline and find the weak points.</p>
+<hr>
+<h2 id="block-8--applied-domains-science-and-engineering"><a class="header" href="#block-8--applied-domains-science-and-engineering">Block 8 — Applied Domains: Science and Engineering</a></h2>
+<p><strong>Weeks 29–32 · Theme: What do other fields know? · Body-work rhythm: teach, repetition, capacity, flow</strong></p>
+<p><strong>Why this block, why now.</strong> August is when we leave our own fields and learn from others. Causal inference is not owned by any one discipline. Physicists, biologists, climate scientists, and social scientists have all developed methods for causal reasoning that are useful in business and industry. This block is about cross-pollination: reading papers from adjacent fields and asking what they know that we do not.</p>
+<p><strong>What a newcomer should expect.</strong> Four weeks of reading and discussing papers from four different fields. No new methods. The practice is to read a paper from another field and translate its methods into your own domain.</p>
+<hr>
+<h3 id="week-29--physics-and-engineering"><a class="header" href="#week-29--physics-and-engineering">Week 29 · Physics and engineering</a></h3>
+<p><strong>Practice — teach week.</strong> Find a paper from physics or engineering that uses causal reasoning — causal discovery in complex systems, causal inference in materials science, causal models in control theory. Read it. Then translate the method into your own domain. What would it look like to apply this method to your work?</p>
+<p><strong>Attention practice — The translation question.</strong> Before you read a paper from another field, ask: what is the causal question they are asking? Then ask: what is the analogous question in my field?</p>
+<p><strong>Key idea.</strong> Every field has a version of the same problem.</p>
+<p><strong>Reading.</strong> A recent pre-print from arXiv physics or engineering that uses causal methods. The reading is the practice.</p>
+<p><strong>Teaching.</strong> Physics and engineering have been doing causal reasoning for a long time, mostly under different names: perturbation analysis, sensitivity analysis, system identification. The methods are often more rigorous than what is used in business and social science. Today we read a paper from physics or engineering and ask what we can steal.</p>
+<hr>
+<h3 id="week-30--biology-and-medicine"><a class="header" href="#week-30--biology-and-medicine">Week 30 · Biology and medicine</a></h3>
+<p><strong>Practice — repetition week.</strong> Find a paper from biology or medicine that uses causal inference — Mendelian randomization, target trial emulation, causal mediation analysis. Read it. Then ask: what is the treatment, the outcome, and the confounder? How did they handle confounding?</p>
+<p><strong>Attention practice — The target trial.</strong> Before you analyze an observational dataset, ask: what would the target trial look like? Who would be randomized, to what, and with what outcome?</p>
+<p><strong>Key idea.</strong> The target trial framework is the best way to design an observational study.</p>
+<p><strong>Reading.</strong> “Target Trial Emulation” — Hernán &amp; Robins (2016). A clear introduction to the framework.</p>
+<p><strong>Teaching.</strong> Medicine has developed some of the most rigorous methods for causal inference from observational data, mostly because it cannot randomize everything. The target trial framework is the most useful of these methods: before you analyze observational data, imagine the randomized trial you would run if you could. Then emulate it. Today we read a paper from medicine and translate the framework.</p>
+<hr>
+<h3 id="week-31--climate-and-environmental-science"><a class="header" href="#week-31--climate-and-environmental-science">Week 31 · Climate and environmental science</a></h3>
+<p><strong>Practice — capacity week.</strong> Find a paper from climate science that uses causal or attribution methods — detection and attribution, causal discovery in climate networks, counterfactual climate modeling. Read it. Then ask: what is the counterfactual? How do they construct it?</p>
+<p><strong>Attention practice — The counterfactual climate.</strong> Before you attribute any effect to climate change, ask: what would the climate have looked like without the forcing? The counterfactual is the whole game.</p>
+<p><strong>Key idea.</strong> Attribution is causal inference at planetary scale.</p>
+<p><strong>Reading.</strong> A recent paper from climate science on detection and attribution. The reading is the practice.</p>
+<p><strong>Teaching.</strong> Climate science has developed some of the most sophisticated methods for causal attribution, mostly because the stakes are high and the data are messy. The core method is counterfactual modeling: run the climate model with and without the forcing, and compare the results. This is causal inference at planetary scale, and the logic is the same as in a clinical trial. Today we read a paper from climate science and ask what we can learn.</p>
+<hr>
+<h3 id="week-32--social-science-and-policy"><a class="header" href="#week-32--social-science-and-policy">Week 32 · Social science and policy</a></h3>
+<p><strong>Practice — flow and circle week.</strong> Find a paper from social science or policy evaluation that uses a quasi-experimental method — DiD, RDD, IV, synthetic control. Read it. Then ask: what is the identifying assumption? How did they test it? The circle afterward runs long.</p>
+<p><strong>Attention practice — The identifying assumption.</strong> Before you trust any quasi-experimental estimate, ask: what is the assumption that makes this design valid? Then ask: did they test it?</p>
+<p><strong>Key idea.</strong> Every quasi-experiment rests on an assumption that cannot be fully tested.</p>
+<p><strong>Reading.</strong> A recent paper from social science or policy evaluation. The reading is the practice.</p>
+<p><strong>Teaching.</strong> Social science and policy evaluation have developed the quasi-experimental methods that are most useful in business and industry: DiD, RDD, IV, synthetic control. The methods are well-suited to the problems that businesses face, because businesses often have policy changes, thresholds, and natural experiments. Today we read a paper from social science and ask what we can apply.</p>
+<hr>
+<h2 id="block-9--applied-domains-business-and-industry"><a class="header" href="#block-9--applied-domains-business-and-industry">Block 9 — Applied Domains: Business and Industry</a></h2>
+<p><strong>Weeks 33–36 · Theme: What makes a decision better? · Body-work rhythm: teach, repetition, capacity, flow</strong></p>
+<p><strong>Why this block, why now.</strong> September is when we bring it home. The previous eight months have been about methods and domains. This month is about application: how do you use causal inference to make better decisions in business and industry? This is not about sales. It is about the full range of business problems: marketing, operations, product development, pricing, and strategy.</p>
+<p><strong>What a newcomer should expect.</strong> Case studies and applications. You will take a business problem from your work and design a causal study to answer it. The practice is the design, not the execution.</p>
+<hr>
+<h3 id="week-33--marketing-and-sales--beyond-the-numbers-game"><a class="header" href="#week-33--marketing-and-sales--beyond-the-numbers-game">Week 33 · Marketing and sales — beyond the numbers game</a></h3>
+<p><strong>Practice — teach week.</strong> Take a marketing campaign or sales process from your work. Design a causal study to answer: what actually causes someone to buy? Not “what correlates with purchase” — what causes it. Identify the treatment, the outcome, and the confounders. Then design an experiment or quasi-experiment to estimate the effect.</p>
+<p><strong>Attention practice — The cause question.</strong> Before you optimize any campaign, ask: what is the causal mechanism? What would have to be true for this campaign to work?</p>
+<p><strong>Key idea.</strong> Prospecting is not a numbers game. It is a causal question.</p>
+<p><strong>Reading.</strong> “Causal Inference in Marketing” — any recent review. Or: “The Economics of Privacy” — any paper on the causal effects of marketing.</p>
+<p><strong>Teaching.</strong> Most marketing analytics is correlational: this campaign correlates with that purchase, so let’s do more of it. But correlation is not causation, and the difference matters when you are spending money. A causal approach asks: what would have happened if we had not run the campaign? The answer requires an experiment or a quasi-experiment, and it often surprises people. Today we design a causal study for a marketing or sales problem.</p>
+<hr>
+<h3 id="week-34--operations-and-supply-chain"><a class="header" href="#week-34--operations-and-supply-chain">Week 34 · Operations and supply chain</a></h3>
+<p><strong>Practice — repetition week.</strong> Take an operations problem from your work — a bottleneck, a quality issue, a delivery delay. Design a causal study to identify the driver. What is the treatment? What is the outcome? What are the confounders? How would you estimate the effect?</p>
+<p><strong>Attention practice — The bottleneck question.</strong> Before you optimize any process, ask: what is the causal driver of the outcome? The bottleneck is often not where you think it is.</p>
+<p><strong>Key idea.</strong> Operations is full of natural experiments. Find them.</p>
+<p><strong>Reading.</strong> “Causal Inference in Operations Management” — any recent review. Or: “The Toyota Production System” — any paper on causal drivers of quality.</p>
+<p><strong>Teaching.</strong> Operations and supply chain are full of natural experiments: process changes, supplier switches, policy changes. Most companies analyze these changes with before-after comparisons, which are confounded by trends and seasonality. A causal approach uses DiD, RDD, or synthetic control to estimate the effect. Today we design a causal study for an operations problem.</p>
+<hr>
+<h3 id="week-35--product-development--what-makes-users-adopt"><a class="header" href="#week-35--product-development--what-makes-users-adopt">Week 35 · Product development — what makes users adopt?</a></h3>
+<p><strong>Practice — capacity week.</strong> Take a product feature or a design change from your work. Design an A/B test or a quasi-experiment to estimate the causal effect on adoption, retention, or engagement. Then ask: what is the metric that matters? Is it a proxy? What does it miss?</p>
+<p><strong>Attention practice — The adoption question.</strong> Before you optimize a product, ask: what causes someone to adopt it? Not “what correlates with adoption” — what causes it.</p>
+<p><strong>Key idea.</strong> Product development is a sequence of causal questions.</p>
+<p><strong>Reading.</strong> “Trustworthy Online Controlled Experiments” — Kohavi, Tang, &amp; Xu, Chapter 2. Or: “The Surprising Power of Online Experiments” — any recent review.</p>
+<p><strong>Teaching.</strong> Product development is a sequence of causal questions: does this feature cause users to stay? Does this design cause them to convert? Does this change cause them to recommend? Most product teams answer these questions with A/B tests, which is the right instinct. But A/B tests are often underpowered, poorly designed, or measuring the wrong metric. Today we design a causal study for a product question and critique the metric.</p>
+<hr>
+<h3 id="week-36--pricing-and-demand--elasticity-experiments-and-natural-experiments"><a class="header" href="#week-36--pricing-and-demand--elasticity-experiments-and-natural-experiments">Week 36 · Pricing and demand — elasticity, experiments, and natural experiments</a></h3>
+<p><strong>Practice — flow and circle week.</strong> Take a pricing question from your work. Design a causal study to estimate price elasticity. Can you run an experiment? Can you find a natural experiment? What are the confounders? What is the counterfactual? The circle afterward runs long.</p>
+<p><strong>Attention practice — The elasticity question.</strong> Before you change a price, ask: what is the causal effect of price on demand? The answer is almost never what you expect.</p>
+<p><strong>Key idea.</strong> Price elasticity is a causal parameter, not a correlation.</p>
+<p><strong>Reading.</strong> “The Economics of Price Elasticity” — any good introduction. Or: “Causal Inference in Pricing” — any recent review.</p>
+<p><strong>Teaching.</strong> Pricing is one of the most consequential and least causal areas of business analytics. Most companies estimate elasticity from historical data, which is confounded by seasonality, promotions, and competitor actions. A causal approach uses experiments or natural experiments to estimate the effect of price on demand. The results are often surprising, because the correlation between price and demand is usually driven by confounders. Today we design a causal study for a pricing question.</p>
+<hr>
+<h2 id="block-10--communication-and-decision-making"><a class="header" href="#block-10--communication-and-decision-making">Block 10 — Communication and Decision-Making</a></h2>
+<p><strong>Weeks 37–40 · Theme: From insight to action · Body-work rhythm: teach, repetition, capacity, flow</strong></p>
+<p><strong>Why this block, why now.</strong> October is when we learn to communicate. A causal finding that nobody understands is a causal finding that nobody uses. This block is about the last mile: writing, visualizing, and deciding. It is also about the hardest part of causal inference: communicating uncertainty without losing trust.</p>
+<p><strong>What a newcomer should expect.</strong> Writing and presentation exercises. You will write a one-page summary of a causal finding, design a visualization, and make a decision under uncertainty.</p>
+<hr>
+<h3 id="week-37--writing-causal-findings-for-different-audiences"><a class="header" href="#week-37--writing-causal-findings-for-different-audiences">Week 37 · Writing causal findings for different audiences</a></h3>
+<p><strong>Practice — teach week.</strong> Take a causal finding from your work. Write three versions: one for a technical audience, one for a management audience, and one for a general audience. The technical version can use jargon. The management version cannot. The general version must be understandable to a smart person who has never heard of a DAG.</p>
+<p><strong>Attention practice — The one-sentence test.</strong> Before you write anything, write the finding in one sentence. If you cannot, you do not understand it yet.</p>
+<p><strong>Key idea.</strong> If you cannot explain it in one sentence, you do not understand it.</p>
+<p><strong>Reading.</strong> “The Sense of Style” — Pinker, Chapter 1. Or: “Writing for Busy Readers” — any good guide.</p>
+<p><strong>Teaching.</strong> Most causal findings are communicated badly, which means they are not used. The problem is usually not the finding; it is the translation. A technical audience wants the method, the assumptions, and the sensitivity analysis. A management audience wants the decision, the uncertainty, and the recommendation. A general audience wants the story. Today we write the same finding three ways.</p>
+<hr>
+<h3 id="week-38--visualizing-causal-evidence"><a class="header" href="#week-38--visualizing-causal-evidence">Week 38 · Visualizing causal evidence</a></h3>
+<p><strong>Practice — repetition week.</strong> Take a causal finding from your work. Design three visualizations: one for a technical audience, one for a management audience, and one for a general audience. The technical visualization can be a forest plot. The management visualization should be a decision-relevant chart. The general visualization should be a single image that tells the story.</p>
+<p><strong>Attention practice — The chart question.</strong> Before you make any chart, ask: what decision is this chart supposed to inform? If you cannot answer, do not make the chart.</p>
+<p><strong>Key idea.</strong> A good chart answers a question. A bad chart raises one.</p>
+<p><strong>Reading.</strong> “The Truthful Art” — Cairo, Chapter 1. Or: “Storytelling with Data” — Knaflic, Chapter 1.</p>
+<p><strong>Teaching.</strong> Visualization is not decoration. It is communication. A good chart answers a specific question for a specific audience. A bad chart raises questions it cannot answer. Causal evidence is particularly hard to visualize because it involves uncertainty, assumptions, and counterfactuals. Today we design three visualizations for the same finding and critique each other’s work.</p>
+<hr>
+<h3 id="week-39--decision-theory-and-value-of-information"><a class="header" href="#week-39--decision-theory-and-value-of-information">Week 39 · Decision theory and value of information</a></h3>
+<p><strong>Practice — capacity week.</strong> Take a decision you are facing at work. Calculate the value of information: how much would you pay to learn the causal effect before you decide? Then ask: is the study worth the cost? The answer is often no, which is a useful thing to learn.</p>
+<p><strong>Attention practice — The decision question.</strong> Before you run any study, ask: what decision will this study inform? If the answer is “none,” do not run the study.</p>
+<p><strong>Key idea.</strong> The value of a causal study is the value of the decision it improves.</p>
+<p><strong>Reading.</strong> “Value of Information Analysis” — any good introduction. Or: “How to Measure Anything” — Hubbard, Chapter 1.</p>
+<p><strong>Teaching.</strong> Most causal studies are run without asking whether the answer is worth the cost. Value of information analysis is a simple framework for answering that question: how much would you pay to learn the answer before you decide? If the answer is less than the cost of the study, do not run the study. Today we calculate the value of information for a real decision.</p>
+<hr>
+<h3 id="week-40--communicating-uncertainty-without-losing-trust"><a class="header" href="#week-40--communicating-uncertainty-without-losing-trust">Week 40 · Communicating uncertainty without losing trust</a></h3>
+<p><strong>Practice — flow and circle week.</strong> Take a causal finding with a wide confidence interval. Write a one-paragraph summary that communicates the uncertainty honestly, without hedging into uselessness and without overselling. Then present it to the group and get feedback. The circle afterward runs long.</p>
+<p><strong>Attention practice — The uncertainty audit.</strong> Before you communicate any estimate, ask: what is the uncertainty? Is it sampling uncertainty, model uncertainty, or identification uncertainty? Each one requires a different kind of communication.</p>
+<p><strong>Key idea.</strong> Honest uncertainty is more trustworthy than false confidence.</p>
+<p><strong>Reading.</strong> “The Signal and the Noise” — Silver, Chapter 1. Or: “Superforecasting” — Tetlock &amp; Gardner, Chapter 1.</p>
+<p><strong>Teaching.</strong> Communicating uncertainty is the hardest part of causal inference, because people want answers and uncertainty is uncomfortable. But false confidence is worse than honest uncertainty, because it leads to bad decisions and lost trust. The key is to distinguish between different kinds of uncertainty: sampling uncertainty, which shrinks with more data; model uncertainty, which requires assumptions; and identification uncertainty, which requires a different design. Today we practice communicating all three.</p>
+<hr>
+<h2 id="block-11--building-a-learning-organization"><a class="header" href="#block-11--building-a-learning-organization">Block 11 — Building a Learning Organization</a></h2>
+<p><strong>Weeks 41–44 · Theme: Scaling curiosity · Body-work rhythm: teach, repetition, capacity, flow</strong></p>
+<p><strong>Why this block, why now.</strong> November is when we zoom out. The previous ten months have been about individual skills. This month is about organizations: how do you build a team, a company, or a field that learns? This is the block that turns a causal engineer into a causal leader.</p>
+<p><strong>What a newcomer should expect.</strong> Discussion and design. You will design a learning agenda for your team, run a meta-analysis, and plan a scaling strategy.</p>
+<hr>
+<h3 id="week-41--creating-a-culture-of-experimentation"><a class="header" href="#week-41--creating-a-culture-of-experimentation">Week 41 · Creating a culture of experimentation</a></h3>
+<p><strong>Practice — teach week.</strong> Take a team or organization you are part of. Assess its culture of experimentation: does it run experiments? Does it learn from them? Does it reward surprise or punish it? Then design one intervention that would improve the culture.</p>
+<p><strong>Attention practice — The culture question.</strong> Before you try to change a culture, ask: what behavior is currently rewarded? The answer is the culture.</p>
+<p><strong>Key idea.</strong> Culture is what gets rewarded, not what gets written on the wall.</p>
+<p><strong>Reading.</strong> “The Lean Startup” — Ries, Chapter 1. Or: “Experimentation Works” — Thomke, Chapter 1.</p>
+<p><strong>Teaching.</strong> Most organizations say they value experimentation and then punish failure. The result is a culture of confirmation, not discovery. Building a culture of experimentation requires changing the incentives: rewarding surprise, celebrating null results, and treating every experiment as a learning opportunity. Today we assess a real culture and design one intervention.</p>
+<hr>
+<h3 id="week-42--designing-a-learning-agenda"><a class="header" href="#week-42--designing-a-learning-agenda">Week 42 · Designing a learning agenda</a></h3>
+<p><strong>Practice — repetition week.</strong> Take a team or organization you are part of. Design a learning agenda: a prioritized list of causal questions that the team needs to answer to make better decisions. For each question, specify the decision it informs, the method you would use, and the cost. Then prioritize.</p>
+<p><strong>Attention practice — The learning question.</strong> Before you add any question to the agenda, ask: what decision would this answer change? If the answer is “none,” drop the question.</p>
+<p><strong>Key idea.</strong> A learning agenda is a list of questions worth answering, not a list of questions you are curious about.</p>
+<p><strong>Reading.</strong> “The Advantage” — Lencioni, Chapter 1. Or: “Learning Agendas” — any good guide.</p>
+<p><strong>Teaching.</strong> Most organizations have too many questions and too few answers. A learning agenda is a way to prioritize: which questions are worth answering, given the decisions they inform and the cost of answering them? The agenda should be short, specific, and tied to decisions. Today we design a learning agenda for a real team.</p>
+<hr>
+<h3 id="week-43--meta-analysis-and-evidence-synthesis"><a class="header" href="#week-43--meta-analysis-and-evidence-synthesis">Week 43 · Meta-analysis and evidence synthesis</a></h3>
+<p><strong>Practice — capacity week.</strong> Take a causal question with multiple studies. Run a meta-analysis: extract the effect sizes, the standard errors, and the sample sizes. Estimate the pooled effect and the heterogeneity. Then ask: what does the heterogeneity tell you?</p>
+<p><strong>Attention practice — The heterogeneity question.</strong> Before you pool studies, ask: are they estimating the same effect? If not, pooling is misleading.</p>
+<p><strong>Key idea.</strong> Meta-analysis is causal inference across studies.</p>
+<p><strong>Reading.</strong> “Introduction to Meta-Analysis” — Borenstein et al., Chapter 1. Or: “Systematic Reviews in the Social Sciences” — any good guide.</p>
+<p><strong>Teaching.</strong> Meta-analysis is the discipline of combining evidence across studies to estimate a pooled effect. It is causal inference at the level of the literature. The key challenge is heterogeneity: if the studies are estimating different effects, pooling them is misleading. Today we run a meta-analysis and interpret the heterogeneity.</p>
+<hr>
+<h3 id="week-44--scaling-causal-insights-across-an-organization"><a class="header" href="#week-44--scaling-causal-insights-across-an-organization">Week 44 · Scaling causal insights across an organization</a></h3>
+<p><strong>Practice — flow and circle week.</strong> Take a causal insight from your work. Design a scaling strategy: how would you spread this insight across the organization? Who needs to know? What would change their behavior? What would prevent the insight from being adopted? The circle afterward runs long.</p>
+<p><strong>Attention practice — The adoption question.</strong> Before you try to scale any insight, ask: who needs to change their behavior for this to matter? Then ask: what would change their behavior?</p>
+<p><strong>Key idea.</strong> An insight that is not adopted is not an insight.</p>
+<p><strong>Reading.</strong> “Diffusion of Innovations” — Rogers, Chapter 1. Or: “Made to Stick” — Heath &amp; Heath, Chapter 1.</p>
+<p><strong>Teaching.</strong> Scaling a causal insight is not about publishing a report. It is about changing behavior. The diffusion of innovations literature has studied this for decades: most innovations fail not because they are wrong but because they are not adopted. Today we design a scaling strategy for a real insight and identify the barriers to adoption.</p>
+<hr>
+<h2 id="block-12--advanced-topics"><a class="header" href="#block-12--advanced-topics">Block 12 — Advanced Topics</a></h2>
+<p><strong>Weeks 45–48 · Theme: The frontier · Body-work rhythm: teach, repetition, capacity, flow</strong></p>
+<p><strong>Why this block, why now.</strong> December is when we look at the frontier. The previous eleven months have covered the foundations. This month is about the topics that are still being figured out: time series, mediation, transportability, and networks. These are the areas where the methods are still evolving and the surprises are still coming.</p>
+<p><strong>What a newcomer should expect.</strong> Advanced methods. This is the most technically demanding block of the year, and it is also the most exciting, because it is where the field is moving.</p>
+<hr>
+<h3 id="week-45--causal-inference-with-time-series-and-panel-data"><a class="header" href="#week-45--causal-inference-with-time-series-and-panel-data">Week 45 · Causal inference with time series and panel data</a></h3>
+<p><strong>Practice — teach week.</strong> Take a time series or panel dataset from your work. Identify a treatment that occurs at a specific time. Estimate the effect using a method for time series causal inference — interrupted time series, synthetic control, or a panel method with fixed effects. Then ask: what are the assumptions? How would you test them?</p>
+<p><strong>Attention practice — The time question.</strong> Before you analyze any time series, ask: what else changed at the same time as the treatment? The answer is usually a confounder.</p>
+<p><strong>Key idea.</strong> Time series causal inference is about separating the effect of the treatment from the effect of everything else that changed at the same time.</p>
+<p><strong>Reading.</strong> “Causal Inference for Time Series” — any recent review. Or: “Mostly Harmless Econometrics” — Chapter 5.</p>
+<p><strong>Teaching.</strong> Time series and panel data are the most common data structures in business and policy. The challenge is that everything changes over time, so separating the effect of the treatment from the effect of everything else is hard. The methods — interrupted time series, synthetic control, fixed effects — all rely on assumptions about what would have happened without the treatment. Today we estimate a time series effect and test the assumptions.</p>
+<hr>
+<h3 id="week-46--mediation-analysis-and-mechanisms"><a class="header" href="#week-46--mediation-analysis-and-mechanisms">Week 46 · Mediation analysis and mechanisms</a></h3>
+<p><strong>Practice — repetition week.</strong> Take a causal effect from your work. Identify a plausible mediator: a variable that lies on the causal path between treatment and outcome. Estimate the direct effect and the indirect effect. Then ask: how much of the total effect goes through the mediator?</p>
+<p><strong>Attention practice — The mechanism question.</strong> Before you report a total effect, ask: what is the mechanism? The mechanism is often more useful than the effect.</p>
+<p><strong>Key idea.</strong> Mediation analysis tells you not just whether the treatment works, but how.</p>
+<p><strong>Reading.</strong> “Mediation Analysis” — any recent review. Or: “Explanation in Causal Inference” — VanderWeele, Chapter 1.</p>
+<p><strong>Teaching.</strong> Mediation analysis is the study of mechanisms: how does the treatment affect the outcome? The total effect can be decomposed into a direct effect and an indirect effect through a mediator. This is useful for understanding why an intervention works and for designing better interventions. Today we estimate a mediation effect and interpret the mechanism.</p>
+<hr>
+<h3 id="week-47--transportability-and-external-validity"><a class="header" href="#week-47--transportability-and-external-validity">Week 47 · Transportability and external validity</a></h3>
+<p><strong>Practice — capacity week.</strong> Take a causal effect estimated in one population. Ask: would it apply to a different population? What would have to be true for the effect to transport? Use a transportability method — weighting, selection diagrams, or a formal transport formula — to estimate the effect in the target population.</p>
+<p><strong>Attention practice — The transport question.</strong> Before you generalize any effect, ask: what is different about the target population? The answer determines whether the effect will transport.</p>
+<p><strong>Key idea.</strong> An effect estimated in one population is not automatically valid in another.</p>
+<p><strong>Reading.</strong> “Transportability of Causal Effects” — Bareinboim &amp; Pearl (2016). A clear introduction.</p>
+<p><strong>Teaching.</strong> Transportability is the science of generalizing causal effects from one population to another. The key insight is that an effect transports if the mechanisms that produce it are the same in both populations. If the mechanisms differ, the effect may not transport. Today we estimate a transport effect and discuss the assumptions.</p>
+<hr>
+<h3 id="week-48--causal-inference-with-complex-and-networked-data"><a class="header" href="#week-48--causal-inference-with-complex-and-networked-data">Week 48 · Causal inference with complex and networked data</a></h3>
+<p><strong>Practice — flow and circle week.</strong> Take a dataset with network structure — social networks, supply chains, communication networks. Identify a causal question that involves spillovers or interference: does the treatment affect not just the treated unit but also its neighbors? Estimate the direct and spillover effects. The circle afterward runs long.</p>
+<p><strong>Attention practice — The interference question.</strong> Before you analyze any networked data, ask: does the treatment affect only the treated unit, or does it also affect the neighbors? The answer determines whether standard methods are valid.</p>
+<p><strong>Key idea.</strong> In networks, the treatment of one unit can affect the outcomes of others.</p>
+<p><strong>Reading.</strong> “Causal Inference with Interference” — any recent review. Or: “Networked Experiments” — any good introduction.</p>
+<p><strong>Teaching.</strong> Most causal inference assumes no interference: the treatment of one unit does not affect the outcomes of others. In networks, this assumption is almost always violated. The treatment of one person affects their friends, their colleagues, their suppliers. Estimating direct and spillover effects requires new methods: cluster randomization, network exposure models, or causal inference on graphs. Today we estimate a spillover effect and discuss the assumptions.</p>
+<hr>
+<h2 id="block-13--teaching-back-and-sending"><a class="header" href="#block-13--teaching-back-and-sending">Block 13 — Teaching Back and Sending</a></h2>
+<p><strong>Weeks 49–52 · Theme: The loop closes · Body-work rhythm: teach, repetition, capacity, flow</strong></p>
+<p><strong>Why this block, why now.</strong> A year that ends with the same person teaching has produced a dependency, not a practice. The last month is inverted: the leaders stop leading, and everybody teaches something they know. This is not a graduation and there is no certificate. It is the mechanism by which the group survives its founder.</p>
+<p><strong>What a newcomer should expect.</strong> You will be asked to teach one small thing, and you may say no. If you say yes, the thing can be a method, a DAG, a sensitivity analysis, or a paper you read. Ten minutes is plenty.</p>
+<hr>
+<h3 id="week-49--teaching-causal-inference-to-others"><a class="header" href="#week-49--teaching-causal-inference-to-others">Week 49 · Teaching causal inference to others</a></h3>
+<p><strong>Practice — teach week, inverted.</strong> Each person who is willing takes ten minutes and teaches one thing they actually know, from any point in the year. The leader’s job this week is to be a student and to say thank you.</p>
+<p><strong>Attention practice — The teach-back.</strong> Before you teach anything, explain it to yourself in one sentence. If you cannot, you do not understand it well enough to teach it.</p>
+<p><strong>Key idea.</strong> Teaching is the test of understanding.</p>
+<p><strong>Reading.</strong> “The Teaching Brain” — any good introduction. Or: “Make It Stick” — Brown, Roediger, &amp; McDaniel, Chapter 1.</p>
+<p><strong>Teaching.</strong> The best way to find out whether you understand something is to teach it to someone else. The gaps in your understanding become obvious the moment you have to explain them. Today everyone teaches something, and everyone learns something. The leader’s job is to be a student, not an expert.</p>
+<hr>
+<h3 id="week-50--building-your-own-learning-network"><a class="header" href="#week-50--building-your-own-learning-network">Week 50 · Building your own learning network</a></h3>
+<p><strong>Practice — repetition week.</strong> Map your learning network: the people you learn from, the pre-prints you read, the conferences you attend, the email lists you are on. Then identify one gap: a field, a method, or a person you should be learning from but are not. Take one step to fill the gap: send an email, subscribe to a newsletter, or read a paper from that field.</p>
+<p><strong>Attention practice — The network question.</strong> Before you try to learn anything new, ask: who already knows this? The answer is usually a person you can reach.</p>
+<p><strong>Key idea.</strong> Your learning network is your most valuable asset.</p>
+<p><strong>Reading.</strong> “The Strength of Weak Ties” — Granovetter (1973). The classic paper on why weak ties are more valuable than strong ties for learning.</p>
+<p><strong>Teaching.</strong> The people you learn from are more important than the books you read. A learning network is a group of people who are doing the work you want to do, and who are reachable. The best way to build one is to reach out: send an email, ask a question, offer a comment. Most people are happy to talk about their work. Today we map our networks and fill one gap.</p>
+<hr>
+<h3 id="week-51--the-year-in-review--what-surprised-you"><a class="header" href="#week-51--the-year-in-review--what-surprised-you">Week 51 · The year in review — what surprised you?</a></h3>
+<p><strong>Practice — capacity week.</strong> Go through your notes from the year. Find the three biggest surprises: the results that did not match your expectations, the methods that did not work, the papers that changed your mind. Write down what you learned from each one. Then ask: what would you do differently next year?</p>
+<p><strong>Attention practice — The surprise audit.</strong> Before you close the year, review your predictions. Which ones were right? Which ones were wrong? The wrong ones are the most valuable.</p>
+<p><strong>Key idea.</strong> The year is measured in surprises, not in confirmations.</p>
+<p><strong>Reading.</strong> No new reading this week. Re-read your notes from week one.</p>
+<p><strong>Teaching.</strong> The point of a year of causal engineering is not to confirm what you already believed. It is to find surprises: results that challenge your assumptions, methods that fail in unexpected ways, papers that change how you think. Today we review the year through the lens of surprise. The question is not “what did I learn?” It is “what did I learn that I did not expect?”</p>
+<hr>
+<h3 id="week-52--sending--starting-your-own-inquiry-group"><a class="header" href="#week-52--sending--starting-your-own-inquiry-group">Week 52 · Sending — starting your own inquiry group</a></h3>
+<p><strong>Practice — flow and circle week.</strong> Design a plan for next year: who will lead, where you will meet, what you will read, how you will reach out to authors. Then commit to one thing: a date, a person, a paper. The circle afterward runs long, and this is the week to bring someone who has never been.</p>
+<p><strong>Attention practice — The sending question.</strong> Before you close the year, ask: who will carry this forward? If the answer is “me,” you have not built a group. If the answer is “us,” you have.</p>
+<p><strong>Key idea.</strong> A group that cannot survive its founder is not a group.</p>
+<p><strong>Reading.</strong> “The Starfish and the Spider” — Brafman &amp; Beckstrom, Chapter 1. Or: “The Tyranny of Structurelessness” — Freeman (1972).</p>
+<p><strong>Teaching.</strong> The healthiest sign of a practice group is that it does not need you. It has a life of its own, a rotating leadership, and a culture of curiosity that is not dependent on any one person. Today we plan for the group’s future without us. The question is not “what will I do next year?” It is “what will we do next year?”</p>
+<hr>
+<h1 id="part-three-tools"><a class="header" href="#part-three-tools">Part Three: Tools</a></h1>
+<h2 id="appendix-a--the-one-page-facilitator-card"><a class="header" href="#appendix-a--the-one-page-facilitator-card">Appendix A — The one-page facilitator card</a></h2>
+<p>Print this on a single sheet and hand it to anyone who is leading for the first time.</p>
+<p><strong>What to bring.</strong> The week’s reading, printed or on a screen. A whiteboard or a large piece of paper for drawing DAGs. The week’s practice, written where everyone can see it. A timer.</p>
+<p><strong>What to say at the top.</strong> “Welcome. This is free, nobody is in charge, and nobody is keeping score. We practice for about twenty-five minutes, we train our attention for seven, we read one paper and discuss it, and we commit to one thing for the week. If you need to stop, stop. If you need to leave, leave, and come back when you can.”</p>
+<p><strong>The shape, every week.</strong></p>
+<ol>
+<li>Arrival and check-in: one surprise — 5 minutes</li>
+<li>Circle and framing — 5 minutes</li>
+<li>Review of last week — 10 minutes</li>
+<li>Main practice — 25 minutes</li>
+<li><strong>Attention practice, as its own segment</strong> — 7 minutes</li>
+<li>Reading circle: one question — 10 minutes</li>
+<li>Application: one sentence each — 10 minutes</li>
+<li>Close: one commitment — 3 minutes</li>
+</ol>
+<p><strong>The three sentences to say before any practice.</strong> “We are going to work at a pace that lets everyone follow. If anything is unclear, say so and we will slow down. There is no such thing as a stupid question, and there is no such thing as a question that is too basic.”</p>
+<p><strong>The five refusals.</strong> No money. No gatekeeping. No photographs for promotion. No claims that cannot be falsified. No cutting the commitment for time.</p>
+<p><strong>The one question to ask at the end.</strong> “What surprised you?”</p>
+<p><strong>If you are having a bad day.</strong> Lead the session anyway, at eighty percent, and let it be a smaller session. The group does not need your best session; it needs you to be there next week.</p>
+<hr>
+<h2 id="appendix-b--the-pre-print-reading-list"><a class="header" href="#appendix-b--the-pre-print-reading-list">Appendix B — The pre-print reading list</a></h2>
+<p>These are the archives where the frontier lives. Subscribe to the ones that are relevant to your field.</p>
 <ul>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-08-22.md">Reliable, Self-Improving Multi-Agent Neuro-BASB Ecosystems</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-06-30.md">Hermes Polyglot Orchestrator</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-06-20.md">Implementing the <strong>The Rule of Bruno</strong> Agentified Life</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-06-13.md">Exploration of Agentic OS and GRIT / Jujutsu</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-06-09.md">Impact of Grit DVCS on my PKM</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-06-08.md">Grokify Agentic Productivity Boosting</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-06-07.md">Daily Plan For Coming Week – Rule of Bruno</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-06-06.md">BrunoSoul</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-06-04.md">Portfolio Lifestyle and Market-Based Citizenship Negotiation</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-06-01.md">ALTERNATIVES to Political Conventions</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-29.md">Improved NIL Alternative -- Legacy Formation Partnership</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-28.md"><strong>Cato FOS</strong> -- My AIservant Faith Operating System</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-27.md">Quarq, Hermes Agent, and OpenClaw</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-26.md">AGENTIC Knowledge Engineering Project</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-25.md">120 Pomodoros Per Week -- Discipline SMART Goal For Summer</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-22.md">Salebarn.ORG Core Mission and Cardinal Principles</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-18.md">Mastering Grok Heavy + Hermes Agent</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-17.md">Digital-First, AI-Driven Education Venture Philanthropy Checklist</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-12.md">10-Point Plan to Grow The Merch Portion of a Podcast Side-Hustle Business</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-10.md">200 Practical Frontiers for Minimalist, Prayerful Living and Open-Source Innovation</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-09.md">ENGR.co, HROS.dev, GYG.be, opportunity finding and luck surface development</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-08.md">Starter List Of 200 Best Niche Microenterprise Business Ideas</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-07.md">100-Theses New Reformation Critique of the Affluent Western Church</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-06.md">Recent Research Publications On Wagyu, Belgian Blue, Similar Double-Muscled / High-Marbling Breeds/Crosses</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-04.md">Look To REMOVE The Union Label</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-05-01.md">SprintSpec Online Hub</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-28.md">Starter List of 100 Opportunity Finder Technologies</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-27.md">WHO Is Doing Interesting Work In The Layers <em>BELOW</em> CUDA?</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-26.md">Heidelberg Catechism</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-25.md">UAVs, UGVs, UUVs, Hybrids, Swarms</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-24.md">Relationship-Based Marketing of Perishable Beef Products and Genetics</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-18.md"><strong>Make CITIZENSHIP Great Again!</strong> Distributed Self-Defense</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-17.md">Agentic Auctioneering and Agentically Mediated Accelerated Negotiation</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-16.md">Transformational Discipleship For the Glory of God</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-15.md">Pareto Principle—LEADERSHIP -- FIRST Heal the Rot Within</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-14.md">Why The Holy Triune God Alone Is Enough</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-12.md">200-Module AI/ML Curriculum</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-11.md"># 20 Point Personal Lifestyle Plan</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-10.md">Salebarn Accelerated Negotiation Platform</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-06.md">Top 100 Sought-After Scientists, Engineers, Technicians in Robotics</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-05.md">Hard-Won Lessons on Building/Shipping Consumer Social Products</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-03.md">10-Step Playbook for Mastering &amp; Generalizing the Career-Ops System</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-04-02.md">Grok's Ultimate Job Acquisition Prompt Template</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-03-29.md">Manifesto for This Disciple of Christ</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-03-28.md">Stop whining about social media! Put your damned gloves on, get in the ring and spar!</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-03-27.md">Noguchi’s Decades-Long Conversations With His Sculptures: Learning to Be Still and Hear God’s Will</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-03-26.md">Open Source Development of ChromaDB ... for GYG</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-03-24.md">High-Density Mobile Hybrid Hazelnut Propagation</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-03-23.md">Faith, Service, Distributed Defense</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-03-05.md">Simplify, Revise, Redo, Refactor Your Clusterfucks</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-03-03.md">Promote Communism, Get Jail Time: Czech Republic Criminalizes Promotion</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-02-28.md">Scriptural basis for "Iran will bless Israel" prophesy</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-02-26.md">Human Trafficking To Support War And Dangerous Political Unrest</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-02-25.md">Manifesto for Christian Voluntaryism</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-02-24.md">Thoughts On Autonomous Communion</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-02-21.md">IronClaw, ZeroClaw, PicoClaw, Nano, Tiny, Mimi, Mobai, Null to <em>Santa Claws?</em></a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-02-20.md">100-Point Syllabus: Therapeutic Torpor</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-02-19.md">Opportunity Intelligence for the AI Age</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-02-13.md">Systemic Vulnerabilities in xAI’s Grok Ecosystem</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-01-31.md">The Heritage of Bruno Brunelleschi: A Tale of Big Domes</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-01-29.md">"'MINNESOTA'" is the ancient Viking expression for "'NUT MAGNET'"</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-01-27.md">The Minnesota Political Heritage</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-01-22.md">The Genealogy of Cause</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-01-20.md">Review of Causal Discovery and Inference (2024–2026)</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-01-19.md">Top 100 List: Causal Frontiers 2024–2026</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-01-17.md">Not JUST Polymarket: 100 Prediction Market Alternatives</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-01-15.md">Neurotech/BCI is the Next Big Migration Zone</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-01-14.md">The Scriptural Phenomenology of Self-Transcendence</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-01-09.md">Explore a Radical Constraint Architectures</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-01-08.md">Actualizing 10 Principles for a Life Defined by Meaning</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-01-03.md">Items To Ponder As Advice For My Younger Self</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-01-02.md">PERSONAL Minimalist Living and Basic Needs</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-01-01.md">The BIG WHY: 10 Self-Coaching Principles for Driving Your Life Each Day With Constantly-Redoubled Focus and Intelligent Discipline</a></li>
-<li><a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2025-12-31.md">Year-end review of ventures, projects from 2025 ... Ancient Guy, Ancient Guy PKM, SoilQuality, MarkBruns, TDT GitHub Profile</a></li>
+<li><strong>arXiv</strong> — stat.ME (methodology), stat.ML (machine learning), econ.EM (econometrics), cs.LG (learning)</li>
+<li><strong>SSRN</strong> — economics, finance, law, management</li>
+<li><strong>bioRxiv</strong> — biology, neuroscience, genomics</li>
+<li><strong>medRxiv</strong> — medicine, epidemiology, public health</li>
+<li><strong>PsyArXiv</strong> — psychology, cognitive science</li>
+<li><strong>SocArXiv</strong> — sociology, political science, education</li>
 </ul>
+<p><strong>How to read a pre-print.</strong> Read the abstract, the introduction, and the conclusion. Skip the methods unless you need them. Write down one question. Send it to the authors.</p>
+<p><strong>How to reach out.</strong> A short, polite email with a specific question. Not “I loved your paper” — that is not a question. “I read your paper on X and I was wondering how you handled Y” — that is a question. The worst that happens is silence. The best is a conversation.</p>
+<hr>
+<h2 id="appendix-c--the-cold-email-template"><a class="header" href="#appendix-c--the-cold-email-template">Appendix C — The cold email template</a></h2>
+<p>Subject: Question about your paper on [specific topic]</p>
+<p>Dear [Author],</p>
+<p>I read your recent paper, “[Title],” on [pre-print server]. I found the result on [specific finding] particularly interesting, especially because [one sentence about why it matters to you or your work].</p>
+<p>I had a question about [specific methodological choice or interpretation]. [One or two sentences stating the question clearly].</p>
+<p>If you have a moment, I would be grateful for your thoughts. I understand you are busy, and I appreciate your time.</p>
+<p>Best regards,
+[Your name]
+[Your affiliation, if relevant]
+[Your email]</p>
+<p><strong>The rules.</strong> Be specific. Be brief. Be polite. Do not ask for a favor; ask for a thought. Do not send a template; send a question that could only be asked by someone who read the paper.</p>
+<hr>
+<h2 id="appendix-d--the-52-readings-on-one-page"><a class="header" href="#appendix-d--the-52-readings-on-one-page">Appendix D — The 52 readings, on one page</a></h2>
+<ol>
+<li>Gelman &amp; Loken (2014) — The Garden of Forking Paths</li>
+<li>Hernán &amp; Robins — Causal Inference: What If, Ch. 1</li>
+<li>Simmons, Nelson, &amp; Simonsohn (2011) — False-Positive Psychology</li>
+<li>A recent pre-print from an adjacent field</li>
+<li>Pearl &amp; Mackenzie — The Book of Why, Ch. 1</li>
+<li>Pearl (1995) — Causal Diagrams for Empirical Research</li>
+<li>Cinelli, Forney, &amp; Pearl (2022) — A Crash Course in Good and Bad Controls</li>
+<li>Hernán &amp; Robins — Causal Inference: What If, Ch. 1 (again)</li>
+<li>Deaton &amp; Cartwright (2018) — The Surprising World of RCTs</li>
+<li>Kohavi, Tang, &amp; Xu — Trustworthy Online Controlled Experiments, Ch. 1</li>
+<li>Imbens &amp; Rubin — Causal Inference, Ch. 1</li>
+<li>Angrist &amp; Pischke — Mostly Harmless Econometrics, Ch. 2</li>
+<li>Goodman-Bacon (2021) — Difference-in-Differences with Variation in Treatment Timing</li>
+<li>Angrist, Imbens, &amp; Rubin (1996) — Instrumental Variables</li>
+<li>Imbens &amp; Lemieux (2008) — Regression Discontinuity Designs</li>
+<li>Abadie, Diamond, &amp; Hainmueller (2010) — Synthetic Control Methods</li>
+<li>Rosenbaum &amp; Rubin (1983) — The Central Role of the Propensity Score</li>
+<li>Funk et al. (2011) — Doubly Robust Estimation of Causal Effects</li>
+<li>VanderWeele &amp; Ding (2017) — Sensitivity Analysis and the E-Value</li>
+<li>Lipsitch, Tchetgen, &amp; Cohen (2010) — Negative Controls</li>
+<li>Wager &amp; Athey (2018) — Estimation and Inference of Heterogeneous Treatment Effects</li>
+<li>Chernozhukov et al. (2018) — Double/Debiased Machine Learning</li>
+<li>van der Laan &amp; Rubin (2006) — Targeted Maximum Likelihood Learning</li>
+<li>Spirtes, Glymour, &amp; Scheines — Causation, Prediction, and Search, Ch. 1</li>
+<li>A good introduction to measurement error</li>
+<li>A good introduction to missing data</li>
+<li>A recent review of reproducibility</li>
+<li>A practical guide to data pipeline auditing</li>
+<li>A recent physics or engineering pre-print using causal methods</li>
+<li>Hernán &amp; Robins (2016) — Target Trial Emulation</li>
+<li>A recent climate science paper on detection and attribution</li>
+<li>A recent social science paper using quasi-experimental methods</li>
+<li>A recent review of causal inference in marketing</li>
+<li>A recent review of causal inference in operations</li>
+<li>Kohavi, Tang, &amp; Xu — Trustworthy Online Controlled Experiments, Ch. 2</li>
+<li>A good introduction to price elasticity</li>
+<li>Pinker — The Sense of Style, Ch. 1</li>
+<li>Cairo — The Truthful Art, Ch. 1</li>
+<li>A good introduction to value of information analysis</li>
+<li>Silver — The Signal and the Noise, Ch. 1</li>
+<li>Ries — The Lean Startup, Ch. 1</li>
+<li>Lencioni — The Advantage, Ch. 1</li>
+<li>Borenstein et al. — Introduction to Meta-Analysis, Ch. 1</li>
+<li>Rogers — Diffusion of Innovations, Ch. 1</li>
+<li>A recent review of causal inference for time series</li>
+<li>VanderWeele — Explanation in Causal Inference, Ch. 1</li>
+<li>Bareinboim &amp; Pearl (2016) — Transportability of Causal Effects</li>
+<li>A recent review of causal inference with interference</li>
+<li>Brown, Roediger, &amp; McDaniel — Make It Stick, Ch. 1</li>
+<li>Granovetter (1973) — The Strength of Weak Ties</li>
+<li>Re-read your notes from week one</li>
+<li>Brafman &amp; Beckstrom — The Starfish and the Spider, Ch. 1</li>
+</ol>
+<p>Note that Hernán &amp; Robins appears twice, in weeks 2 and 8, and that is not an error. The first time it is about the counterfactual framework; the second time it is about potential outcomes. A single book carrying two different weeks is a feature of a curriculum that expects people to come back next year.</p>
+<hr>
+<h2 id="appendix-e--handing-off-the-year"><a class="header" href="#appendix-e--handing-off-the-year">Appendix E — Handing off the year</a></h2>
+<p>Three things make a group survive its founder, and none of them are technical.</p>
+<p><strong>First, write down what you actually do.</strong> This document is that. If the whole thing lives in one person’s head, the group dies with the person’s schedule. Keep a copy printed in a folder that at least three people know about.</p>
+<p><strong>Second, train the second leader before you need them.</strong> By week twenty, someone else should have led a review. By week thirty, someone else should have led a whole session with you sitting in the back saying nothing. By week fifty, two people should have led together. The role is not “assistant”; it is the same role, rotated.</p>
+<p><strong>Third, keep the boring legal things boring.</strong> If the group has any formal structure at all — a bank account, a meeting room, a mailing list — keep it minimal. The group stays free, open, and independent. The entity exists only so that nobody personally owns the risk, and it holds nothing that buys influence.</p>
+<p>And one sentence for whoever inherits this: <em>the group does not belong to the person who started it, and it will not survive if it does.</em></p>
+<hr>
+<h2 id="appendix-f--where-the-design-comes-from"><a class="header" href="#appendix-f--where-the-design-comes-from">Appendix F — Where the design comes from</a></h2>
+<p>This is a short note on why the shape is what it is, so that a future leader can change it on purpose rather than by accident.</p>
+<p><strong>The weekly, year-long rhythm is the design variable that matters.</strong> The literature on adult learning is clear that spaced repetition, regular practice, and a consistent social context are what make skills stick. A monthly reading group is real learning, but it is not a practice. A weekly session that runs all year, with the same shape and a rotating leader, is the version with the best chance of producing causal engineers rather than causal talkers.</p>
+<p><strong>The four-week rhythm — teach, repetition, capacity, flow — comes from skill-acquisition research.</strong> The progression from slow, explicit instruction to repeated practice to performance under constraint to integrated, automatic use is the standard model in everything from music to surgery. It works for causal inference too.</p>
+<p><strong>The attention practice is borrowed from contemplative traditions and from the decision sciences.</strong> The idea that you need to train the capacity to notice — to hold uncertainty, to defamiliarize, to widen attention — before you can use it is ancient. The specific practices — the prediction journal, the DAG sketch, the what-would-change-my-mind exercise — are drawn from statistics, psychology, and the modern reproducibility movement.</p>
+<p><strong>The reading list is deliberately cross-disciplinary.</strong> Causal inference is not owned by any one field. The best methods come from economics, statistics, computer science, epidemiology, and philosophy. A curriculum that only reads its own field is a curriculum that learns what it already knew.</p>
+<p><strong>What this design deliberately does not claim.</strong> It is not a substitute for formal training. It does not make anyone an expert in a year. It does not guarantee that you will discover surprises. What it does is provide the conditions that make surprise more likely: a regular practice, a diverse group, a cross-disciplinary reading list, and a discipline of noticing.</p>
+<hr>
+<p><em>Soli Deo gloria.</em></p>
 
                     </main>
 
                     <nav class="nav-wrapper" aria-label="Page navigation">
                         <!-- Mobile navigation buttons -->
                             <a rel="prev" href="4.Archives/Template.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
-                                <i class="fa fa-angle-left"></i>
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                             </a>
 
 
@@ -399,12 +906,18 @@ MCP listing: https://lobehub.com/pl/mcp/samcsta-agent-guardrails-mcp</p>
 
             <nav class="nav-wide-wrapper" aria-label="Page navigation">
                     <a rel="prev" href="4.Archives/Template.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
-                        <i class="fa fa-angle-left"></i>
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                     </a>
 
             </nav>
 
         </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
 
         <!-- Livereload script (if served using the cli tool) -->
         <script>
@@ -424,21 +937,21 @@ MCP listing: https://lobehub.com/pl/mcp/samcsta-agent-guardrails-mcp</p>
         </script>
 
 
-
         <script>
             window.playground_copyable = true;
         </script>
 
 
-        <script src="elasticlunr.min.js"></script>
-        <script src="mark.min.js"></script>
-        <script src="searcher.js"></script>
+        <script src="elasticlunr-ef4e11c1.min.js"></script>
+        <script src="mark-09e88c2c.min.js"></script>
+        <script src="searcher-09f2665d.js"></script>
 
-        <script src="clipboard.min.js"></script>
-        <script src="highlight.js"></script>
-        <script src="book.js"></script>
+        <script src="clipboard-1626706a.min.js"></script>
+        <script src="highlight-abc7f01d.js"></script>
+        <script src="book-609e4cb8.js"></script>
 
         <!-- Custom JS scripts -->
+
 
 
     </div>

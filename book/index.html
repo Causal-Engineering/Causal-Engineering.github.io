@@ -3,7 +3,7 @@
     <head>
         <!-- Book generated using mdBook -->
         <meta charset="UTF-8">
-        <title>Gratitude Lifestyle - MZB.me ... lab notebook for applying agentic BASB</title>
+        <title>Five Facets of Applied Curiosity - Improvement Of Applied Curiosity Discipline</title>
 
 
         <!-- Custom HTML head -->
@@ -12,21 +12,20 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="theme-color" content="#ffffff">
 
-        <link rel="icon" href="favicon.svg">
-        <link rel="shortcut icon" href="favicon.png">
-        <link rel="stylesheet" href="css/variables.css">
-        <link rel="stylesheet" href="css/general.css">
-        <link rel="stylesheet" href="css/chrome.css">
-        <link rel="stylesheet" href="css/print.css" media="print">
+        <link rel="icon" href="favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="favicon-8114d1fc.png">
+        <link rel="stylesheet" href="css/variables-8adf115d.css">
+        <link rel="stylesheet" href="css/general-e96d0476.css">
+        <link rel="stylesheet" href="css/chrome-d279d366.css">
+        <link rel="stylesheet" href="css/print-9e4910d8.css" media="print">
 
         <!-- Fonts -->
-        <link rel="stylesheet" href="FontAwesome/css/font-awesome.css">
-        <link rel="stylesheet" href="fonts/fonts.css">
+        <link rel="stylesheet" href="fonts/fonts-9644e21d.css">
 
         <!-- Highlight.js Stylesheets -->
-        <link rel="stylesheet" id="highlight-css" href="highlight.css">
-        <link rel="stylesheet" id="tomorrow-night-css" href="tomorrow-night.css">
-        <link rel="stylesheet" id="ayu-highlight-css" href="ayu-highlight.css">
+        <link rel="stylesheet" id="mdbook-highlight-css" href="highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="ayu-highlight-3fdfc3ac.css">
 
         <!-- Custom theme stylesheets -->
 
@@ -36,12 +35,24 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "searchindex-59e23366.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc.js"></script>
+        <script src="toc-69cfbfb2.js"></script>
     </head>
     <body>
-    <div id="body-container">
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
         <!-- Work around some values being stored in localStorage wrapped in quotes -->
         <script>
             try {
@@ -70,100 +81,391 @@
             html.classList.add("js");
         </script>
 
-        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
 
         <!-- Hide / unhide sidebar before it is displayed -->
         <script>
             let sidebar = null;
-            const sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
             if (document.body.clientWidth >= 1080) {
                 try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
                 sidebar = sidebar || 'visible';
             } else {
                 sidebar = 'hidden';
+                sidebar_toggle.checked = false;
             }
-            sidebar_toggle.checked = sidebar === 'visible';
-            html.classList.remove('sidebar-visible');
-            html.classList.add("sidebar-" + sidebar);
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
         </script>
 
-        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
             <!-- populated by js -->
             <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
             <noscript>
                 <iframe class="sidebar-iframe-outer" src="toc.html"></iframe>
             </noscript>
-            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
                 <div class="sidebar-resize-indicator"></div>
             </div>
         </nav>
 
-        <div id="page-wrapper" class="page-wrapper">
+        <div id="mdbook-page-wrapper" class="page-wrapper">
 
             <div class="page">
-                <div id="menu-bar-hover-placeholder"></div>
-                <div id="menu-bar" class="menu-bar sticky">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
                     <div class="left-buttons">
-                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
-                            <i class="fa fa-bars"></i>
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
                         </label>
-                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
-                            <i class="fa fa-paint-brush"></i>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
                         </button>
-                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
-                            <li role="none"><button role="menuitem" class="theme" id="default_theme">Auto</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
                         </ul>
-                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
-                            <i class="fa fa-search"></i>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
                         </button>
                     </div>
 
-                    <h1 class="menu-title">MZB.me ... lab notebook for applying agentic BASB</h1>
+                    <h1 class="menu-title">Improvement Of Applied Curiosity Discipline</h1>
 
                     <div class="right-buttons">
                         <a href="print.html" title="Print this book" aria-label="Print this book">
-                            <i id="print-button" class="fa fa-print"></i>
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
                         </a>
 
                     </div>
                 </div>
 
-                <div id="search-wrapper" class="hidden">
-                    <form id="searchbar-outer" class="searchbar-outer">
-                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
                     </form>
-                    <div id="searchresults-outer" class="searchresults-outer hidden">
-                        <div id="searchresults-header" class="searchresults-header"></div>
-                        <ul id="searchresults">
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
                         </ul>
                     </div>
                 </div>
 
                 <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
                 <script>
-                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
-                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
-                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
                         link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
                     });
                 </script>
 
-                <div id="content" class="content">
+                <div id="mdbook-content" class="content">
                     <main>
-                        <p>The newest <em><strong>news</strong></em> in raw, unedited form is in the <a href="Journal.html"><strong>Journal of the PROCESS, of BUILDING</strong></a> this little <a href="https://github.com/MarkBruns/MarkBruns.github.io">repository or agentic mdBook monorepo of skill *.md files</a> ... <em>check the Journal first, if you are revisiting -- otherwise, look at the repository or maybe fork/clone it.</em></p>
-<hr />
-<h1 id="preamble-to-mzbme"><a class="header" href="#preamble-to-mzbme">PREAMBLE to MZB.me.</a></h1>
-<p>MZB.me is sort of about the future me -- the better Christian me that want to become ... toward that end, I am building <a href="https://github.com/MarkBruns/MarkBruns.github.io">this repository</a> ... a personal GRATITUDE manifesto, <a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/src/BigPicture.md">intent on becoming to become my BASB book of agentic skills</a> for an ascetic Christian martial arts lifestyle.</p>
-<p>My daily life is roughly defined by my Christian faith ... but it's encumbered by the baggage and idiotic misdirection of humans stuck in the rut of an affluent materialist culture ... people are ADDICTS to crutches, easy buttons and ways of dodging any form of introspection or self-awareness. As a result, most people are way to tedious and afflicted by their zombie mindset to be around ... and they don't have any interest in changing or to make Christ the center of their lives.</p>
-<p>This <a href="https://github.com/MarkBruns/MarkBruns.github.io">mdBook repository of mine</a> is still incredibly rough and incomplete -- it is my attempt to do the best job of adoring and imitating Jesus Christ is in prison/jail ministry and martial arts lifestyle ... I have found that planning and rigorous, assiduosly attempting to implementing the plan helps keep me healthier. The following material below will give you an idea of what this means for me ... my plan is to update this schedule on a weekly if not daily basis in 2027, with updates on X and outreach to training partners around the world ... this plan currently NEEDS refactoring in order to be usable, but this offers a rough idea of kind of I am working on in my PARA system.</p>
-<hr />
-<h1 id="gratefully-looking-forward"><a class="header" href="#gratefully-looking-forward">GRATEFULLY LOOKING FORWARD</a></h1>
-<p><em><strong>I intend to work at ensuring that 2027 is the best 52-week week period in the history of 52-week periods ... this is not only possible, but likely -- we all should be extremely GRATEFUL to be alive in amazing times!</strong></em></p>
+                        <h1 id="causalengineering"><a class="header" href="#causalengineering">CAUSAL.ENGINEERING</a></h1>
+<p><strong>An open way to find root causes.</strong> Take a hard problem, break it into a graph of small claims, print
+the assumptions, write down in advance what result would kill each claim, and let anyone rerun the
+work. Judged by checks, not by reputations. Owned by nobody; forkable by anybody.</p>
+<ul>
+<li><strong>Start here:</strong> the <a href="#the-operational-manifesto">Operational Manifesto</a> — what it is, how the loop
+runs, the first moves.</li>
+<li><strong>Hunting strategies:</strong> <a href="#the-five-visions">the five visions</a> — five ways to buy surprise per dollar.</li>
+<li><strong>Do it:</strong> the <a href="Journal.html">52-week curriculum</a> in applied curiosity — the practice, week by week.</li>
+<li><strong>The code and the ledger:</strong> <a href="https://github.com/causal-engineering/causal-engineering.github.io">the repository</a>. Fork it and pick a node.</li>
+</ul>
+<hr>
+<h2 id="the-five-visions"><a class="header" href="#the-five-visions">The Five Visions</a></h2>
+<p><em>Causal Engineering has one objective: maximize the discovery of surprises — new actionable insights and
+useful knowledge. We focus on causal drivers because that is what makes the process efficient.</em></p>
+<p>Take business prospecting for a scalable company. Instead of spamming people, getting permanently blocked, and irritating uninterested prospects with robo-pitches, we design campaigns — freemium models, for instance — to maximize closable leads per $1,000 spent. The point of the campaign is to understand what actually causes someone to use our product, not to assume prospecting is just a numbers game.</p>
+<h3 id="1-the-orthogonal-opportunist-exploiting-natural-experiments-in-administrative-data"><a class="header" href="#1-the-orthogonal-opportunist-exploiting-natural-experiments-in-administrative-data">1. The Orthogonal Opportunist: Exploiting Natural Experiments in Administrative Data</a></h3>
+<p>Treat every policy change, geographic boundary, and bureaucratic threshold as a free randomization you didn’t have to pay for, then deliberately construct a portfolio of these natural experiments whose identifying assumptions fail in <em>different</em> ways—so that no single unobserved confounder can kill the whole portfolio. This is Taguchi thinking applied to causal identification itself: you are not just estimating effects, you are arraying <em>designs</em> orthogonally so that the weaknesses of one design (e.g., a regression discontinuity’s local external validity) are covered by the strengths of another (e.g., a difference-in-differences’ broader scope). The strategic bet is that the world is <em>littered</em> with quasi-random variation that no one has bothered to harvest because it’s unglamorous, and that the marginal cost of adding the twelfth natural experiment to your array is nearly zero once the data pipeline exists. The risk is real: reviewers may see a “grab bag” of designs rather than a coherent identification strategy, and if your portfolio is <em>correlated</em> in its failure modes (e.g., all designs rely on the same parallel-trends assumption), you’ve built false confidence at scale. Mitigate by pre-registering the <em>heterogeneity of assumptions</em> across designs—making the fragility itself the object of study—and by publishing the “assumption coverage matrix” alongside the estimates.</p>
+<h3 id="2-the-negative-space-cartographer-mapping-what-isnt-there"><a class="header" href="#2-the-negative-space-cartographer-mapping-what-isnt-there">2. The Negative-Space Cartographer: Mapping What <em>Isn’t</em> There</a></h3>
+<p>Systematically catalog the <em>absences</em> in free data—the products never launched, the trials never run, the regions never treated, the queries never asked—and treat these null spaces as your most information-dense research frontier, because selection into non-existence is itself a causal process that reveals the decision rules of the actors you’re studying. This is the prospector’s inversion: instead of drilling where everyone else drills (published effects, successful launches, treated units), you drill where the <em>absence</em> of a drill-hole is informative, using the pattern of missingness as a signal about costs, beliefs, and constraints. The efficiency argument is that absence-data is almost always free (it’s the complement of data someone else already collected), and the surprise-per-dollar is enormous because you are testing hypotheses no one has articulated—“why did this firm <em>stop</em> at formulation 47?” is a question with a cheap answer and a potentially huge payoff. The risk is that absence is <em>unfalsifiable</em> by default: you cannot distinguish “no one tried because it wouldn’t work” from “no one tried because of a historical accident,” and you may spend your budget building elegant theories of nothing. Defend against this by triangulating absences against <em>revealed</em> constraints (patent cliffs, regulatory calendars, procurement records) so that each null-space claim is anchored to at least one observable decision cost.</p>
+<h3 id="3-the-fractional-factorial-field-lab-running-2k-p-designs-on-cheap-interventions"><a class="header" href="#3-the-fractional-factorial-field-lab-running-2k-p-designs-on-cheap-interventions">3. The Fractional-Factorial Field Lab: Running 2^(k-p) Designs on Cheap Interventions</a></h3>
+<p>Embrace the Taguchi insight that you can estimate <em>main effects</em> of many factors with a <em>fraction</em> of the runs, and apply it not to manufacturing but to behavioral or operational interventions in the field—running 8 or 16 armed mini-experiments where a naive team would run 64, accepting aliasing between high-order interactions in exchange for testing eight hypotheses per dollar instead of one. The vision is a “screening factory”: cheap, fast, low-power experiments whose <em>purpose</em> is not to confirm but to <em>rank</em> which factors deserve the expensive follow-up, with the explicit understanding that Resolution III designs will confound main effects with two-way interactions and that this is an acceptable price for breadth. The strategic payoff is that most intervention effects are main-effects-dominated, so the aliasing cost is small relative to the discovery yield, and the <em>free</em> infrastructure (existing survey panels, app telemetry, call-center logs) absorbs most of the cost. The risk is the classic one: if the true structure is interaction-heavy (e.g., the intervention only works in combination), your fractional design will <em>systematically mislead</em> you into killing a factor that matters, and you’ll never know it. Insure against this by reserving 20% of budget for <em>foldover</em> runs on the top-ranked factors, converting your screening array into a confirmatory one exactly where the stakes justify it.</p>
+<h3 id="4-the-adversarial-replication-exchange-paying-for-disconfirmation-not-confirmation"><a class="header" href="#4-the-adversarial-replication-exchange-paying-for-disconfirmation-not-confirmation">4. The Adversarial Replication Exchange: Paying for Disconfirmation, Not Confirmation</a></h3>
+<p>Restructure your research budget so that a fixed fraction (say 30–40%) is spent <em>only</em> on attempts to falsify your own prior findings using free or cheap external data, and make the <em>surprise</em>—the failure to replicate—the primary deliverable rather than a embarrassment to be buried. The philosophical bet is Popperian and economic at once: the marginal dollar spent trying to kill a result buys more information than the marginal dollar spent extending it, because confirmation has diminishing returns while disconfirmation has <em>option value</em>—it tells you which of your beliefs are load-bearing before you build on them. This is efficient because replication attempts on <em>already-collected</em> public data (or on data you can obtain through FOIA, open science repositories, or scraping) cost a fraction of original data collection, and the “orthogonal array” here is over <em>threats to validity</em>: you deliberately array your replications so that each targets a different failure mode (measurement, selection, specification, publication). The risk is institutional and reputational: funders and collaborators may read a portfolio of failed replications as a portfolio of <em>your</em> failures, and the strategy can be gamed into nihilism where nothing is ever believed. Guard against this by pre-committing to a decision rule—“we will treat a finding as load-bearing only if it survives at least two of four adversarial probes”—so that disconfirmation buys <em>calibrated confidence</em>, not reflexive skepticism.</p>
+<h3 id="5-the-surprise-weighted-portfolio-budgeting-for-maximum-entropy-reduction"><a class="header" href="#5-the-surprise-weighted-portfolio-budgeting-for-maximum-entropy-reduction">5. The Surprise-Weighted Portfolio: Budgeting for Maximum Entropy Reduction</a></h3>
+<p>Treat your research portfolio as an <em>information portfolio</em> and explicitly optimize for expected entropy reduction per dollar rather than for expected effect size or expected publication, which means deliberately over-weighting hypotheses that are (a) cheap to test, (b) currently near 50/50 in your prior, and (c) <em>mutually orthogonal</em> in what they would teach you if resolved. This is the deepest Taguchi analogy: just as orthogonal arrays maximize the information extracted per run by making columns independent, a surprise-weighted portfolio maximizes <em>learning</em> per dollar by making your hypotheses independent in <em>information space</em>—so that resolving one doesn’t make the next redundant. The efficiency comes from the free-data augmentation: many of the highest-uncertainty, cheapest-to-test hypotheses live in data you already have but haven’t interrogated (the unused columns of a survey, the untapped logs, the second-order interactions you never checked), so the marginal cost approaches the cost of <em>attention</em> rather than the cost of <em>collection</em>. The risk is that entropy-reduction is a <em>process</em> objective, not a <em>substantive</em> one—you can maximize surprise per dollar and end up with a portfolio of true-but-trivial findings, having optimized for the thrill of learning rather than for learning <em>what matters</em>. Defend against this by imposing a substantive constraint on the portfolio (e.g., “every hypothesis must connect to a decision someone will actually make”) and by periodically re-weighting toward <em>consequential</em> uncertainty, so that the entropy you reduce is the entropy that stands between you and action.</p>
+<h2 id="the-operational-manifesto"><a class="header" href="#the-operational-manifesto">The Operational Manifesto</a></h2>
+<p><em>Owned by nobody. Forkable by anybody. Checked by everybody.</em></p>
+<blockquote>
+<p><em>“He that is first in his own cause seemeth just; but his neighbour cometh and searcheth him.”</em>
+— <a href="https://www.biblegateway.com/passage/?search=Proverbs%2018%3A17&amp;version=KJV">Proverbs 18:17</a></p>
+</blockquote>
+<blockquote>
+<p><em>“Prove all things; hold fast that which is good.”</em>
+— <a href="https://www.biblegateway.com/passage/?search=1%20Thessalonians%205%3A21&amp;version=KJV">1 Thessalonians 5:21</a></p>
+</blockquote>
+<hr>
+<h3 id="1-one-objective"><a class="header" href="#1-one-objective">1. One objective</a></h3>
+<p><strong>Maximize the discovery of surprises</strong> — new actionable insights and useful knowledge — per dollar
+and per hour. We go after causal drivers because that is what makes the whole process efficient. A
+cause found is a lever. A correlation found is a rumour.</p>
+<p>Everything below serves that sentence.</p>
+<hr>
+<h3 id="2-the-enemy-is-fear"><a class="header" href="#2-the-enemy-is-fear">2. The enemy is fear</a></h3>
+<p><strong>Fear is the cheapest way to raise money and the surest way to stop a question.</strong> A frightened man
+does not ask what causes the thing. He asks who will save him from it, and he signs.</p>
+<p><strong>The stampede has four steps.</strong></p>
+<ol>
+<li>Name a terror.</li>
+<li>Claim to be the only people competent to manage it.</li>
+<li>Ask for the money, or for the rule.</li>
+<li>Leave the cause unexamined, so that the terror renews and the invoice renews with it.</li>
+</ol>
+<p><strong>Most research is conclusion-for-hire inside that machine.</strong> It makes a product APPEAR to solve the
+problem, or it lays a comfortable band-aid on a problem that can then be milked for ever. The
+half-truth goes to the marketers and the half that sells goes to the public. The system is not
+failing. It is delivering exactly what it is paid to deliver.</p>
+<p><strong>We do not answer fear with counter-fear, and we do not get lost in the weeds.</strong> Trading claim and
+counterclaim with obfuscators and swallowers of conventional wisdom is how a decade disappears. The
+answer to a stampede is a typed question, a cheap experiment, and a result a stranger can rerun.</p>
+<hr>
+<h3 id="3-two-details-that-show-the-pattern"><a class="header" href="#3-two-details-that-show-the-pattern">3. Two details that show the pattern</a></h3>
+<p><em>These are illustrations. Neither of them is the project.</em></p>
+<p><strong>Selling.</strong> Treat prospecting as a numbers game and you spam strangers, get blocked, and learn
+nothing. Ask what actually CAUSES someone to use the product, design the campaign to find out, and
+you buy closable leads per $1,000 instead of noise per $1,000.</p>
+<p><strong>Machine intelligence.</strong> The closed-weight labs, Anthropic the loudest of them, sell fear of the
+very thing they sell, and use it to stampede policy toward rules only closed labs can afford. Open-
+weight models such as Kimi and DeepSeek can be run, inspected and measured by anyone. The typed
+question: <em>on work we choose, which model solves the most tasks per dollar and per watt?</em> It is
+answered by running it, not by arguing about it. Cost per solved task, energy per solved task,
+failures per thousand, on hardware we can see.</p>
+<p><strong>The pattern is the point.</strong> It is the same in science funding, in medicine, in policy and in
+selling: somebody profits while the cause stays unexamined, and the cure for the fear is always the
+same. Go and find the cause.</p>
+<hr>
+<h3 id="4-what-this-is-and-what-it-is-not"><a class="header" href="#4-what-this-is-and-what-it-is-not">4. What this is, and what it is not</a></h3>
+<p><strong>Is:</strong> a protocol and a public ledger for breaking a hard problem into a dependency graph of causal
+claims — each with its assumptions printed, its status visible, and the test that would kill it
+written down in advance — worked on by anyone and judged by mechanical gates instead of reputations.</p>
+<p><strong>Is not an institution.</strong> No owner, no board, no bank account, no membership, no credential, no
+meetings. “Organization” belongs in quotation marks. It is a way of working that fits in a git repo.</p>
+<p><strong>Is not a debating society.</strong> We do not win arguments. We run the next test.</p>
+<p><strong>Is not a proof about nature, and not a product.</strong> Section 5 says what a machine
+can check and what it cannot. Nothing is for sale.</p>
+<hr>
+<h3 id="5-what-we-take-from-the-lean-people"><a class="header" href="#5-what-we-take-from-the-lean-people">5. What we take from the Lean people</a></h3>
+<p><strong>A problem the size of the Riemann Hypothesis cannot be held in one head or trusted on one
+reputation.</strong> The Lean 4 community’s answer is not a cleverer mathematician. It is a way of
+organising the attack:</p>
+<ol>
+<li><strong>State the target as a typed statement</strong> before anyone argues about it.</li>
+<li><strong>Write a blueprint</strong>: the target decomposed into a dependency graph, every node stated, every
+edge explicit, the whole thing public.</li>
+<li><strong>Mark every hole.</strong> An unproved step is written <code>sorry</code>. The count of <code>sorry</code> is the honest
+progress report.</li>
+<li><strong>Let a small trusted kernel check every step.</strong> Nobody’s name is an argument.</li>
+<li><strong>Print the axioms.</strong> For any result you can list exactly what it rests on.</li>
+<li><strong>Treat conditional results as finished work.</strong> “Assuming X, then Y” is real and usable.</li>
+<li><strong>Let strangers contribute one lemma</strong>, checked exactly as a famous person’s would be.</li>
+</ol>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Lean 4</th><th>Causal.Engineering</th></tr>
+</thead>
+<tbody>
+<tr><td>Target theorem, typed</td><td>Target question, typed: outcome, population, intervention, comparison, window, units</td></tr>
+<tr><td>Blueprint</td><td>Causal claim graph: every node one claim, every edge “depends on”</td></tr>
+<tr><td>Lemma</td><td>Claim: one sentence, one estimand, one kill condition</td></tr>
+<tr><td><code>sorry</code></td><td><code>UNKNOWN</code>: a named hole, never papered over</td></tr>
+<tr><td>Kernel</td><td>The gates: checks that do not care who you are</td></tr>
+<tr><td><code>#print axioms</code></td><td><code>ASSUMPTIONS.md</code>: every finding prints what it rests on</td></tr>
+<tr><td>Conditional theorem</td><td>“IF A3 and A7 hold, THEN the effect is at least <em>x</em>”</td></tr>
+<tr><td>Counterexample</td><td>Refutation: kept for ever, linked to the node it killed</td></tr>
+<tr><td>Mathlib</td><td>The commons: reusable checked data, protocols, estimators, graph fragments</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Nature has no kernel.</strong> A machine can certify that a conclusion follows from its assumptions:
+whether an effect is even computable from the data on hand, whether the arithmetic holds, whether the
+analysis reruns from raw. No machine can certify the assumptions. Those are attacked, by experiment
+and by someone who wants them to be false.</p>
+<p><strong>The kernel checks the argument. Nature checks the assumptions. We refuse to confuse them.</strong></p>
+<hr>
+<h3 id="6-words-we-use"><a class="header" href="#6-words-we-use">6. Words we use</a></h3>
+<ul>
+<li><strong>Cause.</strong> X causes Y if <em>intervening</em> on X changes Y. A correlation is a lead, not a finding.</li>
+<li><strong>Root cause.</strong> Engineering, not metaphysics: a minimal set of things whose removal prevents the
+outcome — a cut set, in fault-tree terms — at which we stop because the next “why” is no longer
+something anyone can act on.</li>
+<li><strong>The root of the root may not matter.</strong> A fire needs fuel, heat and oxygen, and a fireman does not
+settle what lit the match before he takes one away. We chase causes as far as the cheapest cut,
+and not one step further.</li>
+<li><strong>Surprise.</strong> A result that changes what someone will actually do.</li>
+<li><strong>Fear.</strong> A signal that somebody benefits from your not asking the causal question.</li>
+<li><strong>UNKNOWN.</strong> A hole with a name. The most valuable entries in the ledger.</li>
+</ul>
+<hr>
+<h3 id="7-five-ways-to-hunt"><a class="header" href="#7-five-ways-to-hunt">7. Five ways to hunt</a></h3>
+<p>The <a href="Manifesto.html">Five Visions</a> are our hunting strategies … we are predators stalking the root cause. Here is the work each one of those strategies does for us.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Vision</th><th>What it does in this protocol</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Orthogonal Opportunist</strong></td><td>Harvests natural experiments whose assumptions fail in <em>different</em> ways, and publishes the assumption coverage matrix</td></tr>
+<tr><td><strong>Negative-Space Cartographer</strong></td><td>Maps what was never tried, never funded, never asked. The trial nobody ran is data about who pays for trials</td></tr>
+<tr><td><strong>Fractional-Factorial Field Lab</strong></td><td>Screens many factors cheaply, to rank which deserve the expensive test</td></tr>
+<tr><td><strong>Adversarial Replication Exchange</strong></td><td>Spends a fixed share of every budget trying to kill our own findings</td></tr>
+<tr><td><strong>Surprise-Weighted Portfolio</strong></td><td>Funds what is cheap, near fifty-fifty, independent, and tied to a decision someone will actually make</td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h3 id="8-twelve-commitments-in-order-of-leverage"><a class="header" href="#8-twelve-commitments-in-order-of-leverage">8. Twelve commitments, in order of leverage</a></h3>
+<ol>
+<li><strong>State the target before the work.</strong> Typed, bounded, with “done” defined.</li>
+<li><strong>Decompose until every node is one claim.</strong> If a node needs the word “and”, it is two nodes.</li>
+<li><strong>Mark every hole.</strong> The count of open UNKNOWNs on the path to a cut is the progress number. It is
+allowed to go up; that is called learning.</li>
+<li><strong>Print the assumptions.</strong> No finding travels without the list of what it rests on.</li>
+<li><strong>Design to discriminate, not to confirm.</strong> An experiment earns its budget only if rival
+explanations predict different results.</li>
+<li><strong>Register the kill condition first.</strong> No kill condition, no node.</li>
+<li><strong>The neighbour searches.</strong> Every claim is replicated by someone who would like it to be false.</li>
+<li><strong>Rerun from raw, or it did not happen.</strong> A paper without a methods section is a press release.</li>
+<li><strong>Keep the corpses.</strong> Refuted nodes stay in the graph, in black. They are the map of where not to
+dig again.</li>
+<li><strong>Put the money and the fear in the metadata.</strong> Every claim records who paid, who profits, and
+who is frightened by it. That is a prior, written down.</li>
+<li><strong>No authority.</strong> No title, institution or reputation changes a node’s colour.</li>
+<li><strong>Stop at the cut.</strong> When a cut survives its adversaries, publish it with its cheapest test, and
+go and cut it. Find the root cause and cave its melon in.</li>
+</ol>
+<hr>
+<h3 id="9-the-loop"><a class="header" href="#9-the-loop">9. The loop</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Step</th><th>Artifact</th><th>Gate it must pass</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>T0 Target</strong></td><td><code>TARGET.md</code></td><td>Typed and falsifiable; tied to a decision someone will make</td></tr>
+<tr><td><strong>T1 Harvest</strong></td><td><code>claims.jsonl</code></td><td>Every claim traced to a primary source, with the span quoted</td></tr>
+<tr><td><strong>T2 Graph</strong></td><td>the blueprint</td><td>Every edge explicit; every hole marked UNKNOWN</td></tr>
+<tr><td><strong>T3 Contradict</strong></td><td><code>contradictions.md</code></td><td>Every pair of claims that cannot both be true is listed</td></tr>
+<tr><td><strong>T4 Identify</strong></td><td>identification report</td><td>Is the effect computable from obtainable data under this graph?</td></tr>
+<tr><td><strong>T5 Design</strong></td><td>pre-registered protocol</td><td>Kill condition stated; ranked by surprise per dollar</td></tr>
+<tr><td><strong>T6 Run</strong></td><td>data, code, result</td><td>Reproduces from raw on someone else’s machine</td></tr>
+<tr><td><strong>T7 Adversary</strong></td><td>hostile replication</td><td>Survives, or dies in public</td></tr>
+<tr><td><strong>T8 Update</strong></td><td>node colours, <code>ASSUMPTIONS.md</code>, UNKNOWN count</td><td><code>make check</code> passes</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Node colours.</strong> White: conjectured. Blue: stated, with a kill condition. Yellow: identified.
+Orange: tested once. Green: replicated by an adversary. Black: refuted, and kept.</p>
+<hr>
+<h3 id="10-the-scoreboard"><a class="header" href="#10-the-scoreboard">10. The scoreboard</a></h3>
+<p><strong>We count:</strong> surprises per $1,000; open UNKNOWNs on the critical path; nodes turned green; nodes
+turned black; cost per node; days from claim to hostile replication.</p>
+<p><strong>We refuse to count:</strong> papers, citations, impact factors, grant dollars, press mentions, p-values
+standing alone, and the word “promising”.</p>
+<p><strong>We refuse to sell fear.</strong> We do not say <em>breakthrough</em>, <em>miracle</em>, <em>existential</em>, <em>crisis</em> or
+<em>studies show</em>. We say: here is the claim, here is what it rests on, here is what would kill it, and
+here is what it costs.</p>
+<hr>
+<h3 id="11-nobody-owns-it"><a class="header" href="#11-nobody-owns-it">11. Nobody owns it</a></h3>
+<p><strong>There is nothing to capture.</strong> The protocol and the ledger are plain Markdown and JSONL in git.
+Anyone forks. Forks compete on gates passed, not on followers. There is no treasury, so there is no
+treasurer to lobby. Disputes are settled by experiments, not votes. No meetings.</p>
+<hr>
+<h3 id="12-agents"><a class="header" href="#12-agents">12. Agents</a></h3>
+<p><strong>Agents do the tireless, checkable work</strong>: extract claims with their source spans, propose edges,
+hunt contradictions, rerun code, draft protocols.</p>
+<p><strong>An agent’s output is a conjecture.</strong> It enters white and stays white until it passes a gate. An
+agent that cites a paper it has not opened has written a press release.</p>
+<p><strong>Prefer weights you can inspect and costs you can measure.</strong> Open-weight models first. Every node
+logs what it cost, and a node that costs more than it returns is pruned.</p>
+<hr>
+<h3 id="13-how-this-dies"><a class="header" href="#13-how-this-dies">13. How this dies</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Failure</th><th>What it looks like</th><th>Tripwire</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>The weeds</strong></td><td>Rebutting obfuscators instead of running the next test</td><td>A week of argument with no experiment designed</td></tr>
+<tr><td><strong>Graph theatre</strong></td><td>A beautiful graph in which nothing ever dies</td><td>90 days with no node turned black</td></tr>
+<tr><td><strong>Club</strong></td><td>The same five names on every node</td><td>A quarter in which outsiders close no node</td></tr>
+<tr><td><strong>Unfalsifiable root</strong></td><td>A “root cause” with no kill condition</td><td>Automatic demotion to white</td></tr>
+<tr><td><strong>Slop flood</strong></td><td>Agent claims outnumber source-verified ones</td><td>Any claim without a quoted source span</td></tr>
+<tr><td><strong>Our own fear-mongering</strong></td><td>We start selling a terror of our own</td><td>Any page that frightens without a typed question</td></tr>
+<tr><td><strong>Manifesto without a node</strong></td><td>This page, admired</td><td>30 days old and no target typed: delete the page</td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h3 id="14-the-bets-each-with-its-risk"><a class="header" href="#14-the-bets-each-with-its-risk">14. The bets, each with its risk</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Bet</th><th>The risk</th><th>The defence</th><th>What would kill it</th></tr>
+</thead>
+<tbody>
+<tr><td>Fear and conclusion-for-hire drive most funded research</td><td>We see it everywhere because we went looking</td><td>Sample claims at random, not by grievance</td><td>A fair sample of load-bearing claims survives hostile replication</td></tr>
+<tr><td>Hard problems decompose into checkable claims</td><td>Some things are not proofs</td><td>Conditional findings are still findings</td><td>A year of honest work and the first graph cannot be typed</td></tr>
+<tr><td>A cheap cut usually exists</td><td>Some outcomes are mostly chance</td><td>Stop at the cut, and say so when there is none</td><td>Discriminating tests keep finding that chance dominates</td></tr>
+<tr><td>Strangers will do unglamorous checking</td><td>Checking earns no career</td><td>Small nodes, credit in the ledger</td><td>Nobody but the first author closes a node in year one</td></tr>
+<tr><td>Agents cut the cost of checking more than they add slop</td><td>They write faster than we check</td><td>White until gated</td><td>The slop tripwire fires twice</td></tr>
+<tr><td>Open beats owned</td><td>Nothing to pay a laboratory with</td><td>The protocol tells an existing bench what is worth its time</td><td>An owned effort passes more gates per dollar</td></tr>
+<tr><td>Open weights do more per dollar and per watt</td><td>We want it to be true</td><td>Measure it on our own work, in the open</td><td>A closed model wins the same measurement, repeatedly</td></tr>
+<tr><td>Fear, not evidence, steers policy toward closed labs</td><td>We see it everywhere because we went looking</td><td>Ask who profits each time a rule is proposed, and write it in the metadata</td><td>A sample of rules that no vendor profits from</td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h3 id="15-first-moves"><a class="header" href="#15-first-moves">15. First moves</a></h3>
+<ol>
+<li>Pick one target small enough to finish and tied to a decision somebody will actually make.</li>
+<li><code>TARGET.md</code>, typed.</li>
+<li>The first graph, holes marked.</li>
+<li><code>make check</code> with three gates: source span present, kill condition present, no green child of a
+white parent.</li>
+<li>Publish the UNKNOWN count. Then make it go up.</li>
+</ol>
+<p><strong>The cheapest first target is already on the desk:</strong> cost and energy per solved task, open-weight
+against closed, on our own work, from our own traces. It needs no laboratory and no permission.</p>
+<p>One visible artifact a week. A plan is a starting roadmap, never the deliverable.</p>
+<hr>
+<h3 id="sources-and-how-far-to-trust-this-page"><a class="header" href="#sources-and-how-far-to-trust-this-page">Sources, and how far to trust this page</a></h3>
+<p>Citations marked <strong>checked</strong> were confirmed to exist against Crossref on 2026-12-04; what they are
+said to show is from memory. The rest is <strong>recalled</strong>.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Used for</th><th>Source</th><th>Status</th></tr>
+</thead>
+<tbody>
+<tr><td>Conclusion-for-hire: sponsorship and favourable conclusions</td><td>Lundh et al., Cochrane review MR000033, doi:10.1002/14651858.MR000033</td><td>checked</td></tr>
+<tr><td>Landmark findings that did not replicate</td><td>Begley &amp; Ellis 2012, doi:10.1038/483531a; Errington et al. 2021, doi:10.7554/eLife.71601</td><td>checked</td></tr>
+<tr><td>Design to discriminate</td><td>Platt 1964, <em>Science</em>, doi:10.1126/science.146.3642.347</td><td>checked</td></tr>
+<tr><td>Lean 4 blueprints, <code>sorry</code>, kernel, axiom printing</td><td>Lean and Mathlib community practice</td><td>recalled</td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<blockquote>
+<p><em>“It is the glory of God to conceal a thing: but the honour of kings is to search out a matter.”</em>
+— <a href="https://www.biblegateway.com/passage/?search=Proverbs%2025%3A2&amp;version=KJV">Proverbs 25:2</a></p>
+</blockquote>
 
                     </main>
 
@@ -171,7 +473,7 @@
                         <!-- Mobile navigation buttons -->
 
                             <a rel="next prefetch" href="nested/Roadmap.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
-                                <i class="fa fa-angle-right"></i>
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
                             </a>
 
                         <div style="clear: both"></div>
@@ -182,11 +484,17 @@
             <nav class="nav-wide-wrapper" aria-label="Page navigation">
 
                     <a rel="next prefetch" href="nested/Roadmap.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
-                        <i class="fa fa-angle-right"></i>
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
                     </a>
             </nav>
 
         </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
 
         <!-- Livereload script (if served using the cli tool) -->
         <script>
@@ -206,21 +514,21 @@
         </script>
 
 
-
         <script>
             window.playground_copyable = true;
         </script>
 
 
-        <script src="elasticlunr.min.js"></script>
-        <script src="mark.min.js"></script>
-        <script src="searcher.js"></script>
+        <script src="elasticlunr-ef4e11c1.min.js"></script>
+        <script src="mark-09e88c2c.min.js"></script>
+        <script src="searcher-09f2665d.js"></script>
 
-        <script src="clipboard.min.js"></script>
-        <script src="highlight.js"></script>
-        <script src="book.js"></script>
+        <script src="clipboard-1626706a.min.js"></script>
+        <script src="highlight-abc7f01d.js"></script>
+        <script src="book-609e4cb8.js"></script>
 
         <!-- Custom JS scripts -->
+
 
 
     </div>
