@@ -118,6 +118,7 @@ And if the system ever costs more than it returns, delete it. It is a servant. I
 - [11. What we say, and what we refuse to say](#s11)
 - [12. The year, at a glance](#s12)
 - [13. The cross-reference map](#s13)
+- [14. The TRIZ spine — companion papers and the crosswalk](#s14)
 - [Part Two: The Blocks](#part2)
 - [Appendix A — Words we use, and what they mean](#appa)
 - [Appendix B — The forty things, in one page](#appb)
@@ -145,6 +146,8 @@ It draws on four traditions that were invented separately and mostly do not know
 **Toyota, and the shop floor** — 5S, kanban, andon, poka-yoke, standard work, kaizen, and the seven wastes — supplies the physical discipline that knowledge work usually lacks. A workbench either has a place for every tool or it does not. A note system either has a place for every note or it does not. The shop floor has spent seventy years learning how to make that sentence true, and it did it with visual management, written standards, small numbers, and relentless small corrections rather than with enthusiasm.
 
 **Deming and the quality tradition** supplies the rest: that most defects are process defects rather than character defects, that you cannot improve what you do not measure, that measurement without a stable process is superstition, and that the correct response to an error is to change the process rather than to try harder next time.
+
+**And beside it, the method papers:** the [TRIZ Implementation Strategy](./TRIZ%20Strategy.md) and its papers are the working method this curriculum feeds — the Step 0 precondition, the [40 Principles](./TRIZ40Principles.md), the [Contradiction Matrix](./TRIZContradictionMatrix.md), the [Full Ishikawa](./TRIZIshikawaIntelligenceGathering.md), the [Multi-Agent System](./TRIZMultiAgentSystem.md), the [FMEA table](./TRIZFMEA.md), and the [RSI Architecture Roadmap — 2027+](./TRIZ%20RSI%20Architecture%20Roadmap.md). The year trains a person to keep a knowledge system; the TRIZ papers give the root-cause discipline, the gates, the failure scoring and the 2027+ look-ahead that the system serves. Section 14 is the crosswalk.
 
 It is **not** a note-taking course. It does not teach a method for taking notes on books, and it takes no position on whether you should write in the margins, in a separate document, or not at all.
 
@@ -445,7 +448,29 @@ The blocks overlap more than the table above suggests, and the overlaps are the 
 | [12](#b12) Quality | [5](#b5) Review, [9](#b9) Retrieval | Defects are found by retrieval failures and counted at the review. |
 | [13](#b13) Archive | [2](#b2) PARA, [11](#b11) Scope | The archive is where finished projects go, which means it inherits the definition of finished. |
 
+<a id="s14"></a>
+## 14. The TRIZ spine — companion papers and the crosswalk
+
+The curriculum is the year of keeping a system. The TRIZ papers are the operating method the system serves: how to find the root cause of what breaks, how to score how it breaks, which fix survives, and what the 2027+ agent architecture looks like. Each is a working document, sparse on purpose and annotated from current preprints.
+
+| Paper | What it gives this curriculum |
+|---|---|
+| [TRIZ Implementation Strategy](./TRIZ%20Strategy.md) | Step 0 precondition, the 0–5 method, the four-gate fix test, the failure mode |
+| [40 Principles](./TRIZ40Principles.md) | Your own forty fix patterns, mined from your record, not TRIZ's list |
+| [Contradiction Matrix](./TRIZContradictionMatrix.md) | Improve-vs-worsens cells, each citing an incident and pointing at a principle |
+| [Full Ishikawa — Intelligence Gathering](./TRIZIshikawaIntelligenceGathering.md) | Branches, witnesses, checks, evidence sources; every cause has a parent, witness, check |
+| [Multi-Agent System](./TRIZMultiAgentSystem.md) | Roles, order, handoff files, cold verifier, scribe |
+| [FMEA — Full Treatment](./TRIZFMEA.md) | Failure modes tied to the Ishikawa tree, S/O/D scales, RPN + Action Priority, action gate |
+| [RSI Architecture Roadmap — 2027+](./TRIZ%20RSI%20Architecture%20Roadmap.md) | Skills, guardrails, evidence spine, forked weights, nested-loop RSI on the DeepSeek V4.1-Flash-1214 curriculum |
+
+**How the year uses it.** Every week carries a **TRIZ tie** line. The tie is not homework; it is the bridge from the week's PKM mechanic to the method: what artifact the week produces, which gate or witness it must pass, and which TRIZ paper holds the rule. The Jevons rule applies to the containers themselves: a class (Project, Area, Resource, Archive, a tag, a folder) must be appropriate to the purpose in hand and must enable general assertions you can act on. The year ends in week 52 with the whole stack on one page: Step 0, Ishikawa with parent/witness/check, root cause and kill condition, 40-principle lookup, contradiction cell, FMEA row with re-score, multi-agent handoff file, four-gate fix, and the RSI roadmap.
+
+**The evidence spine this builds toward.** The [RSI Architecture Roadmap](./TRIZ%20RSI%20Architecture%20Roadmap.md) names the data layer weekly troubleshooting depends on: raw immutable store, provenance IDs, event logs that separate observation from inference, searchable log templates, postmortem quality scores, and failure contracts that replay as training environments. A personal vault is the first instance of that spine: one home per fact, every claim linked to a witness, and a reconstruction test that still works 41 days later.
+
+**The DeepSeek RSI anchor.** [DeepSeek's 2026-12-14 release](https://api-docs.deepseek.com/news/news261214/) names the tasks Internal-RSI-Infra-Bench measures — distributed parallelism and communication, RL infrastructure, agent harness development, fault-tolerant storage, failure diagnosis and performance troubleshooting in large-scale clusters — reporting 48.1% Pass@1 against 41.5% for V4.1-Flash-1017 and 28.8% for V4-Pro, with Internal-Ascend-Kernel-Bench at 65.3% against 50.0% and 6.7% and a 3.57x kernel speedup. Those benchmarks are internal and unreleased; the numbers are lab-reported. The [model card](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) reports Terminal-Bench 4.1 61.1, Terminal-Bench Science 0.1 46.5 and SWE-sweep 13.1. The roadmap uses that task list as the RSI curriculum anchor for 2027 and beyond; the PKM year is where the human's own evidence spine and failure ledger get built first.
+
 ---
+
 # Part Two: The Blocks
 
 <a id="part2"></a>
@@ -484,6 +509,7 @@ So this month contains almost no organizing. It contains collection, and the adm
 **Verse.** Habakkuk 2:2 — *"Write down the revelation and make it plain on tablets, so that a herald may run with it."*
 
 **Teaching.** God tells Habakkuk to write it down, and then gives the reason: so that a herald may run with it. The writing is not for the writer's memory. It is so that somebody else, later, at speed, can act on it. That is a much higher standard than "I will remember," and it is the standard capture actually has to meet. The test of a captured item is not whether you feel organized. It is whether a stranger — or you, in March, having forgotten everything — could pick it up and run. Notice also that the instruction is *make it plain*. Not clever, not complete, not beautifully worded. Plain. Almost all capture failure is traceable to a private shorthand that only made sense while the thought was still in the room, and the whole failure is visible in a single glance at anyone's oldest notebook. Today, write things down as though someone else will read them, because someone else will, and that someone is you with no memory of today.
+**TRIZ tie.** Capture is the first rule of the [evidence spine](./TRIZ%20RSI%20Architecture%20Roadmap.md): raw immutable record, provenance, one home per fact (Valhalla, [arXiv:2608.15193](https://arxiv.org/abs/2608.15193)). Every captured item is a potential witness; a promise without a record has no check.
 
 ---
 
@@ -498,6 +524,7 @@ So this month contains almost no organizing. It contains collection, and the adm
 **Verse.** Psalm 139:23–24 — *"Search me, God, and know my heart; test me and know my anxious thoughts. See if there is any offensive way in me, and lead me in the way everlasting."*
 
 **Teaching.** The psalm does not ask God to remove the anxious thoughts. It asks him to *know* them and to *see* them, and only then to lead. That order is worth sitting with, because our instinct when overloaded is to suppress or to power through, while the psalm's instinct is to bring the whole thing into the light first. A mind sweep is a small, secular imitation of that prayer: you are asking what is actually there rather than what you would prefer to be there. Expect two things. The list will be longer than you guessed, usually by a factor of two or three. And a large fraction of the items have been occupying attention for months without ever being written down, so writing them will feel like setting something heavy on a table. Nothing has been solved. That is the point. The mind is a terrible filing cabinet and an excellent workbench, and the sweep is how you clear the bench — not because clearing is progress, but because you cannot do any work on a bench that is full.
+**TRIZ tie.** The mind sweep is the [Ishikawa gather step](./TRIZIshikawaIntelligenceGathering.md): get every branch on the table before judging any of it. No witness, no cause — but also no tree before the sweep.
 
 ---
 
@@ -512,6 +539,7 @@ So this month contains almost no organizing. It contains collection, and the adm
 **Verse.** 2 Corinthians 10:5 — *"...we take captive every thought to make it obedient to Christ."*
 
 **Teaching.** The phrase is *take captive*, which is an act of force applied to something that is moving and does not want to stop. That is an accurate description of what capturing is like on a busy Tuesday: a thought appears, you are in the middle of something, and the thought either gets written down or it wins. Paul is not talking about note-taking, but he is talking about the same structural problem, which is that an untaken thought runs loose and starts issuing orders. Here is the practical arithmetic. An interruption costs more than itself; it costs the twelve minutes of re-entry afterward, and you pay that cost whether or not you wrote the thing down. Writing it down does not remove the interruption. It removes the *re-entry*, because the thing is now somewhere other than your head. Today you are not becoming more productive. You are measuring the size of the door, because a door you have never measured is a door you will be surprised by every week for the rest of your life.
+**TRIZ tie.** Capture under load is [FMEA occurrence measurement](./TRIZFMEA.md): you cannot score how often the door drops something until you have counted the day's inflow. Log it before you fix it.
 
 ---
 
@@ -526,6 +554,7 @@ So this month contains almost no organizing. It contains collection, and the adm
 **Verse.** Psalm 139:1–4 — *"You have searched me, LORD, and you know me. You know when I sit and when I rise... Before a word is on my tongue you, LORD, know it completely."*
 
 **Teaching.** There is a record of your life that is complete, and it is not yours. God knows the word before it is on your tongue; you lose the word between the thought and the pen. That asymmetry is worth holding onto for two reasons. The first is comfort: the things you have forgotten are not forgotten by everyone, and your failure to keep a complete record is not a failure to be *known*. The second is proportion. You are not building an archive of your life, and you should not try, because the attempt will eat the life it is trying to record. You are building a working memory slightly better than the one you were issued. Four blocks from now you will be sorting this month's material, and the only question that will matter is whether the good things made it through the door. Today, look at the gap, name what it is made of, and close the first month by saying out loud one thing you intend to stop dropping.
+**TRIZ tie.** The collector's audit is the [completion test](./TRIZIshikawaIntelligenceGathering.md) and the [FMEA evidence rule](./TRIZFMEA.md): measure what was dropped, name the failing door, and put a number on the wall rather than a feeling in your head.
 
 ---
 
@@ -566,6 +595,7 @@ This is the block where people discover that most of their "projects" are areas 
 **Verse.** Luke 14:28 — *"Suppose one of you wants to build a tower. Won't you first sit down and estimate the cost to see if you have enough money to complete it?"*
 
 **Teaching.** Jesus's point in that passage is about counting the cost of discipleship, but the mechanism he uses is a project manager's mechanism, and it is worth noticing how casually he assumes his listeners understand it. A tower is a project. It has an end, a cost, and a moment of completion, and it can fail in a way that is visible to everyone who walks past. That visibility is the reason projects are morally useful: they can be finished or not finished, and the difference cannot be argued with. Areas cannot do that. You cannot complete your health. What you can do is notice that "be healthier" is not a thing that ends, and therefore is not a thing that can be scheduled, and therefore is the kind of item that sits in a list for four years producing low-grade guilt. Today's test is not pedantry. It is the difference between a list that clears and a list that accumulates. Be strict with yourself: if it does not end, it does not go on the project list, and the relief you feel when you move it is not laziness. It is accuracy.
+**TRIZ tie.** Project vs Area is the [Jevons classification test](./TRIZ%20RSI%20Architecture%20Roadmap.md): a class must be appropriate to the purpose in hand and enable general assertions. PARA containers are tools; a container that enables no decision is an artificial class.
 
 ---
 
@@ -580,6 +610,7 @@ This is the block where people discover that most of their "projects" are areas 
 **Verse.** Matthew 13:47–48 — *"...the kingdom of heaven is like a net that was let down into the lake and caught all kinds of fish. When it was full, the fishermen pulled it up on the shore. Then they sat down and collected the good fish in baskets, but threw the bad away."*
 
 **Teaching.** Two details in that parable are easy to miss and both are about sorting. The first is that the sorting happens *after* the catch is on the shore, not in the water — which is to say, you cannot sort while you are still fishing, and trying to do both at once is why so many people capture badly. The second is that they *sat down*. Sorting is a seated, unhurried, deliberate act with the whole catch in front of you, and it is done in one session rather than a bit at a time over a year. That is precisely what the red tag makes possible. You are not deciding the fate of two hundred things this week; you are deciding which of them belong in the place where you do work. The rest go into a labelled container that will ask you again in ninety days, when your judgment will be better because you will not have touched them once in three months.
+**TRIZ tie.** The 5S red tag is the [Ishikawa gate](./TRIZIshikawaIntelligenceGathering.md) applied to stuff: no witness, no keep. Archive before delete, and do not archive to avoid deciding (the [Strategy](./TRIZ%20Strategy.md) house rule).
 
 ---
 
@@ -594,6 +625,7 @@ This is the block where people discover that most of their "projects" are areas 
 **Verse.** Haggai 1:5–7 — *"Now this is what the LORD Almighty says: 'Give careful thought to your ways. You have planted much, but harvested little...'"*
 
 **Teaching.** Haggai is writing to people who had returned from exile and built themselves panelled houses while the temple lay in ruins, and his diagnosis is not laziness. It is *misplaced attention*: they were working hard on the wrong structure, and the evidence was that their effort did not produce a harvest. That is an unnervingly precise description of a person who has spent four years improving a filing system for material they never use. The instruction is *give careful thought to your ways* — not "work harder," and not "feel bad," but examine the actual shape of what you are doing. Migrating one domain is how you examine it. You will find items you have moved four times and never opened, which is a fact about them. You will find three projects that are actually the same project under different names, which is a fact about you. Both findings are cheap this week and expensive in October.
+**TRIZ tie.** Migration is the [40 Principles](./TRIZ40Principles.md) move: move only what passes a test, keep a dated record, and collapse duplicates. One home for everything is the matrix's blank-cell discipline — no duplicate witness.
 
 ---
 
@@ -608,6 +640,7 @@ This is the block where people discover that most of their "projects" are areas 
 **Verse.** 1 Corinthians 14:40 — *"But everything should be done in a fitting and orderly way."*
 
 **Teaching.** This instruction comes at the end of a long passage about chaos in a church gathering — everybody speaking at once, nobody understood, visitors concluding that the group is mad. Paul's remedy is not less enthusiasm. It is arrangement: one at a time, in turn, so that the thing can actually be received. The parallel is exact. Order in a knowledge system is not tidiness for its own sake and it is not aesthetics. It is the condition under which anything can be received by a person who arrives later, including you. Note also the word *fitting* — the order has to suit the thing being ordered, which is why the three-level rule is a rule and the specific names are not. Your convention should fit your material; it should not fit somebody else's example. Close this block by writing your convention on one page and dating it, because in twelve months you will want to know what you actually decided in February, and you will not remember.
+**TRIZ tie.** Set in order and archive day is the [single-home rule](./TRIZ%20RSI%20Architecture%20Roadmap.md): one typed node per fact prevents latent contradictions (Park et al., [arXiv:2612.19310](https://arxiv.org/abs/2612.19310), single-site edits vs median 16 and up to 96 edit sites in prose).
 
 ---
 <a id="b3"></a>
@@ -651,6 +684,7 @@ The failure mode in this block is not confusion. It is the sixth answer, which p
 **Verse.** Matthew 5:37 — *"All you need to say is simply 'Yes' or 'No'; anything beyond this comes from the evil one."*
 
 **Teaching.** That last clause is startling, and it is not hyperbole about grammar. Jesus is saying that the habit of hedging — the elaborate maybe, the deferred answer, the soft commitment that is not quite a commitment — has a moral character, and it is not neutral. Hedging is how a person avoids the cost of a decision while keeping the benefits of being asked. In a knowledge system, the hedge has a physical form: the item that sits in the inbox because deciding feels worse than carrying. And the cost is paid by someone, always, either by you in attention or by the person who is waiting for an answer they think is coming. So today, be blunt with yourself in a way you would not be with another person. Yes, no, or a specific date. The pile does not need to be organized. It needs to be answered. Note what happens in your body when you say a clear no to something you have been carrying for eight months — that sensation is the thing this whole block is trying to teach, and it cannot be learned by reading about it.
+**TRIZ tie.** The processing question is [Step 2 of the method](./TRIZ%20Strategy.md): name the root cause and the next action, and write the kill condition. A next action with no named outcome is a guess wearing a verb.
 
 ---
 
@@ -665,6 +699,7 @@ The failure mode in this block is not confusion. It is the sixth answer, which p
 **Verse.** Exodus 18:17–18 — *"What you are doing is not good. You and these people who come to you will only wear yourselves out. The work is too heavy for you; you cannot handle it alone."*
 
 **Teaching.** Jethro's advice to Moses is the first recorded management consultation, and its structure is worth studying because it is not "work harder" and it is not "prioritize." It is *change the shape of the work*: handle the hard cases yourself, delegate the rest to capable people, and let them carry it. The diagnosis is precise — *you will only wear yourself out* — and it identifies the actual mechanism of collapse, which is not volume but the attempt to hold all volume personally. There is a second detail that is easy to miss. Jethro says to appoint people who will *hate dishonest gain*, which is to say he cares about their character and not only their competence. Applied to a list: a Waiting For list is a delegation list, and it only works if you name a specific person and a specific date, because "someone should look into this" is not delegation and will never come back to you. Today, count how many items on your list are somebody else's to do, and notice how long they have been yours instead.
+**TRIZ tie.** The four lists are [roles and gates](./TRIZMultiAgentSystem.md) for one person: collector, builder, falsifier, doer. Each list has a required witness and a check; mixed lists lose attribution.
 
 ---
 
@@ -679,6 +714,7 @@ The failure mode in this block is not confusion. It is the sixth answer, which p
 **Verse.** John 9:4 — *"As long as it is day, we must do the works of him who sent me. Night is coming, when no one can work."*
 
 **Teaching.** There is a version of this verse that gets used to justify frantic busyness, and that version is wrong. Read what it actually says: there is a limit, the limit is not in your control, and the appropriate response to a limit is to work in the light while there is light rather than to pretend the limit is not there. That is a time-management statement, and it is also a humility statement. The four criteria exist because a flat list of actions implies that all actions are interchangeable and all hours are the same, and neither is true. Reading and deciding are not the same task and cannot be swapped. A difficult conversation at four in the afternoon after eight meetings is not the same act as the same conversation at nine in the morning, and pretending otherwise is how people conclude they are bad at their job. Today, apply the criteria and write down what you actually chose and why. Next week, when you are tired, you will not have to make that decision again, because you will have made it once, in writing, while you were not tired.
+**TRIZ tie.** The two-minute rule and four criteria are the [four-gate action filter](./TRIZFMEA.md): reproducible, repeatable, inexpensive, durable. If a task fails the inexpensive gate, it is a project or a kill, not a next action.
 
 ---
 
@@ -693,6 +729,7 @@ The failure mode in this block is not confusion. It is the sixth answer, which p
 **Verse.** Ecclesiastes 12:12 — *"Of making many books there is no end, and much study wearies the body."*
 
 **Teaching.** That line is written by somebody who loved books, and it is not anti-intellectual; it is anti-infinite. The Preacher's whole argument is that every human activity, pursued without a stopping condition, eats the person pursuing it, and that this is not a flaw in the activity but a property of created things. A knowledge system has an infinite surface. There will always be one more article, one more folder, one more tag, one more book to summarize, and the appetite for it is unbounded in a way that is flattering, because it feels like virtue. So the block ends here, with a written statement of what the inbox is for, because that sentence is the stopping condition. Without it, you will do this work forever and finish nothing, and you will be able to explain, in impressive detail, exactly why finishing nothing was the correct decision. Close the winter by being honest about the discard count. It is the first number in this document that measures judgment rather than motion.
+**TRIZ tie.** Empty as a state is the [loop and the cold check](./TRIZ%20Strategy.md): an empty inbox clears the symptom, the review is the verifier, and the loop asks whether success made you lazy. Consistency is not correctness ([arXiv:2612.11105](https://arxiv.org/abs/2612.11105)).
 
 ---
 <a id="b4"></a>
@@ -727,6 +764,7 @@ The second idea is that **time is the only inventory that cannot be replenished,
 **Verse.** Psalm 31:15 — *"My times are in your hands."*
 
 **Teaching.** That is a short sentence and it is doing a lot of work. It is not fatalism, and it is not the sort of resignation that produces a passive person. It is a statement about ownership: the hours are not mine to allocate as I please, they are held by someone else, and I am a steward of a schedule I did not write. That changes the emotional texture of a full calendar considerably. If the hours are mine, then a full week is a personal failure and every interruption is a theft. If the hours are held, then a full week is a fact about the season and the correct response is to find out what is actually being asked of me in it. Practically, this is why the calendar comes first and the list second. The calendar is the honest record of what has already been promised to other people, and a list that ignores it is not a plan, it is a set of intentions with no arithmetic behind them. Today, look at your next week before you look at your list, and see how much of the list was never going to happen.
+**TRIZ tie.** Calendar versus list is the [witness-and-check rule](./TRIZIshikawaIntelligenceGathering.md): a commitment without a time is an unattested cause. The calendar block is the check that the action actually happened.
 
 ---
 
@@ -741,6 +779,7 @@ The second idea is that **time is the only inventory that cannot be replenished,
 **Verse.** Ephesians 5:15–16 — *"Be very careful, then, how you live — not as unwise but as wise, making the most of every opportunity, because the days are evil."*
 
 **Teaching.** The phrase usually translated *making the most of every opportunity* is a commercial word: it means buying up the whole of something while the market is there, the way a trader takes a position before the price moves. It assumes scarcity and it assumes urgency, and it assumes that the opportunity will not be available later. That is a strange thing to say about time, and it is exactly right. The days are evil, in the sense of being unreliable, hostile to good intentions, and full of other people's emergencies. The wise response is not to fill every hour — that is the response of a person who believes they control the market. The wise response is to buy the hours that matter while they are cheap, which means protecting a few blocks with real force, and leaving the rest available for whatever the day actually brings. Note also that the passage is addressed to a community and not to an individual, which means the blocks you protect are partly protected *for* other people. Margin is not selfishness. It is the only thing that lets you say yes when someone needs you on a Wednesday.
+**TRIZ tie.** Time blocking and the Eisenhower sort are a [contradiction matrix](./TRIZContradictionMatrix.md) problem: time against money, sleep, attention. Fill the cell only from an incident you can cite — last week's overrun is the citation.
 
 ---
 
@@ -755,6 +794,7 @@ The second idea is that **time is the only inventory that cannot be replenished,
 **Verse.** John 11:9 — *"Are there not twelve hours of daylight? Anyone who walks in the daytime will not stumble, for they see by this world's light."*
 
 **Teaching.** Jesus is answering a question about safety with an answer about working conditions, which is a very practical move. The point is that there is a fixed amount of usable light, it is not negotiable, and the correct behavior is to walk while you can see rather than to insist on walking in the dark and blaming the road. Applied to a day: you have roughly a fixed number of good hours, they are not evenly distributed, and the entire discipline consists of putting the demanding work inside them instead of inside whatever is left after the meetings. This is why the drill measures interruptions rather than hours worked. Hours worked is a number that can always be inflated by staying up later. Interruptions per block is a number about the environment, and the environment is the thing you can actually change. If your answer is fourteen interruptions, the fault is not your willpower and the fix is not discipline. The fix is a door, a phone in another room, and a written sentence about what happens when you want to leave.
+**TRIZ tie.** Capacity and the real deadline is the [FMEA action gate](./TRIZFMEA.md): the fix must be reproducible, repeatable, inexpensive and durable, and the deadline is the high-severity flag that survives any RPN.
 
 ---
 
@@ -769,6 +809,7 @@ The second idea is that **time is the only inventory that cannot be replenished,
 **Verse.** 1 Kings 19:7 — *"Get up and eat, for the journey is too much for you."*
 
 **Teaching.** Elijah has just done the most impressive thing in his life and then collapsed under a broom bush and asked to die, and God's response to a suicidal prophet is not a rebuke, not an exhortation, and not a lecture about perspective. It is food and sleep, twice, and then a very long walk. That sequence is in Scripture deliberately, and it makes two claims that the productivity literature mostly does not make. The first is that some failures of will are failures of the body, and treating them as spiritual or moral problems is both unkind and ineffective. The second is that the correct response to depletion is not more discipline but restoration, and that restoration is a command rather than a reward. Notice also that Elijah's great victory immediately preceded his collapse, which is the pattern most people discover the hard way: the week after the biggest push is the week you cannot think. Plan for it. Close this block by writing down the two hours and the two recoveries, and then doing both for a month.
+**TRIZ tie.** Energy, not hours, is the [FMEA severity and occurrence evidence](./TRIZFMEA.md) you keep omitting: the body is a witness. The [RSI roadmap](./TRIZ%20RSI%20Architecture%20Roadmap.md) budgets tokens and wall-clock; budget sleep and attention the same way.
 
 ---
 <a id="b5"></a>
@@ -803,6 +844,7 @@ The reason this block treats the review as **standard work** — a written check
 **Verse.** Luke 16:10 — *"Whoever can be trusted with very little can also be trusted with much, and whoever is dishonest with very little will also be dishonest with much."*
 
 **Teaching.** The small thing in this verse is not small in importance; it is small in *scale*, and the claim is that scale is the wrong variable to look at. Faithfulness is a property of the person rather than of the task, so the way you handle a fourteen-item checklist on a Thursday tells you something about how you would handle a much larger responsibility, and it tells you truthfully, because there is no audience. That is uncomfortable, and it is also the most hopeful thing in this block, because it means the fourteen-item checklist is not a trivial habit. It is the same muscle that everything else uses. The promise here is not that you will become a disciplined person by doing a checklist. The promise is narrower and better: the checklist is where a person who is not naturally disciplined can be disciplined *on purpose*, in one bounded hour, on one day of the week, and that is enough to hold the rest together.
+**TRIZ tie.** The checklist as standard work is the [guardrail rule](./TRIZ%20RSI%20Architecture%20Roadmap.md): a guardrail must fail a mutation test when removed. If skipping the checklist changes nothing, it is decoration; make the check real.
 
 ---
 
@@ -817,6 +859,7 @@ The reason this block treats the review as **standard work** — a written check
 **Verse.** Daniel 6:10 — *"Three times a day he got down on his knees and prayed, giving thanks to his God, just as he had done before."*
 
 **Teaching.** The interesting clause is the last one: *just as he had done before*. Daniel had a cadence, it had a fixed number and a fixed times, and he kept it when the policy changed and the penalty was a den. The passage is often read as a story about courage, and it is, but the courage was available because the habit was already in place and did not have to be invented under pressure. That is exactly the argument for the daily ten-minute review. You are not trying to become thorough. You are building the thing that will still be there on the day you do not want to do it. Note also that Daniel's cadence included thanksgiving, which is worth thinking about as a design feature rather than a formality. A review that begins with what went wrong is a review people avoid. A review that begins with what actually happened, including the good, is one people will come back to. Open every review with one sentence about something that worked this week, and notice how much easier the rest of the checklist becomes.
+**TRIZ tie.** Six daily and one weekly is recurrence control: the [loop](./TRIZ%20Strategy.md) runs because it is scheduled, and the [PostScore](./TRIZ40Principles.md) evidence says postmortem quality predicts next-quarter incident rates while completion proxies return null.
 
 ---
 
@@ -831,6 +874,7 @@ The reason this block treats the review as **standard work** — a written check
 **Verse.** Psalm 73:26 — *"My flesh and my heart may fail, but God is the strength of my heart and my portion forever."*
 
 **Teaching.** The psalmist is not describing a bad week. He is describing the collapse of his whole interpretive frame — he had looked at the prosperous and the arrogant and concluded that his own integrity had been pointless, and he says so plainly before he recovers. What is remarkable is that he says it *inside* the psalm rather than after it. The record of the failure is part of the record of the faithfulness. That is the correct model for a review, and it is the opposite of the model most of us carry, which is that the review is a report card and a bad week is a bad grade. A review that cannot record a bad week honestly will stop being run in the bad weeks, which are exactly the weeks it exists for. So the written floor matters spiritually as well as practically. It is the thing that lets you say *this week was a disaster and I still showed up for five minutes*, which is a true statement about faithfulness and not a consolation prize.
+**TRIZ tie.** The review on the worst week is the [capacity mode and the re-entry protocol](./TRIZ%20RSI%20Architecture%20Roadmap.md): no agent or man runs the full method past Step 0 under load. Shorten the circuit, keep the witness, log the deviation.
 
 ---
 
@@ -845,6 +889,7 @@ The reason this block treats the review as **standard work** — a written check
 **Verse.** Psalm 8:3–4 — *"When I consider your heavens, the work of your fingers, the moon and the stars, which you have set in place, what is mankind that you are mindful of them, human beings that you care for them?"*
 
 **Teaching.** The move in that psalm is a change of altitude, and it is the move this week is trying to teach. The psalmist does not begin with himself. He begins by looking at something enormous, and the effect of looking at something enormous is not that he feels worthless — the passage goes on to say that humanity is crowned with glory and honour and put over the works of God's hands. The effect is *proportion*, and proportion is the thing that a person with three hundred next actions has entirely lost. This is why the horizons are worth an hour of your year. Not because the answers are reliable, and not because a five-year plan is a real thing. Because the exercise of standing back far enough to see the shape of your own life is the only reliable cure for the specific insanity of a person who is very busy with something that does not matter. Do it once a year. Date the page. Next year you will read it, and the gap between what you wrote and what you did is the most useful document you own.
+**TRIZ tie.** Horizons of focus are the [Ishikawa tree](./TRIZIshikawaIntelligenceGathering.md): every lower horizon needs a parent, a witness, a check, and the top horizon is the Step 0 [Strategy](./TRIZ%20Strategy.md) row no lower level can veto.
 
 ---
 
@@ -886,6 +931,7 @@ Three ideas carry the whole month.
 **Verse.** Proverbs 4:23 — *"Above all else, guard your heart, for everything you do flows from it."*
 
 **Teaching.** The instruction is *above all else*, which is a strange ranking for a book that also commands justice, generosity, and care for the poor. The reason for the ranking is in the second clause: everything flows from it. Whatever is in the well is what comes out of the tap, and no amount of work on the tap changes the well. That is a claim about sources, and it is far more radical than a claim about notifications. What you let in continuously becomes what you think with, and it does so slowly and without your consent. Note also that the verb is *guard*, which is an active, physical, slightly aggressive word — a gatekeeper's word, not a librarian's. There is a version of this that becomes fearful and small, and it is not the version here: the proverb is not asking you to read nothing, it is asking you to know what is entering and on whose authority. Today, count the sources. Most people find between forty and a hundred, and most people find that they chose fewer than half.
+**TRIZ tie.** The door is the [evidence-admission gate](./TRIZ%20RSI%20Architecture%20Roadmap.md): admit, defer, reject, abstain or quarantine with provenance before active memory (Heart QC, [arXiv:2612.17197](https://arxiv.org/abs/2612.17197)). No witness, no admission.
 
 ---
 
@@ -900,6 +946,7 @@ Three ideas carry the whole month.
 **Verse.** 1 Corinthians 8:1 — *"We know that 'We all possess knowledge.' But knowledge puffs up while love builds up."*
 
 **Teaching.** Paul is writing about a genuine dispute in a real church, and he makes a move that is devastating for anyone who thinks of learning as an unqualified good. He concedes the knowledge. He says: you are right, you know correctly, and your knowledge is inflating you. The contrast is not between knowledge and ignorance; it is between an inflating thing and a building thing. Knowledge that is not turned into love — into service, into something that bears weight for another person — is gas. That is a hard sentence and it is the theological form of the collector's fallacy, and it explains why a person can read for ten years and become smaller. Practically: your reading pile is not evidence of diligence. It is evidence of appetite, and appetite untranslated is a puff. Today, delete half of it and notice that nothing happens. That nothing is the lesson. The world does not end, the knowledge you needed still arrives when it is needed, and you have recovered a number of hours that you can now spend building something instead of inflating.
+**TRIZ tie.** The reading pile is a debt is the [contradiction cell](./TRIZContradictionMatrix.md): more input worsens attention and time. Blank cells are research tasks; an unread pile is a liability with no witness.
 
 ---
 
@@ -914,6 +961,7 @@ Three ideas carry the whole month.
 **Verse.** Mark 1:35 — *"Very early in the morning, while it was still dark, Jesus got up, left the house and went off to a solitary place, where he prayed."*
 
 **Teaching.** The detail that matters is *left the house*. He did not find a quiet corner; he left, because the house had people in it and the people had needs and the needs were all legitimate. This is the pattern in the gospels and it is worth noticing how deliberate it is: he withdraws, the crowd follows, he serves, he withdraws again. He does not appear to have felt guilty about the withdrawal, and he does not appear to have regarded the crowd's demands as the definition of his day. That is a budget, executed by somebody with less time than you have. The arithmetic in today's drill is not a productivity exercise, it is a truth-telling exercise, and its purpose is to make you stop planning against a number that does not exist. A person who thinks they have sixty discretionary hours will say yes to things that require sixty, and will then fail at all of them and conclude something false about their own character. A person who knows the number is twenty-four will say yes to fewer things and finish them, and will feel, oddly, less busy.
+**TRIZ tie.** The attention budget is [resource accounting in the RSI roadmap](./TRIZ%20RSI%20Architecture%20Roadmap.md) and the FMEA *inexpensive* gate: every open loop costs attention to keep alive. Write the exchange rate down or say nothing.
 
 ---
 
@@ -928,6 +976,7 @@ Three ideas carry the whole month.
 **Verse.** Philippians 1:9–10 — *"...that your love may abound more and more in knowledge and depth of insight, so that you may be able to discern what is best."*
 
 **Teaching.** The sequence in that sentence is worth tracing carefully, because it runs against the way we usually think about discernment. It begins with love abounding, and it moves through knowledge and depth of insight, and it arrives at the ability to *discern what is best*. The goal is not more knowledge. The goal is discrimination — the capacity to tell the best from the merely good, which is far harder and far rarer. Note that the mechanism is love, which sounds sentimental until you notice what it does: love narrows. A person who loves a particular people, a particular place, a particular work has a criterion that a person who is interested in everything does not have. That is why the twelve problems work. They are not a reading list, they are a statement of what you love enough to spend a life on, and they turn an infinite stream into a finite set of relevant things. Write the twelve. Expect to be embarrassed by how vague the first attempt is. Rewrite them in October, and notice that they have become specific, and that the specificity is the year's actual output.
+**TRIZ tie.** The twelve problems and the filter are the [40 Principles and matrix discipline](./TRIZContradictionMatrix.md): a criterion earns its place only from an incident, and a principle earns its place only by passing a test on real material.
 
 ---
 <a id="b7"></a>
@@ -970,6 +1019,7 @@ Two more terms this block uses and the rest of the document borrows. An **interm
 **Verse.** Isaiah 28:10 — *"For it is precept upon precept, precept upon precept, line upon line, line upon line, here a little, there a little."*
 
 **Teaching.** This verse is usually quoted about patient instruction, and it is, but look at what it actually describes: an accumulation of small, repeated, layered additions, in a fixed pattern, until something is built that was not there before. That is compression and it is also pedagogy, and the two are the same operation. You do not understand a thing in one pass; you understand it in the fourth pass, when you notice that the sentence you bolded the first time is not the sentence you would bold now. That change is the entire evidence of learning available to you, and it is why the layers are separated by days rather than done in a sitting. Note also the phrase *here a little, there a little*, which is the antidote to the fantasy of the comprehensive summary. You are not producing the definitive note on the subject. You are adding one line to a structure that will be useful in a hurry, and the structure's value comes from its shape rather than its completeness.
+**TRIZ tie.** Progressive summarization is the [evidence spine](./TRIZ%20RSI%20Architecture%20Roadmap.md): layers preserve the source, provenance and original wording. Compression kills witnesses silently — withdrawn evidence persists ([arXiv:2612.11284](https://arxiv.org/abs/2612.11284)).
 
 ---
 
@@ -984,6 +1034,7 @@ Two more terms this block uses and the rest of the document borrows. An **interm
 **Verse.** Proverbs 25:11 — *"A word fitly spoken is like apples of gold in settings of silver."*
 
 **Teaching.** The image is of something small, precise, and set deliberately into a context that makes it visible. It is a craft image, and the craft is not in the gold or in the silver; it is in the fitting. That is exactly the standard for a compressed note, and it explains why most compression fails. People compress by cutting, and cutting produces a smaller version of the same thing. Fitting means choosing the few words that carry the weight of the whole and placing them where the reader will actually meet them. The test is not *is this shorter?* The test is *could somebody else act on this?* Which means the summary has to include the thing you would otherwise assume: what problem this solves, what it is for, when not to use it. Those are the parts people leave out, because they were obvious at the time. They are never obvious in March.
+**TRIZ tie.** Bold ten, highlight three, summarize one is deciding [which witnesses survive](./TRIZFMEA.md). The claim must still link to the source that supports it; a summary without a pointer is an unattested diagnosis ([EviForensics, arXiv:2612.26038](https://arxiv.org/abs/2612.26038)).
 
 ---
 
@@ -998,6 +1049,7 @@ Two more terms this block uses and the rest of the document borrows. An **interm
 **Verse.** 1 Kings 6:7 — *"In building the temple, only blocks dressed at the quarry were used, and no hammer, chisel or any other iron tool was heard at the temple site."*
 
 **Teaching.** That is a description of prefabrication, three thousand years early, and it is in the text because it was remarkable. Everything difficult and noisy happened somewhere else, in advance, by people who were not at the site, and what arrived at the site was finished and ready to place. The result was that the building went up quietly. This is the strongest available argument for intermediate packets, and it is an argument about *where the noise happens*. Most projects are loud at the end, because all the cutting and fitting happens when the deadline is close and everybody can hear it. A person who prepares packets in advance moves the noise earlier, into a period when nobody is waiting, and the delivery becomes quiet. Notice also the dependency: the blocks had to be dressed *before* they were needed, which means somebody had to know the dimensions in advance, which means the plan existed. That is why this week comes after scope and before the project-management block, and why the packet list is written down rather than remembered.
+**TRIZ tie.** Intermediate packets are [handoff files in the multi-agent system](./TRIZMultiAgentSystem.md): reusable units with an ID, a source and a check. Make every packet a file another person or agent can pick up without you present.
 
 ---
 
@@ -1012,6 +1064,7 @@ Two more terms this block uses and the rest of the document borrows. An **interm
 **Verse.** John 15:2 — *"He cuts off every branch in me that bears no fruit, while every branch that does bear fruit he prunes so that it will be even more fruitful."*
 
 **Teaching.** The second half of that sentence is the part that gets skipped, and it is the part that has to do with you. The unfruitful branch is cut off. But the fruitful branch is *pruned* — which is a more careful and more painful operation, performed on something that is working, in order to concentrate its energy into fewer and better fruit. A vine that is not pruned produces a great deal of small fruit and eventually exhausts itself. If you read this as being about what to delete, you have got half of it. The harder question is what to prune: which of your genuinely good collections of notes, which of your genuinely useful projects, is spread so thin across so many branches that none of them will ripen. The answer usually involves giving up something you are good at. Close the block by writing down the one thing you will deliberately do less of, and put it where you will see it in October.
+**TRIZ tie.** Pruning and the twelve problems again is the [FMEA re-score](./TRIZFMEA.md) and [matrix maintenance](./TRIZContradictionMatrix.md): prune cells that failed twice, drop principles that never pass a test, keep the archive before delete.
 
 ---
 
@@ -1049,6 +1102,7 @@ Two supporting ideas. **Reuse over creation**: most people believe they must gen
 **Verse.** James 1:22 — *"Do not merely listen to the word, and so deceive yourselves. Do what it says."*
 
 **Teaching.** The verb is *deceive*, and James is very specific about the mechanism: the person who listens and does not act is not lazy, they are deceived, and the deception is self-administered. He goes on to use the image of a man who looks in a mirror and immediately forgets what he looks like — which is an almost exact description of reading something excellent and being unable to say a week later what it argued. The deception is that the hearing *felt* like the doing. That feeling is the entire problem, and it is why this block insists on something going out the door today rather than at the end of the month. Not because a paragraph is important, but because the act of producing breaks the spell in a way that no amount of additional input can. Notice also that James does not say the law is difficult to understand. He says the problem is forgetting. The remedy for forgetting is not more study; it is doing the thing while you still remember it.
+**TRIZ tie.** The collector's fallacy and one thing out the door is [Step 4 of the method](./TRIZ%20Strategy.md): the output is the verification, and the [action gate](./TRIZFMEA.md) says the fix must survive without me. A vault that never ships is an unverified hypothesis.
 
 ---
 
@@ -1063,6 +1117,7 @@ Two supporting ideas. **Reuse over creation**: most people believe they must gen
 **Verse.** Matthew 13:52 — *"Therefore every teacher of the law who has become a disciple in the kingdom of heaven is like the owner of a house who brings out of his storeroom new treasures as well as old."*
 
 **Teaching.** The image is a person with a store, and the action is *bringing out* — the treasure is not the possession, it is the production. Note that the treasures are both new and old, which means the mature version of this is not only reuse and not only novelty, but a mixture. And note who is described: somebody who has become a disciple, which is to say somebody who has been changed by what they have stored. That is the distinction between a storeroom and a landfill. The storeroom's contents have been digested; the landfill's have not. This is the practical test for your own archive. If you can bring out an old note and it is immediately useful, you digested it when you made it. If you bring it out and cannot tell why you saved it, no amount of reorganization will help, and the honest response is deletion rather than another pass. Today, bring out ten things. Count how many were ready to be used.
+**TRIZ tie.** Reuse ten times is the [40 Principles rule](./TRIZ40Principles.md): a principle seen in at least two domains earns its place. A note used ten times is a witness that the class works.
 
 ---
 
@@ -1077,6 +1132,7 @@ Two supporting ideas. **Reuse over creation**: most people believe they must gen
 **Verse.** Ecclesiastes 9:10 — *"Whatever your hand finds to do, do it with all your might, for in the realm of the dead, where you are going, there is neither working nor planning nor knowledge nor wisdom."*
 
 **Teaching.** The Preacher's argument, here and throughout, is that death is the great clarifier of effort. Not because effort earns anything, but because the time for effort is bounded and everything unfinished at the boundary stays unfinished forever. That produces a strange and useful kind of freedom. If the deadline is real and the time is short, then the question *what should I leave out?* becomes a moral question rather than an aesthetic one, and the answer is usually *the part that only impresses people who already agree with me.* Read the verse again and notice that planning is listed among the things that end. Planning is good. Planning is not the work, and there will come a moment when planning is simply a way of not doing it.
+**TRIZ tie.** Shipping under a deadline is the [capacity week and the four-gate filter](./TRIZFMEA.md): cheap enough to keep, durable without the builder. Deadline pressure exposes which parts of the system were decoration.
 
 ---
 
@@ -1091,6 +1147,7 @@ Two supporting ideas. **Reuse over creation**: most people believe they must gen
 **Verse.** Matthew 5:16 — *"...let your light shine before others, that they may see your good deeds and glorify your Father in heaven."*
 
 **Teaching.** The instruction is *let*, which implies that the natural condition of light is to be seen and that the work required is removal of the covering rather than manufacture of the light. That is a different posture from self-promotion, and it is worth distinguishing carefully, because the difference is not in the visibility; it is in the destination of the attention. The verse ends with glory going somewhere other than the person doing the good deed, which is the only test that actually works. Practically: showing the work is not optional, because work that is never shown is work that is never corrected, and uncorrected work does not improve with age. But it matters enormously *to whom* and *for what*. Show it to somebody who will tell you the truth and use them for the rest of your life. Then run the export test, which is the other half of the same virtue: your system should be able to leave you, and you should be able to leave it. A vault that only opens in one application has quietly taken ownership of something you thought you owned.
+**TRIZ tie.** Show the work and the export test are [reproducible and repeatable](./TRIZFMEA.md): inputs, steps and code written down, and a reconstruction test that still works 41 days later (MAEA, [arXiv:2612.27836](https://arxiv.org/abs/2612.27836)). One home and plain exports prevent tool lock-in.
 
 ---
 <a id="b9"></a>
@@ -1131,6 +1188,7 @@ There are three mechanisms, and they are listed in order of how much they actual
 **Verse.** Matthew 7:7 — *"Ask and it will be given to you; seek and you will find; knock and the door will be opened to you."*
 
 **Teaching.** The three verbs escalate: asking is verbal, seeking is effortful, knocking is physical and local. The progression is a decent description of how retrieval actually fails, too. You ask a system for something and get nothing, so you start seeking — opening folders, reading titles — and the failure happens at the third stage, where you are standing in front of the right door and knocking on the wrong one. Notice that the promise is not that everything will be found; it is that the seeking is not futile, which is a different and better claim. Applied to a vault: the promise is that a well-named thing can be found by somebody who does not know where it is. That is the standard this week is asking you to meet, and it is much more demanding than it sounds, because it requires you to give up the private shorthand that makes you feel clever and to write, instead, the boring name that works in a hurry with cold hands.
+**TRIZ tie.** Search beats structure and names are the structure is the [Ishikawa witness vocabulary](./TRIZIshikawaIntelligenceGathering.md) and [Jevons class test](./TRIZ%20RSI%20Architecture%20Roadmap.md): a name is a prediction of what the thing will be used for. Typed nodes beat flat prose when facts change.
 
 ---
 
@@ -1145,6 +1203,7 @@ There are three mechanisms, and they are listed in order of how much they actual
 **Verse.** Psalm 119:11 — *"I have hidden your word in my heart that I might not sin against you."*
 
 **Teaching.** The psalmist's retrieval strategy is memorization, which is unfashionable and is the only one that works at three in the morning without a device. Note the stated purpose: *that I might not sin against you* — the retrieval is not for information but for behavior, which is why it must be available without looking it up. That distinction is worth carrying into your own system. Some things you want to be able to *find*; some things you want to *have*. A person who has to look up their own principles in a meeting has not yet internalized them, and no search engine fixes that. This is why the drill has a written answer and a spoken answer. Write down what you found, and then say aloud, from memory, the one thing you decided last month that you would do differently. If you cannot, you have found the boundary between what you have stored and what you have actually learned, and it is usually further in than people expect.
+**TRIZ tie.** Find-it drills are the [cold verifier](./TRIZMultiAgentSystem.md): the test is retrieval in thirty seconds by someone who is not the builder. A search you have to explain is a failed check.
 
 ---
 
@@ -1159,6 +1218,7 @@ There are three mechanisms, and they are listed in order of how much they actual
 **Verse.** Jeremiah 29:4–7 — *"...Build houses and settle down; plant gardens and eat what they produce... seek the peace and prosperity of the city to which I have carried you into exile."*
 
 **Teaching.** The instruction is remarkable because the situation was supposed to be temporary. The people had been told they would be in exile for seventy years and were, quite reasonably, still behaving like people waiting to go home — not building, not planting, not investing. The command is to build anyway, in the wrong place, under bad conditions, because the conditions were not going to improve on the schedule they hoped for. This is the correct posture toward a system that does not fit your life. Most people are waiting for the version of their life in which they will have a desk, a block of quiet, and a proper setup, and they will be waiting for years. The person who builds the phone version now is the one who still has a working system when the good conditions finally arrive. Today, build the exile version. It is worse, and it is the one that will actually be there in July.
+**TRIZ tie.** The minimum viable vault on a phone is the [capacity constraint and artifact gate](./TRIZ%20RSI%20Architecture%20Roadmap.md): every phase of the roadmap has a concrete artifact and a gate, and a summer build that cannot complete on a phone is deferred, not attempted badly.
 
 ---
 
@@ -1173,6 +1233,7 @@ There are three mechanisms, and they are listed in order of how much they actual
 **Verse.** 1 Chronicles 12:32 — *"...men of Issachar, who understood the times and knew what Israel should do."*
 
 **Teaching.** Two things are named in that verse, and they are not the same thing. They *understood the times* — which is analysis, comprehension, knowing what is going on — and they *knew what Israel should do* — which is judgment, decision, and command. A large part of the modern knowledge apparatus trains the first and produces very little of the second, which is why a person can be extremely well informed and permanently paralyzed. An index is a small instrument for the second thing. It does not tell you what is true; it tells you what you have, where it is, and therefore what you can decide right now. That is why the index is written by hand and kept short. A generated list of four thousand notes is comprehension. A hand-written page of eleven things you can act on is judgment. Close the block by writing the eleven, dating the page, and putting it where you will see it in the autumn.
+**TRIZ tie.** Indexes and memory are the [evidence graph and recall design](./TRIZIshikawaIntelligenceGathering.md): Irec's insight recall ([arXiv:2506.20156](https://arxiv.org/abs/2506.20156)) and Valhalla's layered provenance ([arXiv:2608.15193](https://arxiv.org/abs/2608.15193)) both depend on an index plus a policy for when to consult it.
 
 ---
 <a id="b10"></a>
@@ -1212,6 +1273,7 @@ Four ideas carry the month, and they are the whole of practical kanban:
 **Verse.** Proverbs 19:2 — *"Desire without knowledge is not good — how much more, one who rushes and misses the way."*
 
 **Teaching.** The phrase *rushes and misses the way* is doing something interesting. It is not describing a person who is slow or idle; it is describing a person with legitimate desire and insufficient knowledge, whose energy is real and whose direction is wrong, so that the energy makes the error worse. This is the exact pathology that a work-in-progress limit addresses, and note that the proverb's remedy is knowledge rather than restraint. It is not that desire is bad. It is that desire without a map produces speed in the wrong direction, and speed in the wrong direction is more expensive than sitting still. That is why the board has dates on the cards. A card that has been in progress since March is desire without knowledge; the date is the knowledge. Do not look at the date and feel bad. Look at the date and learn the number, because an accurate number about your own capacity is a gift and a flattering estimate is the most expensive friend you have.
+**TRIZ tie.** Visualize and limit is the [FMEA visibility rule](./TRIZFMEA.md): a failure mode you cannot see cannot be scored. The wall chart is a control chart in pencil; make the invisible visible.
 
 ---
 
@@ -1226,6 +1288,7 @@ Four ideas carry the month, and they are the whole of practical kanban:
 **Verse.** Exodus 16:17–18 — *"The Israelites did as they were told; some gathered much, some little. And when they measured it by the omer, the one who gathered much did not have too much, and the one who gathered little did not have too little."*
 
 **Teaching.** The manna story is usually read as being about provision, and it is, but it is also the first recorded work-in-progress limit. The instruction was to gather one day's amount, no more; the people who gathered more found it rotted. The limit was not a punishment for greed — it was a description of the capacity of the system. You could not store it, so storing it destroyed it, so the amount that could be worked was the amount that could be used. That is a kanban board with a limit on the middle column, and the failure mode is two days of manna in the inbox. Note the detail that *the one who gathered little did not have too little*, which is a claim about sufficiency that is worth testing this month. Most people, when they reduce what is in flight, expect to lose output. What usually happens is that the same output arrives in a different order, sooner, with less dread. Gather what you can use today. Let the rest arrive tomorrow, which it will.
+**TRIZ tie.** Pull, not push, is the [multi-agent handoff discipline](./TRIZMultiAgentSystem.md): work arrives when the downstream step is ready, not when upstream pushes it. An unattached card is a missing witness.
 
 ---
 
@@ -1240,6 +1303,7 @@ Four ideas carry the month, and they are the whole of practical kanban:
 **Verse.** James 4:14 — *"Why, you do not even know what will happen tomorrow. What is your life? You are a mist that appears for a little while and then vanishes."*
 
 **Teaching.** The verse is usually read as an argument for humility about plans, and it is, but look at what it does to arithmetic. A mist has a duration that is short and not under its own control, which means the only sensible planning question is *given that the duration is unknown and short, what is worth putting in it?* That is a cycle-time question. It is also the reason the number on your wall chart deserves attention rather than shame. Six weeks to finish a project is not a character flaw; it is a fact about capacity, and facts about capacity are the raw material of any plan that will survive contact with a Tuesday. The man in James's example makes his plans *without* the number. He says he will go to this city, spend a year there, and make money, and the response is not that commerce is wrong — it is that he does not know the number. Get the number. Write it up. Then plan.
+**TRIZ tie.** Cycle time and Little's Law for one person is [measurement with a formula](./TRIZFMEA.md): occurrence, detection and severity need anchors and a repeated check. A number you cannot compute by hand is a number you will not trust.
 
 ---
 
@@ -1254,6 +1318,7 @@ Four ideas carry the month, and they are the whole of practical kanban:
 **Verse.** 1 Corinthians 12:21 — *"The eye cannot say to the hand, 'I don't need you!' And the head cannot say to the feet, 'I don't need you!'"*
 
 **Teaching.** Paul's argument is about the body and about status, and the part that translates directly into process work is the claim that the members we are tempted to dismiss as unglamorous are the ones that are indispensable. The bottleneck in a personal system is almost always the unglamorous stage. Nobody wants to be the person whose insight is *my problem is the weekly review*, because that is a claim about ordinary discipline, and everybody would prefer the answer to be a better tool or a cleverer structure. But the constraint is where it is regardless of what you would prefer it to be. Notice also that Paul's remedy is not to elevate the hand above the eye. It is to acknowledge the dependency, which means the correct response to identifying your bottleneck is not to declare war on it. It is to put the constraint in the calendar first and to stop optimizing everything downstream of it, because improvements made downstream of a constraint do not appear in the output. You will already have noticed this in your own life: the perfect filing system for material that never gets processed.
+**TRIZ tie.** The bottleneck and the circle is the [Ishikawa root cause and FMEA priority](./TRIZFMEA.md): find the constraint, not the loudest pile. The high-S item is fixed regardless of RPN, and the fix must pass the action gate.
 
 ---
 <a id="b11"></a>
@@ -1296,6 +1361,7 @@ The personal-scale translation is blunt and worth having on a card:
 **Verse.** Nehemiah 6:3 — *"I am carrying on a great project and cannot go down."*
 
 **Teaching.** Nehemiah's enemies invite him to a meeting four times, and four times he declines with the same sentence, and the sentence is a scope statement. He names what he is doing, he names its size, and he names what going down to the plain would cost — *the work would stop*. That last part is the whole discipline. He is not being rude and he is not being inflexible; he has a criterion, and the criterion makes the decision for him, which means he does not have to weigh each invitation on its merits at the moment it arrives. Notice also that he does eventually go down, in chapter seven, when the wall is finished and the doors are set. The refusal was not permanent, it was sequenced. That is the difference between a person with a scope and a person who is merely stubborn. Write your three lines this week, and use the third one — the definition of done — as the thing that tells you when you are allowed to go down to the plain.
+**TRIZ tie.** Outcome, next action and definition of done are [Steps 1–3 of the method](./TRIZ%20Strategy.md): problem, named root cause, kill condition, fix. Done is a checkable sentence, not a feeling.
 
 ---
 
@@ -1310,6 +1376,7 @@ The personal-scale translation is blunt and worth having on a card:
 **Verse.** Isaiah 8:1 — *"Take a large scroll and write on it with an ordinary pen."*
 
 **Teaching.** The instruction is oddly specific: an ordinary pen, on a large scroll, in plain characters, so that anyone passing could read it. The writing is deliberately public, deliberately legible, and deliberately not precious. That is the A3 discipline exactly. The one-page constraint is not an aesthetic preference; it is a forcing function, because when you cannot use more space you are compelled to decide what matters, and deciding what matters is the thinking you have been avoiding. Note also the destination of the writing: it was to be read by other people. A project sheet that nobody else could understand is a private note, and private notes about projects are where optimism hides. Show one of your five pages to somebody this week and watch what happens when they ask a question you did not anticipate. That question is the value of the exercise, and it costs one page and ten minutes instead of three weeks in November.
+**TRIZ tie.** The A3 and five projects on one page each are an [Ishikawa tree plus an FMEA row](./TRIZFMEA.md): parent, witness, check, S/O/D, action gate. A page a stranger can audit is the standard the [cold verifier](./TRIZMultiAgentSystem.md) enforces.
 
 ---
 
@@ -1324,6 +1391,7 @@ The personal-scale translation is blunt and worth having on a card:
 **Verse.** Proverbs 28:13 — *"Whoever conceals their sins does not prosper, but the one who confesses and renounces them finds mercy."*
 
 **Teaching.** The proverb makes a claim about outcomes that is empirically true in project work and worth taking seriously as a general principle. Concealment does not merely fail to help; it compounds, because the problem grows while the report does not, and the eventual revelation has to account for both. The word *renounces* is the part people leave out of their status reports. Confession without a change of plan is just disclosure, and disclosure without a plan is what makes people stop trusting you. So the five-line format is deliberate: the fourth line is what it will now take, and the fifth is what you are asking for. Those two lines are the renunciation. They convert a confession into a proposal, and a proposal is something the other person can say yes to. Do it before you are asked. The person who reports a problem before anyone notices is trusted with more, not less, and that is a fact that surprises almost everybody the first time it happens to them.
+**TRIZ tie.** The project that goes wrong is an [incident for root-cause analysis](./TRIZFMEA.md): write the failure mode, score it, name the cause in the Ishikawa tree, and set the kill condition. Do not stop at the story.
 
 ---
 
@@ -1338,6 +1406,7 @@ The personal-scale translation is blunt and worth having on a card:
 **Verse.** John 12:24 — *"Very truly I tell you, unless a kernel of wheat falls to the ground and dies, it remains only a single seed. But if it dies, it produces many seeds."*
 
 **Teaching.** The image is not of losing something and being compensated for it; it is of a seed that must cease to be a seed in order to become a plant. Something recognizable ends so that something unforeseeable can exist. That is the correct posture toward killing a project, and it is much harder than the arithmetic version because a project is not only work — it is an identity. The project you have been "working on" for two years is a story about who you are, and killing it kills a small part of that story, which is why people protect dead projects with extraordinary energy and call it commitment. Note that the verse is not a general endorsement of destruction. It is an argument about sequence: fruit requires a burial, and the burial has to be real, which in this case means telling the people who were promised something instead of quietly leaving the project in a folder where it will bother you for another year. Kill three. Say why. Write the date. Then look at what is left and notice how much lighter the board is.
+**TRIZ tie.** Kill three projects in front of witnesses is subtraction before addition: the [40 Principles and matrix pruning](./TRIZ40Principles.md) rule, and the [Strategy](./TRIZ%20Strategy.md) gate that a fix which needs me to keep administering it is a bandaid.
 
 ---
 <a id="b12"></a>
@@ -1377,6 +1446,7 @@ This block also contains the most useful single page in the document: **the re-e
 **Verse.** Lamentations 3:40 — *"Let us examine our ways and test them, and let us return to the LORD."*
 
 **Teaching.** Three verbs, in order, and each one matters. *Examine* is looking without defending. *Test* is checking the examination against something external, because self-assessment without a test is just a mood. *Return* is the action that follows, and it is worth noticing where it points — not to a better system, but to the LORD. That ordering keeps the whole exercise from becoming self-absorption. The purpose of auditing your own ways is not to achieve an optimized version of yourself; it is to remove the things that are between you and the thing you are for. That is why the defect taxonomy is deliberately boring and deliberately short. A four-item list can be examined honestly in ten minutes. A comprehensive framework of thirty-four categories will be examined once, admired, and never opened again. Examine, test, return. Then do it again next Friday, for fifteen minutes, for the rest of your life, and expect it to be unremarkable.
+**TRIZ tie.** The defect taxonomy and fifteen-minute clean is an [FMEA failure-mode taxonomy](./TRIZFMEA.md) plus Deming's process rule: most defects are process defects. The taxonomy is a class in the Jevons sense — it must enable assertions, not just labels.
 
 ---
 
@@ -1391,6 +1461,7 @@ This block also contains the most useful single page in the document: **the re-e
 **Verse.** Matthew 9:17 — *"Neither do people pour new wine into old wineskins. If they do, the skins will burst; the wine will run out and the wineskins will be ruined. No, they pour new wine into new wineskins, and both are preserved."*
 
 **Teaching.** The point of the image is compatibility rather than novelty. New wine is still fermenting and produces gas; old skins have lost their elasticity and will split. The container has to match the contents, and when the contents change, the container has to change too — not because the old one was bad, but because it was built for a different load. Every knowledge system eventually reaches this point. The structure that worked when you had four projects does not work at twenty, and the response is not to squeeze harder. This is why refactoring is a scheduled activity rather than a response to crisis: the wineskin has to be replaced while the wine is still manageable, and by the time it bursts you are cleaning up rather than building. Look at your one area this week and ask the wineskin question directly. Has the volume changed, or the kind of work, or the number of people involved? If yes, the structure is out of date regardless of how tidy it looks, and tidying it is decoration.
+**TRIZ tie.** Refactor, do not decorate, is the [matrix maintenance and re-score](./TRIZContradictionMatrix.md) discipline: prune what failed twice, keep what passed, and rewrite the section rather than pasting a new one beside it. Root-cause fixes change the process.
 
 ---
 
@@ -1405,6 +1476,7 @@ This block also contains the most useful single page in the document: **the re-e
 **Verse.** Jeremiah 18:4 — *"But the pot he was shaping from the clay was marred in his hands; so the potter formed it into another pot, shaping it as seemed best to him."*
 
 **Teaching.** The potter does not throw the clay away, and he does not pretend the marring did not happen. He reworks it into a different vessel. That is the correct model for re-entry, and it is a much better model than the two that people actually use, which are *restart from scratch* and *pretend nothing happened*. Restarting throws away the clay. Pretending leaves the marring in place and it will show up again in the same spot. Reworking means accepting that the thing you are coming back to is not the thing you left, and shaping it into what is best for the potter's purpose now. Practically, this is why the protocol has a step that says *do not process the backlog; sweep and triage instead.* You are not restoring February. You are forming a new vessel out of what is still workable, and the rest goes where clay that has dried out goes, without ceremony. Write the card. Test it. Keep it in your wallet for the rest of your life, because you will need it roughly twice a year.
+**TRIZ tie.** The re-entry protocol is [capacity mode and the guardrail re-entry path](./TRIZ%20RSI%20Architecture%20Roadmap.md): re-run the ledger from raw evidence, re-score the failure mode, and verify on tasks that did not inform the fix (RoVeRSI, [arXiv:2612.25282](https://arxiv.org/abs/2612.25282)).
 
 ---
 
@@ -1419,6 +1491,7 @@ This block also contains the most useful single page in the document: **the re-e
 **Verse.** 2 Corinthians 10:12 — *"When they measure themselves by themselves and compare themselves with themselves, they are not wise."*
 
 **Teaching.** Paul's target here is a group who have invented their own scoring system and are winning it. That is the exact failure mode of self-measurement, and it is worth naming carefully because this whole document asks you to measure yourself and could easily produce the same disease. There are two guards. The first is that the numbers on the wall chart are about the *process*, not about you — an inbox count is a fact about doors, not a verdict on a person. The second is that the chart is read for *variation*, not for improvement. A control chart asks whether a reading is inside the normal range for this process; it does not ask whether you are doing well. That distinction is what prevents the numbers from becoming a grade, and it is why the drill ends with the question *noise or trend* rather than *better or worse*. Twelve weeks of a number that wobbles between 40 and 60 without pattern is a stable process, and a stable process is a good thing, even if the number is not the one you wanted.
+**TRIZ tie.** Kaizen and the control chart are [FMEA re-scoring and the CQE control-chart baseline](./TRIZFMEA.md): measure normal variation before calling a point an improvement. The loop asks whether the gain survives a cold check and a sealed held-out week.
 
 ---
 
@@ -1454,6 +1527,7 @@ The other thing this block does is **teach back**, and it is not a formality. A 
 **Verse.** Ecclesiastes 3:6 — *"a time to keep and a time to throw away."*
 
 **Teaching.** The Preacher's list is usually read as poetry about seasons, and it is also a filing system with a deletion clause, which is the part nobody quotes. Notice that keeping and throwing away are given the same grammatical weight — neither is the default, and neither is the virtuous option. That symmetry is the whole of a retention policy. A person who keeps everything has not decided; a person who throws everything away has also not decided, they have merely chosen the faster default. What the verse asks for is a judgment about *this* thing, made once, on grounds you could state out loud. So write the policy, and put the evidence at the top. The three items you actually used are the argument for keeping an archive at all; the absence of three items is the argument for a smaller one. Both arguments are stronger than any opinion you hold about your own diligence.
+**TRIZ tie.** The archive as a resource and retention is the [archive-before-delete rule and provenance](./TRIZ%20RSI%20Architecture%20Roadmap.md): raw immutable records and one home per fact survive the annual tear-down. Valhalla's layered knowledge state is the working model ([arXiv:2608.15193](https://arxiv.org/abs/2608.15193)).
 
 ---
 
@@ -1468,6 +1542,7 @@ The other thing this block does is **teach back**, and it is not a formality. A 
 **Verse.** 2 Timothy 2:2 — *"And the things you have heard me say in the presence of many witnesses entrust to reliable people who will also be qualified to teach others."*
 
 **Teaching.** There are four generations in that sentence: Paul, Timothy, the reliable people, and the people those people will teach. The instruction is not to preserve the teaching but to *entrust* it, which is a different act — it implies risk, because the person you entrust something to may do it differently or badly. Paul takes that risk anyway, and the structure of the sentence means he has to. A teaching that is only held by one person dies with them, no matter how carefully it was preserved. That is exactly the argument for the handover document. You are not writing it because you plan to leave. You are writing it because a system that only exists in your head is not a system you can rely on during a bad month, and because somebody else in your household, your team, or your church may need to know where things are, and you may not be in a position to tell them. Write the page. Hand it over. Watch what they cannot understand. That list is your real syllabus for next year, and it is more useful than anything in this document.
+**TRIZ tie.** The handover document is the [reconstruction test](./TRIZ%20RSI%20Architecture%20Roadmap.md) and the [multi-agent handoff rule](./TRIZMultiAgentSystem.md): a stranger must recover the facts, the decisions and the next step without the builder present (MAEA, [arXiv:2612.27836](https://arxiv.org/abs/2612.27836)).
 
 ---
 
@@ -1482,6 +1557,7 @@ The other thing this block does is **teach back**, and it is not a formality. A 
 **Verse.** Psalm 145:4 — *"One generation commends your works to another; they tell of your mighty acts."*
 
 **Teaching.** The mechanism in that verse is transmission, and it is worth noticing what is being transmitted: not information about God, but *works* — what he has actually done, told as something that happened. That is a much stronger form of teaching than instruction, and it is available to anybody regardless of expertise, because everybody has a record of what happened to them. So when you teach back, teach from what you did rather than from what you read. *I had three hundred and forty items in my inbox in September and I now have eleven, and here is exactly what I changed* is a lesson somebody can use. *The four containers of PARA are Projects, Areas, Resources and Archives* is the same lesson with all the evidence removed. The second one is what people say when they have learned a vocabulary; the first is what they say when they have learned a practice. Notice which one you produced, and if it was the second, that is not a failure. It is your syllabus for next year.
+**TRIZ tie.** Teach back is the [cold verifier](./TRIZMultiAgentSystem.md) and Step 4: somebody else's check run cold, with the builder out of the room. Verification of effectiveness is the point; explaining it is how you find out whether you have it.
 
 ---
 
@@ -1496,6 +1572,7 @@ The other thing this block does is **teach back**, and it is not a formality. A 
 **Verse.** Psalm 127:1 — *"Unless the LORD builds the house, the builders labor in vain. Unless the LORD watches over the city, the guards stand watch in vain."*
 
 **Teaching.** This is the right verse to end on, and it is worth reading both halves. The first says that effort without God is futile. The second says that vigilance without God is futile, which is the harder one, because vigilance is what this entire document has been training. Fifty-two weeks of capture, review, limits, and audits — and the psalm says the guards stand watch in vain. That is not an argument against guarding. The psalm goes on to describe sleep as a gift, and the whole point is that a person who has built and watched faithfully is *allowed to stop*, because the outcome was never theirs to secure. That is the actual lesson of the year, and it is the one that evaporates if it is not written down. So: keep four things, release the rest, write the next year, date it, and then sleep. The system is a servant. It was always a servant. Next January you will open this document again, and roughly a third of it will be wrong for you, and that is the design working exactly as intended.
+**TRIZ tie.** Tear it down, keep four things and write the next year is the [whole TRIZ stack](./TRIZ%20Strategy.md): Step 0, Ishikawa parent/witness/check, root cause and kill condition, 40-principle lookup, contradiction cell, FMEA re-score, multi-agent handoff, four gates, and the [2027+ RSI roadmap](./TRIZ%20RSI%20Architecture%20Roadmap.md). Jevons' test: do the four things you keep let you make more general assertions you can act on?
 
 ---
 <a id="appa"></a>
