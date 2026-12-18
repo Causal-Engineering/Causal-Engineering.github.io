@@ -29,7 +29,9 @@ fix + keep cost, verifier, loop note.
 |---|---|---|
 | 1 | [40 Principles](./TRIZ40Principles.md) | Your own forty fix patterns |
 | 2 | [Contradiction Matrix](./TRIZContradictionMatrix.md) | Improve vs worsens, cells point to principles |
-| 3 | [Multi-agent Root Cause — Full Ishikawa + FMEA](./TRIZRootCauseIshikawa.md) | Agents gather, draw the tree, score failure modes |
+| 3 | [Full Ishikawa — Intelligence Gathering](./TRIZIshikawaIntelligenceGathering.md) | Branches, witnesses, evidence sources |
+| 4 | [Multi-Agent System](./TRIZMultiAgentSystem.md) | Roles, order, handoff rules |
+| 5 | [FMEA — Full Treatment](./TRIZFMEA.md) | Failure modes, scales, RPN, action gate |
 
 ## The failure mode
 

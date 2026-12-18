@@ -1,6 +1,6 @@
-# TRIZ Multi-Agent Root Cause — Full Ishikawa + FMEA
+# Multi-Agent System
 
-*Paper 3 of 3 — sparse on purpose. Index: [TRIZ Implementation Strategy](./TRIZ%20Strategy.md)*
+*Paper 4 of 5 — sparse on purpose. Index: [TRIZ Implementation Strategy](./TRIZ%20Strategy.md)*
 
 ## Step 0 — the precondition
 
@@ -24,13 +24,26 @@ No agent, no matrix, no fix design runs past Step 0. The human owns this row.
 
 ## Order
 
-Human Step 0 → Collectors fan out → Ishikawa builder merges and rejects unattested
-causes → Falsifier kills → FMEA pass → human Step 2/3 → cold verifier → Step 5 loop note.
+| # | Who | Does | Hands off |
+|---|---|---|---|
+| 0 | Human | Step 0 | Go / stop |
+| 1 | Collectors | Fan out per source | Witnessed causes |
+| 2 | Ishikawa builder | Merge, place, reject unattested | Full tree |
+| 3 | Falsifier | Try to kill each cause | Kill conditions |
+| 4 | FMEA scorer | Score failure modes | Ranked list |
+| 5 | Human | Root cause + fix design | Decision |
+| 6 | Cold verifier | Run check cold | Pass/fail |
+| 7 | Scribe | Loop note | One line |
 
-## Output
+## Rules
 
-A full Ishikawa where every cause has a parent, a witness, a check; an FMEA ranking how
-things break down for you; one human root cause with a kill condition.
+- No agent votes Step 0.
+- No unattested cause enters the tree.
+- No cause is killed without a kill condition written down.
+- Every handoff is a file, not a conversation.
+- The human is never the cold verifier; the builder is never the verifier.
+
+Next: [FMEA](./TRIZFMEA.md)
 
 ## Loop
 
