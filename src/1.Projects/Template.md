@@ -4,8 +4,6 @@
 
 A Project is the start of a bigger development commitment and the basis of the P.A.R.A. method of the [*Building a Second Brain* (BASB)](https://fortelabs.com/blog/category/building-a-second-brain/) methodology. The BASB method systematically manages information differently than just notetaking apps ... **PROJECTS**, have goals, reqmts and deadlines ... **AREAS** are about roles/responsibilities or obligations or capabilities that need to be earnestly developed ... **RESOURCES**, mostly finished AREAS, but also ongoing interests, assets, future inspiration, may req continual maintenance and refactoring but, for now, are *backburner*able  ... **ARCHIVES**, inactive matl from P A R that shouldn't be used, except for informational purposes.
 
-## GitHub Discussion, Issue, Project Functionality
-
 We will rely upon the GitHub Discussion and Issue functionality, BEFORE graduating something to "Project" status ... when something becomes a Project on GitHub, it will simultaneously become a PROJECT in our P.A.R.A. hierarchy.
 
 Please understand the GitHub progression from ... [Discussions](https://docs.github.com/en/discussions) ...to... [Issue](https://docs.github.com/en/issues/guides) ...to... [Project](https://docs.github.com/en/issues/planning-and-tracking-with-projects).
