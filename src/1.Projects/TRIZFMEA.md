@@ -13,6 +13,30 @@
 FMEA = how things break down for you. Every failure mode ties to a cause in the
 [full Ishikawa](./TRIZIshikawaIntelligenceGathering.md), scored on evidence, not vibes.
 
+## Roadmap — alternatives
+
+| Stage | Route A — thin / fast | Route B — thorough | Gate |
+|---|---|---|---|
+| 1. Pick the variant | Personal dFMEA + pFMEA in one table | dFMEA, pFMEA, uFMEA split; FMECA with criticality; or system FMEA | Variant written at the top of the file |
+| 2. Define functions | List what must work | Function analysis / boundary diagram; CTQ list; requirements traceability | Every function has a failure definition |
+| 3. Enumerate failure modes | Pull from Ishikawa tree + memory | Deductive: FTA (IEC 61025); HAZOP guidewords (IEC 61882) for life processes; STPA for interactions; historical incident log; 5 Whys | Mode → effect → cause on one line |
+| 4. Score | Own anchors, one pass | Calibrated anchors; sample of 10 scored by a second person (MSA-style agreement); test-retest next week | Score is repeatable by another hand |
+| 5. Rank | RPN = S × O × D | Also AIAG-VDA Action Priority (S/O/D lookup); FMECA criticality; risk matrix + acceptability criteria (CQE V) | High-S items flagged regardless of RPN |
+| 6. Act & verify | Fix the top 3 | Fix design through the four gates; poka-yoke; control plan; re-score; cold verifier; periodic re-review | RPN drops; problem stays gone; ledger updated |
+
+## Where the material comes from
+
+| Source | What to take |
+|---|---|
+| AIAG & VDA FMEA Handbook (2019) | Structure, 7-step approach, Action Priority |
+| MIL-STD-1629A / IEC 60812 | FMECA, criticality, FMEA procedure |
+| ASQ CQE BoK III.E.4 | FMEA/FMECA/FTA/hazard analysis definitions |
+| ASQ CQE BoK V | Risk assessment, risk matrices, corrective/preventive action |
+| FTA / HAZOP / STPA | Failure modes the fishbone misses |
+| Ishikawa tree | Cause column |
+| Own incident + failure logs | Occurrence and detection evidence |
+| Cold verifier | Detection ground truth |
+
 ## The table
 
 | # | Failure mode | Effect | Cause | S | O | D | RPN | Evidence | Action | Test |

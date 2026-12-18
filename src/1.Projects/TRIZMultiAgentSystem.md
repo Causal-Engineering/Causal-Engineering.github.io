@@ -10,6 +10,17 @@
 
 No agent, no matrix, no fix design runs past Step 0. The human owns this row.
 
+## Roadmap — alternatives
+
+| Stage | Route A — thin / fast | Route B — thorough | Gate |
+|---|---|---|---|
+| 1. Pick architecture | Single agent with read-only tools | Role pipeline (collectors → builder → falsifier → FMEA → human), or hierarchical orchestrator with workers, or adversarial pairs | Start with the smallest run that produces a tree |
+| 2. Fix artifacts | Markdown tables in git | JSONL/Markdown ledgers: cause id, parent, witness, check, kill condition, failure mode, scores, provenance | Every handoff is a file with an id |
+| 3. Assign roles | One model, separate prompts | Separate contexts/models for independence; collector, builder, falsifier, FMEA scorer, scribe | Builder ≠ verifier; verifier sees no builder reasoning |
+| 4. Orchestrate | Human triggers each step | Parallel fan-out per evidence source with merge + conflict log; retries; timeouts; budget cap | Run is reproducible from the inputs |
+| 5. Verify & govern | Human reads the output | Cold verifier runs the check with no context; audit trail; test suite of past failures; cost/token log | Check passes without the builder present |
+| 6. Roll out | One project | Reuse prompts/schema across projects; measure hit rate and cost per resolved problem | Cheaper than the problem it solves |
+
 ## Roles
 
 | Role | Job | Out | Gate |
@@ -42,6 +53,15 @@ No agent, no matrix, no fix design runs past Step 0. The human owns this row.
 - No cause is killed without a kill condition written down.
 - Every handoff is a file, not a conversation.
 - The human is never the cold verifier; the builder is never the verifier.
+
+## Grounded in
+
+| Source | What to take |
+|---|---|
+| ASQ CQE BoK V.E/F | Corrective action, recurrence control, verification of effectiveness |
+| ASQ CQE BoK II (audit) | Independence, evidence, traceability |
+| FMEA / FMECA handbooks | Scoring scales and FMEA role split |
+| Agent harness practice | Context isolation, provenance, budget caps, evals |
 
 Next: [FMEA](./TRIZFMEA.md)
 
