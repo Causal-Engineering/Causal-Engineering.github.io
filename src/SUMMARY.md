@@ -13,6 +13,7 @@
         - [FMEA — Full Treatment](./1.Projects/TRIZFMEA.md)
         - [RSI Architecture Roadmap — 2027 and Beyond](./1.Projects/TRIZ%20RSI%20Architecture%20Roadmap.md)
       - [Personal Dashboards — Backgrounder](./1.Projects/PersonalDashboardsBackgrounder.md)
+      - [Personal Dashboard — Engineering Spec Backgrounder](./1.Projects/PersonalDashboardEngineeringSpec.md)
       - [Agentic Harness Engineering](./1.Projects/20arXivAI.md)
       - [Personal Knowledge Management Systems](./1.Projects/00PKMSystems.md)  
             - [GTD Files, BASB, Note/Dictation Capture](./1.Projects/001_2.md)
