@@ -2,6 +2,8 @@
 
 *Sparse on purpose. One page of trustworthy numbers for a man's radar screen: Spiritual, Health, Professional, Friendships, Ventures, Home, Money, Attention. KPIs, defects, operational efficiency, bad habits traded for good.*
 
+*Engineering specification for the herdr + pi.dev implementation: [Personal Dashboard — Engineering Specification](./PersonalDashboardEngineeringSpec.md).*
+
 ## Step 0 — the precondition
 
 | # | Test | If fail |
