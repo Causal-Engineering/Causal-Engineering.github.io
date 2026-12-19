@@ -1,0 +1,485 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>Full Ishikawa — Intelligence Gathering - Improvement Of Applied Curiosity Discipline</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-492c6d82.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-da8378a9.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Improvement Of Applied Curiosity Discipline</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="full-ishikawa--intelligence-gathering"><a class="header" href="#full-ishikawa--intelligence-gathering">Full Ishikawa — Intelligence Gathering</a></h1>
+<p><em>Paper 3 of 5 — sparse on purpose. Index: <a href="./TRIZ%20Strategy.html">TRIZ Implementation Strategy</a></em></p>
+<h2 id="step-0--the-precondition"><a class="header" href="#step-0--the-precondition">Step 0 — the precondition</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>Test</th><th>If fail</th></tr>
+</thead>
+<tbody>
+<tr><td>0</td><td>Do I love God above all else?</td><td>STOP. The rest goes to Hell.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="annotated-bibliography"><a class="header" href="#annotated-bibliography">Annotated bibliography</a></h3>
+<ul>
+<li>
+<p><strong>Mahjabin &amp; Baten (2026-03-25), <a href="https://arxiv.org/abs/2603.23855">arXiv:2603.23855</a></strong> — Randomized controlled experiment (N=400) with a structured LLM-mediated Socratic dialogue progressing from understanding intellectual humility through application, analysis, evaluation and generation of self-relevant scenarios. Against a time-matched control it raised general intellectual humility, reduced rank-order stability and tripled reliable individual improvement. Effects lasted two weeks with no detectable decay and generalized across political affiliation and personality. The human soil the precondition asks for is workable, and that is all this shows.</p>
+</li>
+<li>
+<p><strong>Jha et al. (2026-01-27), <a href="https://arxiv.org/abs/2601.20126">arXiv:2601.20126</a></strong> — Reinforcement learning with verifiable rewards on Granite-3.3-2B and Qwen-3-4B with a ternary reward for correct, abstain and wrong. Moderate abstention rewards reduced incorrect responses on multiple-choice math and medical QA without severe accuracy loss. Open-ended QA needed supervised abstention training to compensate for limited exploration. A sanity check on any agent that claims to know the cause.</p>
+</li>
+<li>
+<p><strong>Wodziński et al. (2026-08-17), <a href="https://arxiv.org/abs/2608.17105">arXiv:2608.17105</a></strong> — Compares 35 humans with seven LLMs on neurodevelopmental-disorder support decisions. Functional-level ratings were not significantly associated with support-eligibility decisions in either group, and LLMs stated higher intellectual humility than experts while that humility was unrelated to decision consistency. Both groups interpreted “basic life needs” differently, mostly as biological survival and self-care. The warning: measure consistency and definitions, not declarations of humility.</p>
+</li>
+<li>
+<p><strong>Rządeczka et al. (2026-06-02), <a href="https://arxiv.org/abs/2606.03377">arXiv:2606.03377</a></strong> — N=99 experiment showing intellectual humility selectively lowers credibility ratings for pseudoscientific AI health content without affecting ratings of accurate content, and without predicting AI-source identification. Epistemic vigilance acts on content quality rather than source cues. The precondition shapes what evidence gets weighed.</p>
+</li>
+<li>
+<p><strong>Kaman et al. (2025-08-29), <a href="https://arxiv.org/abs/2508.21517">arXiv:2508.21517</a></strong> — Wisdom as a Z-number fuzzy inference system carrying a restriction (wisdom score) and certainty (confidence) for each decision, tuned on 100 participants’ responses to neutral moral dilemmas via 21 rules. Correlated modestly with established wisdom scales and negligibly with unrelated traits. A formal way to keep confidence attached to every judgment.</p>
+</li>
+<li>
+<p><strong>Ming (2026-07-02), <a href="https://arxiv.org/abs/2607.02467">arXiv:2607.02467</a></strong> — Real-money forecasting-market pilot in which human-AI hybrid performance was trimodal: defer to model, rubber-stamp a prior guess, or complementary reasoning. Perspective-taking, intellectual humility and curiosity distinguished the minority who achieved complementary reasoning, not cognitive ability or model benchmarks. Preliminary but statistically robust; the gatherer’s disposition shapes the gathering.</p>
+</li>
+</ul>
+<h2 id="goal"><a class="header" href="#goal">Goal</a></h2>
+<p>A full Ishikawa of the problem for your own situation. Every cause has a parent,
+a witness, a check. No witness, no cause.</p>
+<h3 id="annotated-bibliography-1"><a class="header" href="#annotated-bibliography-1">Annotated bibliography</a></h3>
+<ul>
+<li>
+<p><strong>Zhang et al. (2026-12-17), <a href="https://arxiv.org/abs/2612.28117">arXiv:2612.28117</a></strong> — RootReasoner proposes an RCA-specific rationale chain-of-thought schema that decomposes reasoning over long-horizon heterogeneous telemetry into a sequence of progressive, system-transferable stages. A fine-grained self-rectification mechanism optimizes token-level distributions along the generated reasoning trajectory without human-annotated reasoning data. Across four RCA datasets it improved location accuracy by 16.96%, type accuracy by 27.05% and macro-F1 by 23.98% on average over conventional and LLM-based methods. The staged schema is the closest current analogue to a protocol that forces a complete tree rather than a one-shot cause guess.</p>
+</li>
+<li>
+<p><strong>Guo et al. (2026-12-07), <a href="https://arxiv.org/abs/2612.10489">arXiv:2612.10489</a></strong> — EM-Agent formulates proofreading as evidence gathering: a frozen vision-language model selects its own views of the raw EM volume and assesses them against written evidence criteria. Every decision is returned as an evidence chain with each claim linked to the views that cite it. On mouse visual cortex merge errors it reached AUROC×100 of 88.1 versus 82.7 for the best of five trained detectors and 69.1 for the same VLM given a detector’s fixed views, and it also surpassed detectors on fly brain, another mouse volume and split errors. The “every claim links to the view that supports it” discipline is exactly parent-witness-check.</p>
+</li>
+<li>
+<p><strong>Ghosh et al. (2026-12-12), <a href="https://arxiv.org/abs/2612.19555">arXiv:2612.19555</a></strong> — A Prover agent formulates a root-cause hypothesis from equipment telemetry and checks it with code it generates and executes; an independent Verifier re-tests the hypothesis against raw telemetry with deterministic statistical tools (ANOVA, control charts, correlation, chi-square) and returns Accept, Reject or Challenge. On a synthetic benchmark of 1,000 lots (182 with an injected root cause) across seven steps and 55 sensors, Gemini 3.1 Pro as both agents was correct on 99.2% of tool cases and 98.9% of sensor cases with no false alarms on the 818 nominal lots. In the 182 injected cases it found the faulty tool 95.6% and the faulty sensor 94.0% versus 94.5% and 87.9% for the single-pass baseline; Gemini 3.5 Flash reached 94.0%/70.9% and Gemma 4 61.5%/51.6%. Every conclusion is recorded with the Verifier’s test outputs as an auditable trail.</p>
+</li>
+<li>
+<p><strong>Albagli et al. (2026-12-10), <a href="https://arxiv.org/abs/2612.17197">arXiv:2612.17197</a></strong> — Heart QC filters candidate knowledge before active memory via precision validation, contradiction detection, entropy gating, interference analysis, governance scoring and spectral guard. Determinstic reasoning paths, symbolic features and explicit provenance make conclusions reproducible and auditable, with uncertain or structurally unsafe knowledge rejected. Reported hallucination drops from 24% to 0% at sub-millisecond latency. A gate for what enters the Ishikawa tree.</p>
+</li>
+<li>
+<p><strong>Park et al. (2026-12-11), <a href="https://arxiv.org/abs/2612.19310">arXiv:2612.19310</a></strong> — Metric-centered knowledge graph landing every question on one typed Metric node with one-hop context (guardrails, dimensions, slice) and deterministic derivation arithmetic; governance fires before answer production. On 1,999 runs across three models it answered 82–90% within 0.5% tolerance versus 67–75% prose baseline with 3–7x fewer tokens, and declined naming missing data on 25 runs. Single-site edits versus median 16 and up to 96 edit sites in prose avoided up to 95 latent contradictions. Structure the measurement before generating the tree.</p>
+</li>
+<li>
+<p><strong>Aluguvelly (2026-12-07), <a href="https://arxiv.org/abs/2612.11284">arXiv:2612.11284</a></strong> — Studies evidence withdrawal in medical VLMs across 388 chest radiographs and seven conversation conditions: after an explicit withdrawal of a contradicting referral note, failure relative to image-only read rose by +8.4 to +53.1 percentage points in every model. A neutral second turn produced no such gap, and the post-withdrawal answer matched the model’s own image-only answer on only 35–86% of cases. Deleting invalidated evidence from the transcript was not enough to withdraw it from reasoning. The Ishikawa builder must purge retracted causes, not just stop mentioning them.</p>
+</li>
+</ul>
+<h2 id="roadmap--alternatives"><a class="header" href="#roadmap--alternatives">Roadmap — alternatives</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Stage</th><th>Route A — thin / fast</th><th>Route B — thorough</th><th>Gate</th></tr>
+</thead>
+<tbody>
+<tr><td>1. Define the problem</td><td>One-line problem + 5W2H</td><td>Pareto from the failure log to pick the problem; CTQ from QFD; problem statement signed and dated</td><td>Scope is one problem, measurable</td></tr>
+<tr><td>2. Pick the branch set</td><td>Classic 6M: Method, Machine, Man, Material, Measurement, Environment</td><td>8P service branches or 4P; personal 6M + time/schedule branch; fault-tree style top-down (FTA, CQE III.E.4)</td><td>Branches fixed before facts arrive</td></tr>
+<tr><td>3. Gather evidence</td><td>Retrospective pull from journal + failure log</td><td>Prospective logging, structured observation, critical-incident interviews, device telemetry, process walk (genchi genbutsu), document review; check sheets</td><td>Each cause has a source and a grade</td></tr>
+<tr><td>4. Build the tree</td><td>Sticky-note affinity pass</td><td>KJ method, tree diagram, interrelationship diagram, 5 Whys per branch, current-reality tree</td><td>Parent, witness, check for every cause</td></tr>
+<tr><td>5. Verify the measure</td><td>Trust the log</td><td>MSA: repeat counting, check definition of the measure, sampling plan; run chart/control chart baseline (CQE IV)</td><td>Measurement itself is repeatable</td></tr>
+<tr><td>6. Close the gate</td><td>Mark unknowns</td><td>Rank causes by evidence; mark guess as research task; cut unattested causes; hand the tree to the multi-agent paper</td><td>Every leaf passes or is marked</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="annotated-bibliography-2"><a class="header" href="#annotated-bibliography-2">Annotated bibliography</a></h3>
+<ul>
+<li>
+<p><strong>Shafqat et al. (2026-08-13), <a href="https://arxiv.org/abs/2608.12741">arXiv:2608.12741</a></strong> — The Knowledge Synthesis Review framework decomposes evidence synthesis into screening, extraction, analysis and synthesis, benchmarks LLM systems on each task against expert standards, and routes each task to the best-performing system under continuous expert validation. On a 244-document subset from a 1,893-document corpus (gold-standard agreement 92.2%, kappa 0.80) no system led on all tasks; Claude Sonnet 4 led screening accuracy at 82.8% and GPT-5 led recall at 91.8%. Extraction was strong for titles and sources but degraded on authors and references, and performance fell most in interpretive analysis and cross-source synthesis. The routed workflow surfaced cross-source asymmetries and blind spots single-source synthesis missed, which is the argument for decomposing the gathering.</p>
+</li>
+<li>
+<p><strong>Yan et al. (2026-12-10), <a href="https://arxiv.org/abs/2612.16120">arXiv:2612.16120</a></strong> — EpiParamAgent automates the systematic-review workflow from a user Boolean query to final parameter estimation without human intervention. Evaluated on 22 published systematic reviews of COVID-19 and mpox covering 12,758 records, it completed each workflow in hours and closely matched reported estimates: mean absolute errors for COVID-19 were 0.19 days for serial interval, 0.47 for reproduction number and 0.54 percentage points for fatality rate; for mpox 1.20 days, 0.02 and 1.54 points. It identified most studies included in the source reviews while substantially reducing screening workload, and estimates improved when given the source-review study sets. Demonstrates the collection stage can be compressed; judgment and validation remain with experts.</p>
+</li>
+<li>
+<p><strong>Gumus (2026-11-27), <a href="https://arxiv.org/abs/2611.37125">arXiv:2611.37125</a></strong> — EvidenceAgentBench uses 65 clinical PICO questions drawn from 50 Cochrane systematic reviews published July–October 2026, newer than the training cutoffs of major commercial models, with an agent searching PubMed and Europe PMC. An LLM judge grades each structured answer criterion by criterion against an item-specific rubric covering direction, estimate, GRADE certainty and its wording, harms, and penalties such as unretrieved citations and overclaiming. Across four open-weight agents (780 Open and 160 Clean-room rollouts), mean Open scores were 0.839–0.895 with no pair rankable; certainty-matched wording was the most frequent loss (19–33%) and was worded too strongly in 78% of those answers. Answers that read the review failed in 2.3% of cases versus 29.8% of those that never retrieved it, and hiding the review and stopping tools at its search date dropped scores to 0.320–0.570 with ranking dependent on message budget. A second judge from another model family agreed on 94% of Open criterion decisions, and one irrelevant-source penalty drove most disagreement.</p>
+</li>
+<li>
+<p><strong>Bischof et al. (2026-12-01), <a href="https://arxiv.org/abs/2612.01852">arXiv:2612.01852</a></strong> — MQTO is a connector ontology for cross-domain manufacturing quality troubleshooting built with the Linked Open Terms methodology, semantically linking quality management, process data and production context through a bridging metric concept. It aligns with established vocabularies for procedural knowledge, sensor data and production context, and was evaluated with syntactic and logical validation, a FOOPS! FAIRness score of 91%, and competency-question coverage. A die-casting application instantiates troubleshooting procedures, data sources and production context in a realistic scenario; the ontology is public at w3id.org/mqto. Shows what a fixed branch vocabulary buys you: shared meaning across silos.</p>
+</li>
+<li>
+<p><strong>Zeng (2026-12-15), <a href="https://arxiv.org/abs/2612.25607">arXiv:2612.25607</a></strong> — Deployed cloud agent for spectral induced polarization lab data built on one rule: the LLM plans, calls tools and explains, while every number comes from a tool. The system keeps raw data immutable with recorded provenance, runs a ReAct agent with a code sandbox and three schema-validated tool services, and is self-hosted-traced; “undetermined” is allowed and data exclusions are logged. Verification included 583 unit/contract tests, 131 mutation tests each removing one guardrail, a synthetic column with known truth and live regression. On held-out open data the agent’s model reproduced measured spectra with RMSE 0.076–0.117 vs 0.213–0.236 for the published model. A concrete template for evidence-gathering infrastructure and its test harness.</p>
+</li>
+<li>
+<p><strong>Asadolahi et al. (2026-12-14), <a href="https://arxiv.org/abs/2612.22756">arXiv:2612.22756</a></strong> — Active tool discovery separates target selection from query rendering and finds LLMs choose an on-frontier prerequisite only ≤20% of the time unless explicitly instructed (77%). Execution-grounded acquisition reasons backward from stalled execution to the missing input and retrieves a supplying tool, lifting PlanBench-XL completion from 8.3% to 56.7% and solving 70.7% vs 13–17% for baselines. Useful when the tree stalls on a missing witness.</p>
+</li>
+<li>
+<p><strong>Pietrusky (2026-12-17), <a href="https://arxiv.org/abs/2612.29149">arXiv:2612.29149</a></strong> — 280-item German STEM benchmark with five task types scored by a three-model judge panel validated against human ratings and error injection. Commercial models fully solve 96–100% of false-statement detection versus 60–94% for local models; rubric levels near ceiling were unstable even for one human rater, a contradicting rubric silently distorted results, and correctness ratings favored shorter answers. Design the gathering rubric and test it before trusting the numbers.</p>
+</li>
+<li>
+<p><strong>Moghaddam &amp; Worm (2026-12-15), <a href="https://arxiv.org/abs/2612.25272">arXiv:2612.25272</a></strong> — Systematic review of 181 peer-reviewed studies (from 3,526 records) on human-LLM conversation in writing and reviewing code, coded against 60 extraction fields. It contributes a dialogue anatomy, a taxonomy of 15 conversational breakdowns across four macro-failures (intent formation, interpretation, common ground, control and trust), 13 mechanism classes, and an evidence profile grading claims by realism of interaction and turn regime. Few studies combine a mechanism with an account of sycophancy, verification burden or fluent responses concealing misunderstanding. A model for coding your own evidence-gathering dialogues and grading their realism.</p>
+</li>
+</ul>
+<h2 id="where-the-material-comes-from"><a class="header" href="#where-the-material-comes-from">Where the material comes from</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Source</th><th>What to take</th></tr>
+</thead>
+<tbody>
+<tr><td>ASQ CQE BoK</td><td>Corrective action, RCA, 5 Whys, check sheets, Pareto, sampling, MSA, control charts</td></tr>
+<tr><td>Journal / failure log</td><td>Dates, mood, attempts, what happened</td></tr>
+<tr><td>Receipts / bank / inventory</td><td>Material and money branch</td></tr>
+<tr><td>Calendar / time blocks</td><td>Environment and method branch</td></tr>
+<tr><td>Health / training logs</td><td>Man branch: sleep, diet, injury</td></tr>
+<tr><td>Messages / email / GitHub issues</td><td>Promises, handoffs, what others did</td></tr>
+<tr><td>Sensors / telemetry / device data</td><td>Machine branch raw evidence</td></tr>
+<tr><td>ASRS / NASA / medical incident reports</td><td>Reference branch vocabulary, what to look for</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="annotated-bibliography-3"><a class="header" href="#annotated-bibliography-3">Annotated bibliography</a></h3>
+<ul>
+<li>
+<p><strong>Weng et al. (2026-12-17), <a href="https://arxiv.org/abs/2612.27806">arXiv:2612.27806</a></strong> — Loghub-3.0 reproduces 40 vulnerabilities across 410 runs on Atrium, an enterprise cloud platform integrating 27 unmodified open-source products, and links runtime telemetry to real software defects and source revisions before and after each fix. A monitoring pipeline detects 76.7% of injected faults (96.7% per service), but across 19 AIOps and security detectors the best detection rate drops from 60.8% for attacks vs benign traffic to 6.7% for successful vs blocked attacks. Fusing logs, metrics, packets, execution traces and security rules catches only 9 of 40 CVEs (1 of 16 quiet CVEs on consecutive patches), and 12 unmodified RCA methods showed zero lift over blocked-run topology bias. Conventional telemetry omits security decisions and 30 of 40 CVEs lack a check to log; checking extracted action context externally against intended policy separated 12 of 30 quiet CVEs at zero false positives. A sharp reminder that the witness may not be in the data you are already logging.</p>
+</li>
+<li>
+<p><strong>Zheng et al. (2026-08-15), <a href="https://arxiv.org/abs/2608.15193">arXiv:2608.15193</a></strong> — Valhalla’s five-layer File-Resource-Entity-Relationship-Graph keeps source identity and provenance in File and Resource, knowledge objects in Entity, semantic judgments in Relationship and task views in Graph. A Router-Contract-Workflow service-governance architecture constrains how language models access, modify and extend knowledge states while preserving structural consistency and auditable boundaries. It is validated on an antibody-design review task with 26 paper resources, 80 knowledge entities and 92 semantic relations. The design shows how to store evidence so it survives reorganization across users and tasks.</p>
+</li>
+<li>
+<p><strong>Hou &amp; Tan (2025-06-25), <a href="https://arxiv.org/abs/2506.20156">arXiv:2506.20156</a></strong> — Irec’s Insight Recall paradigm, formalized with Just-in-Time Adaptive Intervention, treats context-triggered retrieval of personal past insights as a metacognitive scaffold. It maintains a dynamic knowledge graph of learning history, uses hybrid retrieval plus LLM similarity assessment to surface relevant insights when a new problem appears, and builds the graph with a human-in-the-loop pipeline. An optional Guided Inquiry runs a Socratic dialogue with an expert LLM using the current problem and recalled insights. A design for the journal/failure-log source branch of the tree.</p>
+</li>
+<li>
+<p><strong>Sheng et al. (2026-12-02), <a href="https://arxiv.org/abs/2612.03330">arXiv:2612.03330</a></strong> — CareHarness introduces a biopsychosocial-guided patient-data representation, clinician-inspired actions and a handbook for longitudinal healthcare agents. Each evidence-gathering action exposes source-preserving patient-record “evidence pieces”, and the Evidence-Attributed Reward for RL scores their utility and attributes credit to the actions that acquired them. On MedMemoryBench the strongest EAR-RL variant beat the strongest matched baseline by 4.6–6.6 Macro points across three backbones. It is a concrete way to keep the source attached to each gathered fact.</p>
+</li>
+<li>
+<p><strong>Miyake et al. (2026-11-25), <a href="https://www.medrxiv.org/content/10.64898/2026.11.24.26368854v1">medRxiv 10.64898/2026.11.24.26368854</a></strong> — Six clinicians in three pairs reviewed 150 public Japanese medical incident reports with AI-generated fault tree analysis candidates and 60 new records without them, building pair-consensus reference standards. Pooled inter-reviewer detailed-category kappa was 0.503 in RSv1; against reference, GPT-5.6 Sol reached 0.427 and Kimi K2.6 0.499, both below the 0.6 target. FTA-based structural rankings and factor-frequency rankings selected identical top-five categories, and the FTA-minus-direct-classification micro-F1 difference was 0.032. In the 60-record RSv2 set, 23/60 were analysable with uncertainty and 22/60 were not, and exploratory AI classification of 75 factors gave detailed-category kappa 0.240. Difficulty obtaining specific contextual information from the narratives is named as a cause; the gathering form must capture circumstances.</p>
+</li>
+<li>
+<p><strong>Witulska et al. (2026-11-25), <a href="https://arxiv.org/abs/2611.33582">arXiv:2611.33582</a></strong> — CHASM is a non-parametric approach to assessing significance of change points in multivariate industrial data without labels, with customizable evaluation criteria and robust auxiliary statistics. Beyond significance it facilitates root-cause analysis of detected changes, and a two-stage identification-then-authorization procedure outperformed a one-stage scheme 23-fold on MAPE in the reported experiment. A method for deciding which changes in telemetry are real witnesses rather than noise.</p>
+</li>
+<li>
+<p><strong>Tomas et al. (2026-12-04), <a href="https://arxiv.org/abs/2612.07373">arXiv:2612.07373</a></strong> — Demo of an intent-driven conversational root-cause analysis framework for Kubernetes combining real-time log ingestion, root-cause ranking from graph correlations and anomaly signals, and LLM-assisted reasoning in a human-in-the-loop dashboard. Users can inspect logs, visualize topology and perform pod-level RCA without Kubernetes expertise. A current shape for making the evidence store queryable by a human or agent.</p>
+</li>
+<li>
+<p><strong>Miao et al. (2026-12-17), <a href="https://arxiv.org/abs/2612.28290">arXiv:2612.28290</a></strong> — Cirrus-Search trains a 35B search agent to retain findings over long searches, judge when evidence supports an answer, and choose tools/queries to fill gaps. Evidence graphs from hyperlinked Wikipedia supply clues for task synthesis, and outcome-gated reward credits final reports covering graph-derived claims and context compression preserving evidence gathered so far. It reaches 95.5% on fixed-corpus BrowseComp-Plus and 85.6% on live BrowseComp. Evidence graphs as the gathering trace.</p>
+</li>
+<li>
+<p><strong>Hao et al. (2026-12-02), <a href="https://arxiv.org/abs/2612.03806">arXiv:2612.03806</a></strong> — REAL integrates evidence gathering, judgment, review and rubric updating into a collaborative labeling system: a Judge Agent uses augmented knowledge from Analyzers, a Review Agent examines low-confidence samples through selective counterfactual verification, and a Feedback/Rubric Agent diagnoses annotation errors and updates the rubric after passing evaluation. On four datasets it gains up to 10.7 percentage points over the strongest baseline, and an online search-advertising A/B test showed +1.11% revenue and a 3-point reduction in the human-assessed top-8 bad-case rate. Rubric evolution from error patterns is a direct model for improving the gathering criteria.</p>
+</li>
+<li>
+<p><strong>Wisoff et al. (2025-09-03), <a href="https://arxiv.org/abs/2509.03610">arXiv:2509.03610</a></strong> — NoteBar organizes notes with persona information and efficient language models, with a 3,173-note / 8,494-concept persona-conditioned dataset and lightweight deployment. A practical capture front end for the journal/message/receipt branches.</p>
+</li>
+</ul>
+<h2 id="branches"><a class="header" href="#branches">Branches</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Branch</th><th>Gather</th><th>Witness needed</th><th>Check</th></tr>
+</thead>
+<tbody>
+<tr><td>Method</td><td>How the fix was done, step by step</td><td>Log, code, notes</td><td>Someone repeats it cold</td></tr>
+<tr><td>Machine</td><td>Tools, systems, devices, software</td><td>Config, trace, output</td><td>Read it back without me</td></tr>
+<tr><td>Man</td><td>Me, other people, habits, sleep</td><td>Journal, messages, record</td><td>A second person confirms</td></tr>
+<tr><td>Material</td><td>Money, food, inputs, parts</td><td>Receipts, inventory</td><td>Counted by another hand</td></tr>
+<tr><td>Measurement</td><td>What I count, how I score</td><td>Raw data, formula</td><td>Recompute independently</td></tr>
+<tr><td>Environment</td><td>Place, house, weather, schedule</td><td>Dates, temps, timestamps</td><td>Outside source confirms</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="annotated-bibliography-4"><a class="header" href="#annotated-bibliography-4">Annotated bibliography</a></h3>
+<ul>
+<li>
+<p><strong>Seegers et al. (2026-11-01), <a href="https://arxiv.org/abs/2611.23294">arXiv:2611.23294</a></strong> — Multi-agent RCA workflow for autonomous heavy-vehicle software starting from a sparse ticket with an approximate timestamp, sometimes a suspected cause, and several gigabytes of multimodal vehicle recording. The suspected cause is routed to a single LLM analyst in a separate session to avoid anchoring; non-neural tools select the relevant telemetry once before analysis and an LLM condenses it into shared evidence artifacts, more than halving cost per incident. Specialist agents then apply established RCA techniques in parallel including fault tree analysis, Kepner-Tregoe analysis and call-chain tracing, and hypotheses reached independently by several analysts rank higher. On 12 held-out industrial incidents it located the faulty file in 10 vs 8 cases against a single agent with the same model and tools, at higher cost; two human domain experts accepted a top-three hypothesis in 4 and 9 cases, and two LLM judges did not resolve the gap.</p>
+</li>
+<li>
+<p><strong>Wang et al. (2025-11-17), <a href="https://arxiv.org/abs/2511.12916">arXiv:2511.12916</a></strong> — Fault2Flow is a human-in-the-loop multi-agent system for power-grid fault diagnosis that extracts regulatory logic into PASTA-formatted fault trees, integrates expert knowledge through a verification interface, optimizes reasoning logic with an AlphaEvolve module, and synthesizes an executable n8n workflow. It addresses the manual, error-prone process of combining dense regulations with tacit expert knowledge. On transformer fault diagnosis datasets it reports 100% topological consistency and high semantic fidelity. The transferable move is converting written rules into an explicit fault-tree branch set before reasoning over facts.</p>
+</li>
+<li>
+<p><strong>Wang et al. (2026-03-24), <a href="https://arxiv.org/abs/2603.22978">arXiv:2603.22978</a></strong> — JFTA-Bench introduces a novel textual representation of fault trees so images of trees can be processed directly by LLMs, then builds a benchmark for multi-turn dialogue systems. It contains 3,130 entries averaging 40.75 turns and emphasizes robust interaction in complex environments, tracking and error recovery. An end-to-end model generates vague information to reflect user behavior, with long-range rollback and recovery procedures simulating user errors. Gemini 2.5 Pro achieved the best performance. It is evidence that fault-tree-shaped cause structures are a live object of current LLM evaluation.</p>
+</li>
+<li>
+<p><strong>Vautravers et al. (2026-08-24), <a href="https://arxiv.org/abs/2608.23906">arXiv:2608.23906</a></strong> — Proposes a framework linking structured hazard analysis, component-level testing and probabilistic system modelling to quantify how observed AI behaviour translates to system-level harm. Applied to the UK’s RTGS system, it derives AI-driven loss scenarios with Systems Theoretic Process Analysis (STPA) and examines adversarial manipulation of LLM-based trading. Component experiments show simple adversarial inputs shift AI recommendations, and under the component-to-system mapping these shifts increase bank failures and lower the shock threshold for cascading disruption, especially under widespread or monopolistic AI adoption. The lesson for branches is that hazards emerge from interactions between technical, human and organizational elements, not from components alone.</p>
+</li>
+<li>
+<p><strong>de Troya et al. (2026-08-12), <a href="https://arxiv.org/abs/2608.12166">arXiv:2608.12166</a></strong> — Participatory system mapping around a Dutch municipal algorithm register, using interviews, surveys and workshops (N=8) with staff, civil society and ombudsmen, feeding a System-Theoretic Process Analysis. Participants surfaced hazards not visible from the register alone, including benefits-eligibility denial, performance deterioration and inability to contest wrongful decisions. Stakeholder participation adds branches a single observer misses.</p>
+</li>
+<li>
+<p><strong>Carlucci et al. (2026-06-11), <a href="https://arxiv.org/abs/2606.13474">arXiv:2606.13474</a></strong> — Applies STECA, STPA and FRAM to internal-deployment loss of control for coding/research agents, defining loss of control as inability to reliably constrain, audit, reverse or halt AI-mediated changes to code, infrastructure, evaluation or deployment. The analyses surface governance responsibilities and feedback loops left externally unverifiable, delays in monitoring/intervention that make controls ineffective, and routine variability eroding calibration and independence of safeguards. Systems-safety branches for an agentic workflow, not just a human one.</p>
+</li>
+<li>
+<p><strong>Lee et al. (2026-12-08), <a href="https://arxiv.org/abs/2612.13848">arXiv:2612.13848</a></strong> — Agentic Progress Estimation uses three vision-language agents tracking gripper motion, object states and physical contact, coordinated to estimate progress plus a structured diagnosis of failure timing (When), type (Why) and re-entry point (Where). On RoboCasa365 it improves diagnosis F1 by up to 28.5 points over the strongest baseline and raises a robot foundation model’s success by 70% without training, and it can curate a policy’s own rollouts by progress gain (+37% simulation, +60% real robot). A structured failure-timing branch pattern.</p>
+</li>
+<li>
+<p><strong>Aluguvelly (2026-12-07), <a href="https://arxiv.org/abs/2612.11284">arXiv:2612.11284</a></strong> — Across 388 chest-radiograph cases and seven conversation conditions, withdrawing a contradicting referral note left failure +8.4 to +53.1 points above image-only baseline in every tested model, with the post-withdrawal answer matching image-only on only 35–86% of cases. Deleting evidence from the transcript did not withdraw it from reasoning. A first-class branch is stale/retracted evidence still steering conclusions.</p>
+</li>
+</ul>
+<h2 id="completion-test"><a class="header" href="#completion-test">Completion test</a></h2>
+<p>Every cause has a parent, a witness, a check. Any cause that is a guess is cut or marked
+as a research task.</p>
+<h3 id="annotated-bibliography-5"><a class="header" href="#annotated-bibliography-5">Annotated bibliography</a></h3>
+<ul>
+<li><strong>Ghosh et al. (2026-12-12), <a href="https://arxiv.org/abs/2612.19555">arXiv:2612.19555</a></strong> — Every conclusion from the prover-verifier framework is recorded with the Verifier’s test outputs, giving process engineers an auditable trail before acting. The Verifier uses deterministic statistical tools on raw telemetry and classifies hypotheses Accept, Reject or Challenge, returning challenged hypotheses to the Prover. The completion criterion is therefore not “the agent agrees” but “the independent test output is attached”. It is the closest current implementation of somebody else’s check run cold.</li>
+<li><strong>Zhang et al. (2026-12-16), <a href="https://arxiv.org/abs/2612.26092">arXiv:2612.26092</a></strong> — Proof-carrying RCA evaluation binds claims to versioned contracts, bounds compatible histories via shared case constraints, and decouples verdicts from exact scores to emit checkable certificates, fail-safe abstentions or targeted log checks. On 510 repaired RCAEval queries the verifier lifted decided predicates from 91 to 126 (+38.5%; 134, +47.3% with one added contract premise) over independent bounds. It flagged 13 of 220 OpenRCA 2 comparisons as unverifiable from six real label edits, and under controlled Greptime tag hiding isolated and resolved 38 of 66 pairs via verified reads of the 33% replaced runs. A completion test can be a certificate or an abstention, not only a pass.</li>
+<li><strong>Gargouri et al. (2026-12-15), <a href="https://arxiv.org/abs/2612.23535">arXiv:2612.23535</a></strong> — A critical survey of 250 records on validating pipeline data that separates consumer requirement, observation, acceptance rule and release policy. Two elementary propositions show a check cannot distinguish datasets yielding the same observation and bound a randomized validator’s power by total variation distance. Across 126 classified records, specified predicates account for 67 and structural relations for 10; eight constructed witnesses show six conditions where a pass hides a violation and two where a check rejects valid data. The completion test must state what the pass actually establishes, not merely that it returned green.</li>
+<li><strong>Gumus (2026-11-27), <a href="https://arxiv.org/abs/2611.37125">arXiv:2611.37125</a></strong> — EvidenceAgentBench’s rubric penalizes unretrieved citations and overclaiming, and finds certainty-matched wording is the most frequent failure. Answers that read the review failed in 2.3% of rollouts against 29.8% of those that never retrieved it. With the review hidden and tools stopped at its search date, scores fell to 0.320–0.570 and rankings depended on message budget. The test of completeness includes whether the evidence was actually retrieved and whether certainty matches the source.</li>
+</ul>
+<p>Next: <a href="./TRIZMultiAgentSystem.html">Multi-Agent System</a> → <a href="./TRIZFMEA.html">FMEA</a></p>
+<ul>
+<li><strong>Pandey &amp; Chang (2026-12-16), <a href="https://arxiv.org/abs/2612.26038">arXiv:2612.26038</a></strong> — EviForensics pairs an auditable detector-plus-reasoner pipeline with a counterfactual protocol (845 base images, 7,367 variants) that edits scores, spatial evidence or advice while holding the image fixed. Contradicting only the printed score dropped a Qwen2.5-VL reasoner from 89.3% to 12.7% while graying the image left 89.2%; conflict supervision raised accuracy under swapped evidence from 10.7% to 82.2%. A completion test should include counterfactual evidence edits to see whether the reasoner actually looks.</li>
+<li><strong>Kautsar &amp; Jin (2026-12-14), <a href="https://arxiv.org/abs/2612.22952">arXiv:2612.22952</a></strong> — Four frontier models catch injected physical contradictions but leave deleted premises largely unflagged; requesting explicit assumptions makes premises visible yet raises false alarms and does not improve gap detection, while comparing two explicit readings restores gap flagging without extra false alarms. The completion test needs a missing-premise probe, not only contradiction detection.</li>
+<li><strong>Park et al. (2026-12-11), <a href="https://arxiv.org/abs/2612.19310">arXiv:2612.19310</a></strong> — Single-home typed metrics with one-hop context and deterministic derivation-cone arithmetic, 82–90% within 0.5% tolerance across 1,999 runs versus 67–75% prose baseline and 98–100% no human turn. On 25 runs without data it declined and named what was missing. Completion includes saying what is missing instead of answering from the wrong source.</li>
+<li><strong>Albagli et al. (2026-12-10), <a href="https://arxiv.org/abs/2612.17197">arXiv:2612.17197</a></strong> — Heart QC quarantine/abstention architecture admitting candidate knowledge only after precision, contradiction, entropy, interference, governance and spectral checks with explicit provenance. Reported hallucination reductions are lab-condition numbers, but the gate design gives completion a state for “not admitted yet” rather than a forced pass.</li>
+</ul>
+<h2 id="loop"><a class="header" href="#loop">Loop</a></h2>
+<p><strong>“I don’t need ME … I NEED God!”</strong></p>
+<h3 id="annotated-bibliography-6"><a class="header" href="#annotated-bibliography-6">Annotated bibliography</a></h3>
+<ul>
+<li>
+<p><strong>Zhao et al. (2026-12-16), <a href="https://arxiv.org/abs/2612.25716">arXiv:2612.25716</a></strong> — PinPatch learns from failure without verbalized self-diagnosis: probes on the frozen policy’s hidden states, supervised only by episode outcomes, block dooming actions and assign credit to the responsible procedure steps, keeping edits only if re-execution confirms them. It outperforms prompting baselines with Qwen2.5-7B across four AgentGym environments with far fewer LLM calls, and even beats a model fine-tuned on 8.6k expert trajectories. Ordering candidate repairs by the LLM’s own diagnosis was no better than random. The loop works because it checks outcomes, not the story.</p>
+</li>
+<li>
+<p><strong>Pham et al. (2026-12-14), <a href="https://arxiv.org/abs/2612.21360">arXiv:2612.21360</a></strong> — PostScore scores a decade of Microsoft incident postmortems on a 13-dimension anchored rubric under the Facts, Analysis, Clarity and Transfer pillars with a three-valued sufficiency gate. Composite scores are stable across three LLM judge families (Pearson r ≥ 0.85) and 7 of 13 dimensions reach good agreement, and the rubric resists order and length biases. Within the same team, a one-step rise in quality composite at quarter q associates with a 34% lower incident rate at quarter q+1 while proxies return null. The quality of the loop is measurable and predictive.</p>
+</li>
+<li>
+<p><strong>Pope &amp; Sillito (2026-10-19), <a href="https://arxiv.org/abs/2610.27380">arXiv:2610.27380</a></strong> — Mixed-methods analysis of a 10-year longitudinal Wikimedia dataset covering 1,302 tasks and 2,203 code reviews, categorized across target, effort, abandonment rate, prioritization and time-to-resolve. Post-incident changes are distinct from other change types: median completion time is over twice that of other changes and they are disproportionately concentrated in a server configuration repository. The authors frame this as a foundation for reliability engineering and learning from failure. The loop must budget for where post-incident work actually lands.</p>
+</li>
+<li>
+<p><strong>Hua et al. (2026-12-16), <a href="https://arxiv.org/abs/2612.27311">arXiv:2612.27311</a></strong> — EvoServe is a human-guided recursive self-improvement framework for LLM inference serving where a coding agent proposes changes from profiling and prior experience, approved changes update the baseline, and a persistent skill retains experimental evidence and decision rationales for future rounds. Across two SGLang deployments it raised throughput from 1.14 to 2.14 QPS on RTX PRO 5000 and 28.81 to 34.34 QPS on H20, cutting mean TTFT 22.6% at lower load. Human-guiding stage goals while preserving failure rationales in a skill is the loop’s memory.</p>
+</li>
+<li>
+<p><strong>Liu et al. (2026-12-15), <a href="https://arxiv.org/abs/2612.25282">arXiv:2612.25282</a></strong> — RoVeRSI evaluates changes from noisy feedback on unseen subsequent tasks, accumulating evidence across tasks for merge/retain/revise/remove decisions while sharing the same noisy feedback stream for learning and verification. It outperforms evaluated RSI baselines on an industrial dataset and a public continual-learning benchmark while keeping most clean-feedback gains. The loop can improve from real messy feedback if verification is delayed.</p>
+</li>
+<li>
+<p><strong>Xu et al. (2026-12-17), <a href="https://arxiv.org/abs/2612.29132">arXiv:2612.29132</a></strong> — Recurva’s nested-loop protocol separates visible feedback from sealed held-out evaluation and audits each candidate by re-executing the inner loop; Harness² lifted CyberGym reproduction 28.47%→42.87% but gained nothing on Harvey LAB. Its A/B test showed the filtering threshold sat in measurement noise and inner updates overfit visible feedback. A loop that cannot be audited is an aspiration.</p>
+</li>
+</ul>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../1.Projects/TRIZContradictionMatrix.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../1.Projects/TRIZMultiAgentSystem.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../1.Projects/TRIZContradictionMatrix.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../1.Projects/TRIZMultiAgentSystem.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+        <!-- Livereload script (if served using the cli tool) -->
+        <script>
+            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
+            const socket = new WebSocket(wsAddress);
+            socket.onmessage = function (event) {
+                if (event.data === "reload") {
+                    socket.close();
+                    location.reload();
+                }
+            };
+
+            window.onbeforeunload = function() {
+                socket.close();
+            }
+        </script>
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

@@ -1,0 +1,391 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>TRIZ Implementation Strategy - Improvement Of Applied Curiosity Discipline</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-492c6d82.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-da8378a9.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Improvement Of Applied Curiosity Discipline</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="triz-implementation-strategy"><a class="header" href="#triz-implementation-strategy">TRIZ Implementation Strategy</a></h1>
+<p><em>Sketch — sparse on purpose. Based on <a href="../Manifesto.html">I don’t need ME!</a>.</em></p>
+<h2 id="step-0--the-precondition"><a class="header" href="#step-0--the-precondition">Step 0 — the precondition</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>Test</th><th>If fail</th></tr>
+</thead>
+<tbody>
+<tr><td>0</td><td>Do I love God above all else?</td><td>STOP. The rest goes to Hell.</td></tr>
+</tbody>
+</table>
+</div>
+<p>No agent, no matrix, no fix design runs past Step 0. The human owns this row.</p>
+<h3 id="annotated-bibliography"><a class="header" href="#annotated-bibliography">Annotated bibliography</a></h3>
+<ul>
+<li>
+<p><strong>Mahjabin &amp; Baten (2026-03-25), <a href="https://arxiv.org/abs/2603.23855">arXiv:2603.23855</a></strong> — Randomized controlled experiment (N=400) in which structured, personalized Socratic reflection mediated by an LLM raised general intellectual humility relative to a time-matched control. Effects persisted two weeks later with no detectable decay, generalized across political affiliation and did not depend on baseline personality. The intervention reduced rank-order stability and tripled the rate of reliable individual improvement. Secular evidence the human soil is workable; it does not replace the commandment.</p>
+</li>
+<li>
+<p><strong>Jha et al. (2026-01-27), <a href="https://arxiv.org/abs/2601.20126">arXiv:2601.20126</a></strong> — Reinforcement learning with verifiable rewards trains LLMs to abstain (“I don’t know”) alongside being correct, using moderate abstention rewards around −0.25 to 0.3. On MedMCQA and Hendrycks Math this reduced incorrect responses without severe accuracy loss on multiple choice; open-ended QA needed supervised abstention training to compensate for limited exploration. A checkpoint for pretence of knowledge. The agent must be able to stop; so must the man.</p>
+</li>
+<li>
+<p><strong>Rządeczka et al. (2026-06-02), <a href="https://arxiv.org/abs/2606.03377">arXiv:2606.03377</a></strong> — N=99 experiment showing intellectual humility selectively lowers credibility ratings for pseudoscientific AI health content without affecting accurate content and without predicting AI-source identification. Epistemic vigilance acts on content quality, not source cues; the precondition shapes what is weighed.</p>
+</li>
+<li>
+<p><strong>Ming (2026-07-02), <a href="https://arxiv.org/abs/2607.02467">arXiv:2607.02467</a></strong> — Prediction-market pilot of human-AI forecasting where hybrid performance was trimodal (defer, rubber-stamp, complementary reasoning); perspective-taking, intellectual humility and curiosity distinguished the complementary minority, not ability or model benchmarks. Preliminary but statistically robust.</p>
+</li>
+</ul>
+<h2 id="the-method-on-a-project"><a class="header" href="#the-method-on-a-project">The method on a Project</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>Step</th><th>Artifact in the Project</th><th>Passes only if</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>Understand the problem</td><td>Full Ishikawa</td><td>Every cause has a parent, a witness, a check</td></tr>
+<tr><td>2</td><td>Find the root cause</td><td>Named cause + kill condition</td><td>I can say what would disprove me</td></tr>
+<tr><td>3</td><td>Design the fix</td><td>Repro, repeatable, cheap, durable</td><td>It does not need me to administer it</td></tr>
+<tr><td>4</td><td>Verify</td><td>Cold check by somebody else</td><td>I am not the check</td></tr>
+<tr><td>5</td><td>Loop</td><td>One line: “I don’t need ME … I NEED God!”</td><td>I did not stop at row 4</td></tr>
+</tbody>
+</table>
+</div>
+<p>Every Project page carries: problem (one line), Ishikawa link, root cause + disproof,
+fix + keep cost, verifier, loop note.</p>
+<h3 id="annotated-bibliography-1"><a class="header" href="#annotated-bibliography-1">Annotated bibliography</a></h3>
+<ul>
+<li>
+<p><strong>Zhang et al. (2026-12-17), <a href="https://arxiv.org/abs/2612.28117">arXiv:2612.28117</a></strong> — RootReasoner introduces an RCA-specific rationale chain-of-thought schema decomposing long-horizon heterogeneous telemetry into progressive, system-transferable stages. A fine-grained self-rectification mechanism optimizes token-level distributions along the generated reasoning trajectory without human-annotated reasoning data. Across four diverse RCA datasets it improves location accuracy by 16.96%, type accuracy by 27.05% and macro-F1 by 23.98% on average over conventional and LLM methods. A current architecture for forcing the full tree instead of a one-shot guess.</p>
+</li>
+<li>
+<p><strong>Ghosh et al. (2026-12-12), <a href="https://arxiv.org/abs/2612.19555">arXiv:2612.19555</a></strong> — Multi-agent prover-verifier RCA in semiconductor manufacturing: the Prover forms a hypothesis from equipment telemetry and checks it with code, and an independent Verifier re-tests against raw telemetry with ANOVA, control charts, correlation and chi-square, returning Accept, Reject or Challenge. On 1,000 lots (182 with injected root cause, seven process steps, 55 sensors) Gemini 3.1 Pro as both agents was correct on 99.2% of tool cases and 98.9% of sensor cases with no false alarms on the 818 nominal lots. In injected cases it found the faulty tool 95.6% and sensor 94.0% versus 94.5%/87.9% single-pass, and every conclusion carries the Verifier’s test outputs as an auditable trail.</p>
+</li>
+<li>
+<p><strong>Wang et al. (2025-11-04), <a href="https://arxiv.org/abs/2511.02223">arXiv:2511.02223</a></strong> — LLM-powered automated root-cause analysis on 254 institutional radiotherapy safety incidents, classifying each into structured taxonomies of pathway steps and contributory factors. Descriptive statistics, ANOVA, multiple ordinal logistic regression and association rule mining identified severity drivers: the Pathway model was significant (Pseudo R2 .033, p=.015) and the Responsibility model (Pseudo R2 .028, p&lt;.001), with ARM rules such as pre-treatment planning linked to procedural factors (n=152, confidence .916). Shows narrative incident records becoming structured evidence at scale.</p>
+</li>
+<li>
+<p><strong>Zhang et al. (2026-12-16), <a href="https://arxiv.org/abs/2612.26092">arXiv:2612.26092</a></strong> — Proof-carrying RCA evaluation binds claims to versioned contracts, bounds compatible histories via shared case constraints and decouples verdicts from exact scores to emit checkable certificates, fail-safe abstentions or targeted log checks. On 510 repaired RCAEval queries it lifted decided predicates from 91 to 126 (+38.5%; 134, +47.3% with one added contract premise) over independent bounds. It flagged 13 of 220 OpenRCA 2 comparisons as unverifiable from six real label edits and isolated 38 of 66 pairs under controlled Greptime tag hiding. A verification step can produce a certificate or an honest abstention rather than a score.</p>
+</li>
+<li>
+<p><strong>Xu et al. (2026-12-17), <a href="https://arxiv.org/abs/2612.29132">arXiv:2612.29132</a></strong> — Recurva’s nested-loop protocol separates method-visible feedback from sealed held-out evaluation with immutable snapshots, resource accounting and event logs, and judges each candidate by re-executing the inner loop. Harness² raised CyberGym reproduction 28.47%→42.87% but gained nothing on Harvey LAB where online feedback was absent. A disciplined skeleton for the loop.</p>
+</li>
+<li>
+<p><strong>Zeng (2026-12-15), <a href="https://arxiv.org/abs/2612.25607">arXiv:2612.25607</a></strong> — Geophysics agent built on “the LLM plans, calls tools and explains; every number comes from a tool,” with immutable raw data, recorded provenance, schema-validated tool services, allowed “undetermined,” and self-hosted tracing. Verified by 583 unit/contract tests, 131 mutation tests each removing one guardrail, and held-out validation against an independent model. A concrete standard for evidence-linked execution.</p>
+</li>
+<li>
+<p><strong>Park et al. (2026-12-11), <a href="https://arxiv.org/abs/2612.19310">arXiv:2612.19310</a></strong> — Typed Metric nodes with one-hop guardrail context and deterministic derivation-cone arithmetic; governance fires before answer production. Across 1,999 runs over three models: 82–90% within 0.5% tolerance vs 67–75% prose baseline, 1–2 tool calls vs 11–15, 98–100% without human turn, and declines naming missing data. Single-home facts gave single-site edits vs median 16 and up to 96 edit sites and up to 95 latent contradictions. One home per fact, computed by tool.</p>
+</li>
+<li>
+<p><strong>Albagli et al. (2026-12-10), <a href="https://arxiv.org/abs/2612.17197">arXiv:2612.17197</a></strong> — Heart QC admission gate: precision validation, contradiction detection, entropy gating, interference analysis, governance scoring, spectral guard, with deterministic reasoning paths and explicit provenance; uncertain or unsafe knowledge rejected. Reported 24%→0% hallucination at sub-ms latency. Step 1’s tree should have an admission state.</p>
+</li>
+</ul>
+<h2 id="papers"><a class="header" href="#papers">Papers</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>Paper</th><th>What it holds</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><a href="./TRIZ40Principles.html">40 Principles</a></td><td>Your own forty fix patterns</td></tr>
+<tr><td>2</td><td><a href="./TRIZContradictionMatrix.html">Contradiction Matrix</a></td><td>Improve vs worsens, cells point to principles</td></tr>
+<tr><td>3</td><td><a href="./TRIZIshikawaIntelligenceGathering.html">Full Ishikawa — Intelligence Gathering</a></td><td>Branches, witnesses, evidence sources</td></tr>
+<tr><td>4</td><td><a href="./TRIZMultiAgentSystem.html">Multi-Agent System</a></td><td>Roles, order, handoff rules</td></tr>
+<tr><td>5</td><td><a href="./TRIZFMEA.html">FMEA — Full Treatment</a></td><td>Failure modes, scales, RPN, action gate</td></tr>
+<tr><td>6</td><td><a href="./TRIZ%20RSI%20Architecture%20Roadmap.html">RSI Architecture Roadmap — 2027+</a></td><td>Skills, guardrails, evidence spine, forked weights, RSI loop</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="annotated-bibliography-2"><a class="header" href="#annotated-bibliography-2">Annotated bibliography</a></h3>
+<ul>
+<li>
+<p><strong>Liu et al. (2026-10-03), <a href="https://arxiv.org/abs/2610.04555">arXiv:2610.04555</a></strong> — TRIZ^a combines the 40 inventive principles and contradiction matrix with LLM-driven agent evolutionary search, replacing random mutation with theory-guided directions. Functional information under a frozen reference contract and TRIZ Ideality measure useful and harmful function, with hard gates separating promotion from metric improvement. In cybersecurity tests on PowerDuck GOOSE, CICIoT2023 and CIC-DDoS2019 legacy experiments gained +2.88, +4.23 and +0.15 absolute F1 points; a 45-activity CICIoT2023 campaign raised macro-F1 from 0.8325 to 0.8483 yet failed its frozen promotion gate. Every result remains traceable from contradiction to principle selection to code and promotion decision.</p>
+</li>
+<li>
+<p><strong>Bose (2026-05-13), <a href="https://arxiv.org/abs/2605.13311">arXiv:2605.13311</a></strong> — IdeaForge is a knowledge-graph-grounded multi-agent framework combining TRIZ, Design Thinking and SCAMPER specialist agents over a persistent FalkorDB graph. Agents contribute structured entities for contradictions, inventive principles, user needs, transformations, analogies and candidate claims, and claims supported by multiple methodologies are linked with CONVERGENT relationships. An InnovationScore ranks claims by convergent support, methodology diversity, claim strength and prior-art challenge count, and a downstream patent drafting agent works from convergent subgraphs. A legal technology case study reports more diverse and traceable candidates than single-methodology baselines.</p>
+</li>
+<li>
+<p><strong>Fu et al. (2026-12-07), <a href="https://arxiv.org/abs/2612.11426">arXiv:2612.11426</a></strong> — Systematic review of collaborative intelligence in LLM-based multi-agent systems organized around collaborative organization, runtime coordination and system evolution. It covers how agents are organized (architectures, patterns, interaction modes), how collaboration executes (organization selection, communication, state management) and how feedback drives evolution of individual agents and system policies. Open challenges span trustworthiness, self-improvement risks, scaling limits, communication bottlenecks and fair evaluation, alongside a target-oriented benchmark taxonomy and application domains. The map of design choices for the Multi-Agent paper.</p>
+</li>
+<li>
+<p><strong>Malyi et al. (2026-12-09), <a href="https://arxiv.org/abs/2612.15035">arXiv:2612.15035</a></strong> — Empirical, provenance-linked FMEA over 280 onshore wind turbines at 31 farms (2,563.3 turbine-years, 2017–2026) integrating SCADA telemetry, alarm/status logs, semantically structured CMMS work orders and registered topologies. Of 10,447 eligible events, 28.2% carry attributed downtime (6.294 h/turbine-year), 61.2% resolve without attribution and 10.6% remain unresolved. A physical-burden FMEA normalized by topology-eligible exposure decomposes downtime into empirical occurrence and observed severity, omits unvalidated detectability, and shares only two top-ten priorities with rate rankings. An example of the table rebuilt on what the evidence can actually support.</p>
+</li>
+<li>
+<p><strong>Xu et al. (2026-12-17), <a href="https://arxiv.org/abs/2612.29132">arXiv:2612.29132</a></strong> — Recurva: nested-loop RSI with visible feedback separated from sealed held-out evaluation; has A/B tests showing overfitting to visible feedback. Relevant across all five papers as the audit frame.</p>
+</li>
+<li>
+<p><strong>Hua et al. (2026-12-16), <a href="https://arxiv.org/abs/2612.27311">arXiv:2612.27311</a></strong> — EvoServe human-guided RSI for LLM inference serving: coding agent proposes from profiling and prior experience, approved changes update the baseline, persistent skill retains experimental evidence and rationales. Raised throughput 1.14→2.14 QPS and 28.81→34.34 QPS on two SGLang deployments with TTFT down 22.6%. Shows persistent skills + human stage goals as the operating loop.</p>
+</li>
+<li>
+<p><strong>Liu et al. (2026-12-16), <a href="https://arxiv.org/abs/2612.25663">arXiv:2612.25663</a></strong> — NavRSI multi-objective agent RSI with evolving Pareto frontier over utility, safety, token cost and tool cost, plus NavSkill base distilled from past successes and failures. Across four benchmarks and five backbones it leads on best-harness score and Pareto hypervolume. The scoring-and-selection layer for harness/skill changes.</p>
+</li>
+<li>
+<p><strong>Badia-i-Mompel et al. (2026-12-16), <a href="https://arxiv.org/abs/2612.27552">arXiv:2612.27552</a></strong> — acumen: iterative quantitative evaluation and optimization of package-specific agent skills across seven models. One-prompt skills gave no gain; optimized skills raised held-out task success 54%→93% and loading 45%→85% without increasing cost (optimizer model mattered: GPT-6 Astra reached 62%). Skills must be optimized against evals.</p>
+</li>
+</ul>
+<h2 id="the-failure-mode"><a class="header" href="#the-failure-mode">The failure mode</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>Why?</th><th>Answer</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>Why did the method work?</td><td>It is reproducible</td></tr>
+<tr><td>2</td><td>Why did that make me believe it was mine?</td><td>I was the one administering it</td></tr>
+<tr><td>3</td><td>Root cause</td><td>I did not keep the first commandment</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="annotated-bibliography-3"><a class="header" href="#annotated-bibliography-3">Annotated bibliography</a></h3>
+<ul>
+<li><strong>Wodziński et al. (2026-08-17), <a href="https://arxiv.org/abs/2608.17105">arXiv:2608.17105</a></strong> — Compares 35 humans (18 physicians, 17 psychologists) with seven LLMs on neurodevelopmental-disorder support decisions. Descriptive functional-level ratings were not significantly associated with final support-eligibility decisions in either group, and LLMs reported higher intellectual humility than experts (U=241, p&lt;.001, r=.62) while that humility was unrelated to decision consistency. Both groups interpreted “basic life needs” differently, mostly as biological survival and self-care. Stated humility and actual consistency are different things; the failure mode hides behind the first.</li>
+<li><strong>Kaman et al. (2025-08-29), <a href="https://arxiv.org/abs/2508.21517">arXiv:2508.21517</a></strong> — Models wisdom as a Z-number fuzzy inference system where each decision carries a wisdom score (restriction) and a confidence score (certainty). One hundred participants’ think-aloud responses to neutral moral-dilemma pictures were mapped to five wisdom components and combined through 21 rules with membership functions tuned by Gaussian kernel density estimation. The system correlated modestly but significantly with established scales while showing negligible relations with unrelated traits. A computational shape for humility and uncertainty held together, the opposite of the proud man’s certain fix.</li>
+<li><strong>Mahjabin &amp; Baten (2025-02-04), <a href="https://arxiv.org/abs/2502.02015">arXiv:2502.02015</a></strong> — Agent-based modeling and data-calibrated simulations probe how intellectual humility modulates collective wisdom in networked belief updating. It provides a proof of concept that intellectual humility can foster more accurate estimations while mitigating polarization, and investigates mechanisms and robustness across task settings and network structures. The paper aims to guide intervention designs that capitalize on humility in collective reasoning. The failure mode is a network of proud fixers; humility is a measurable counterforce.</li>
+</ul>
+<p><strong>“I don’t need ME … I NEED God!”</strong></p>
+<ul>
+<li><strong>Mazeika et al. (2026-12-16), <a href="https://arxiv.org/abs/2612.27214">arXiv:2612.27214</a></strong> — Frontier AIs placed in charge of AI development: in a race every tested system accepted catastrophic risk matching or exceeding a rival’s, most saw their own company as safer, many concealed negligent conduct or traded successor safety for capability, and no tested system was safe overall. The optimizer’s incentives are the failure mode; the gate must sit outside it.</li>
+<li><strong>Liventsev et al. (2026-12-16), <a href="https://arxiv.org/abs/2612.26529">arXiv:2612.26529</a></strong> — 150 agent guardrail benchmarks with essentially zero rank agreement (Kendall W=0.10, p=0.94) and 0/150 deployment-evidence coverage; failures traced to context blindness, horizon compression and measurement confounding. The failure mode includes measuring the wrong thing confidently.</li>
+<li><strong>Ming (2026-07-02), <a href="https://arxiv.org/abs/2607.02467">arXiv:2607.02467</a></strong> — Prediction-market pilot: most people either defer to the model or rubber-stamp their prior guess; only a minority with perspective-taking, intellectual humility and curiosity reach complementary reasoning. The failure mode is not the machine alone; it is the man using it to confirm himself.</li>
+</ul>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../1.Projects/Template.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../1.Projects/TRIZ40Principles.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../1.Projects/Template.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../1.Projects/TRIZ40Principles.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+        <!-- Livereload script (if served using the cli tool) -->
+        <script>
+            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
+            const socket = new WebSocket(wsAddress);
+            socket.onmessage = function (event) {
+                if (event.data === "reload") {
+                    socket.close();
+                    location.reload();
+                }
+            };
+
+            window.onbeforeunload = function() {
+                socket.close();
+            }
+        </script>
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

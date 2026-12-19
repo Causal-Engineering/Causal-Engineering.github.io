@@ -1,0 +1,531 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>Personal Dashboards — Backgrounder - Improvement Of Applied Curiosity Discipline</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-492c6d82.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-da8378a9.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Improvement Of Applied Curiosity Discipline</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="personal-dashboards--backgrounder"><a class="header" href="#personal-dashboards--backgrounder">Personal Dashboards — Backgrounder</a></h1>
+<p><em>Sparse on purpose. One page of trustworthy numbers for a man’s radar screen: Spiritual, Health, Professional, Friendships, Ventures, Home, Money, Attention. KPIs, defects, operational efficiency, bad habits traded for good.</em></p>
+<p><em>Engineering specification for the herdr + pi.dev implementation: <a href="./PersonalDashboardEngineeringSpec.html">Personal Dashboard — Engineering Specification</a>.</em></p>
+<h2 id="step-0--the-precondition"><a class="header" href="#step-0--the-precondition">Step 0 — the precondition</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>Test</th><th>If fail</th></tr>
+</thead>
+<tbody>
+<tr><td>0</td><td>Do I love God above all else?</td><td>STOP. The dashboard serves the man; the man does not serve the dashboard.</td></tr>
+</tbody>
+</table>
+</div>
+<p>A dashboard is a servant, never a master. When the numbers and the person conflict, the person wins. Metrics are for stewardship, not for self-worship. See <a href="../Manifesto.html">I don’t need ME!</a> and <a href="./TRIZ%20Strategy.html">TRIZ Strategy</a>.</p>
+<h2 id="what-a-personal-dashboard-is"><a class="header" href="#what-a-personal-dashboard-is">What a personal dashboard is</a></h2>
+<p>One page. Five to nine numbers. Each number has a definition, a source, a cadence, a threshold, and an action. It is not a life score, not a feed, not a gadget dashboard, not a productivity aesthetic.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Rule</th><th>Test</th></tr>
+</thead>
+<tbody>
+<tr><td>Purpose-relative classes (Jevons)</td><td>Does this metric class enable an assertion I can act on?</td></tr>
+<tr><td>Lead before lag</td><td>Does the number predict or only report?</td></tr>
+<tr><td>One home per fact</td><td>Is there exactly one place this number is written?</td></tr>
+<tr><td>Honest numbers</td><td>Would I write the embarrassing value on the wall?</td></tr>
+<tr><td>Every number has an action</td><td>What do I do when it turns red?</td></tr>
+<tr><td>Cost less than it returns</td><td>Does tracking this cost more than the problem it prevents?</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="the-radar-screen--domains-and-starter-measures"><a class="header" href="#the-radar-screen--domains-and-starter-measures">The radar screen — domains and starter measures</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Domain</th><th>KPI (lag)</th><th>Lead measure</th><th>Defects counted</th><th>Cadence</th><th>Source</th></tr>
+</thead>
+<tbody>
+<tr><td>Spiritual</td><td>Holy Hour kept (days/7); Scripture read</td><td>First block started on time; phone away</td><td>Missed Holy Hour; busyness substitute</td><td>Daily / weekly</td><td>Journal, wall chart</td></tr>
+<tr><td>Health / Body</td><td>Training sessions/week; sleep hours; weight/strength</td><td>Drills between blocks; beef-centered meals at home; bedtime cutoff</td><td>Missed training; late screen; skipped meal; injury niggle</td><td>Daily / weekly</td><td>Training log, health log, wall chart</td></tr>
+<tr><td>Professional / Craft</td><td>Visible artifacts shipped/week; focused blocks</td><td>Blocks started on time; one active project</td><td>Reorg instead of ship; unshipped WIP; meetings accepted</td><td>Weekly</td><td>Repo, journal, calendar</td></tr>
+<tr><td>Friendships</td><td>Meaningful contacts/week; promises kept</td><td>Reach-outs scheduled</td><td>Isolation streak; unanswered messages; cancelled visit</td><td>Weekly</td><td>Messages, calendar</td></tr>
+<tr><td>Ventures / Portfolio</td><td>Artifacts shipped; active ventures ≤3; $/mo</td><td>Prospecting/outreach actions; closed-loop count</td><td>New loop opened before old closed; stale repo; inventory idle</td><td>Weekly / monthly</td><td>Repo, ledger, receipts</td></tr>
+<tr><td>Home / Homestead</td><td>Repairs/garden tasks done; food stored; utility spend</td><td>Weekly 15-minute inspect/clean block</td><td>Deferred repair; waste; outage gap</td><td>Weekly / monthly</td><td>Maintenance log, receipts</td></tr>
+<tr><td>Money / Stewardship</td><td>Spend vs budget; giving</td><td>Weekly ledger reconcile</td><td>Unlogged spend; subscription leak; impulse buy</td><td>Weekly</td><td>Bank, receipts</td></tr>
+<tr><td>Attention / Time</td><td>Blocks completed/planned; open loops</td><td>Shutdown done; first block protected</td><td>Broken blocks; doomscroll/feed; unprocessed inbox &gt; threshold</td><td>Daily / weekly</td><td>Calendar, journal, inbox count</td></tr>
+<tr><td>Learning / PKM</td><td>Notes expressed/shipped; time-to-find &lt;30s</td><td>Capture doors working; weekly review done</td><td>Collector’s fallacy; duplicates; unread pile</td><td>Weekly / monthly</td><td>Vault, wall chart</td></tr>
+</tbody>
+</table>
+</div>
+<p>Rule: no more than 2–3 numbers per domain. Start with five domains; add the rest only after 30 days.</p>
+<h2 id="kpi-defect-efficiency--definitions"><a class="header" href="#kpi-defect-efficiency--definitions">KPI, defect, efficiency — definitions</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Type</th><th>Definition</th><th>Personal examples</th><th>Rule</th></tr>
+</thead>
+<tbody>
+<tr><td>KPI (lag)</td><td>Outcome you actually want</td><td>Artifacts shipped; sessions trained; days sober/Holy Hour kept</td><td>Few; slow; not daily emotional score</td></tr>
+<tr><td>Lead measure</td><td>Action that predicts the KPI</td><td>Blocks started on time; reach-outs; ledger reconciled</td><td>Track daily/weekly; this is what you change</td></tr>
+<tr><td>Defect</td><td>Countable failure event with a witness</td><td>Missed block; dropped promise; unlogged spend; late screen</td><td>Every defect has a code, a witness, a count</td></tr>
+<tr><td>Operational efficiency</td><td>Output per input</td><td>Artifacts per 40 blocks; sessions per week; minutes to find a note; cycle time per project; $/day; defects per week</td><td>Always state numerator and denominator</td></tr>
+</tbody>
+</table>
+</div>
+<p>Efficiency formulas (pick only what you will act on):</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Measure</th><th>Formula</th><th>Target / trigger</th></tr>
+</thead>
+<tbody>
+<tr><td>Output rate</td><td>Artifacts shipped ÷ focused blocks</td><td>Trend up; red if 0 for 2 weeks</td></tr>
+<tr><td>Findability</td><td>Seconds to retrieve a known item</td><td>&lt; 30 seconds</td></tr>
+<tr><td>Cycle time</td><td>Days from project start to shipped</td><td>Red if &gt; planned; oldest card first</td></tr>
+<tr><td>WIP</td><td>Active projects in progress</td><td>≤ 3; red at 4</td></tr>
+<tr><td>Defect rate</td><td>Defects per week by code</td><td>Trend; high-S fixed regardless of count</td></tr>
+<tr><td>Stewardship rate</td><td>Spend per day outside property tax</td><td>~$10/day; red at 2× for two weeks</td></tr>
+<tr><td>Recovery</td><td>Bedtime / wake / sleep hours</td><td>Red below floor two nights running</td></tr>
+<tr><td>Review fidelity</td><td>Reviews done ÷ scheduled</td><td>Shortened never skipped</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="defect-taxonomy--fmea-lite-for-one-person"><a class="header" href="#defect-taxonomy--fmea-lite-for-one-person">Defect taxonomy — FMEA-lite for one person</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Code</th><th>Failure mode</th><th>Symptom</th><th>S</th><th>O</th><th>D</th><th>Default threshold</th><th>Countermeasure / guard</th></tr>
+</thead>
+<tbody>
+<tr><td>D1</td><td>Missed first block / Holy Hour</td><td>Day starts in reaction</td><td>8</td><td>1–10</td><td>1–10</td><td>≤4/7</td><td>Phone out of room; first block protected</td></tr>
+<tr><td>D2</td><td>Missed training / conditioning</td><td>Body drift, stiffness</td><td>6</td><td>1–10</td><td>1–10</td><td>&lt;4 sessions</td><td>Stack 4-min drill on each focus block</td></tr>
+<tr><td>D3</td><td>Feed / short-form / news</td><td>Minutes gone; mood sour</td><td>7</td><td>1–10</td><td>1–10</td><td>Any night use</td><td>Device mode, no phone in bedroom, physical friction</td></tr>
+<tr><td>D4</td><td>Open loops pile up</td><td>Inbox/mind clutter</td><td>6</td><td>1–10</td><td>1–10</td><td>&gt;5 open loops</td><td>Capture door + daily sweep</td></tr>
+<tr><td>D5</td><td>Reorg instead of ship</td><td>Structural changes, no output</td><td>7</td><td>1–10</td><td>1–10</td><td>0 artifacts/week</td><td>Freeze structure until one thing ships</td></tr>
+<tr><td>D6</td><td>New loop before close</td><td>Active ventures &gt;3</td><td>7</td><td>1–10</td><td>1–10</td><td>4 active</td><td>Kill one before opening one</td></tr>
+<tr><td>D7</td><td>Promise/contact decay</td><td>Silent weeks, missed reply</td><td>6</td><td>1–10</td><td>1–10</td><td>2 weeks no contact</td><td>Waiting-for log; weekly reach-out</td></tr>
+<tr><td>D8</td><td>Spend leak / subscription</td><td>Unlogged spend, idle tool</td><td>5</td><td>1–10</td><td>1–10</td><td>Any unlogged</td><td>Weekly reconcile; cancel unused</td></tr>
+<tr><td>D9</td><td>Deferred home repair / outage gap</td><td>Small problem grows</td><td>6</td><td>1–10</td><td>1–10</td><td>&gt;30 days open</td><td>Weekly 15-min inspect block</td></tr>
+<tr><td>D10</td><td>Late sleep / no recovery</td><td>Tired, sloppy, short fuse</td><td>7</td><td>1–10</td><td>1–10</td><td>2 nights below floor</td><td>Shutdown checklist; stack on evening cue</td></tr>
+</tbody>
+</table>
+</div>
+<p>Score S/O/D 1–10 from evidence; RPN = S × O × D; anything S ≥ 7 is fixed regardless of RPN; re-score after the fix. A fix that does not lower the defect count is a bandaid. Tie to <a href="./TRIZFMEA.html">FMEA — Full Treatment</a>.</p>
+<h2 id="bad-habits-traded-for-good--habit-stacking-table"><a class="header" href="#bad-habits-traded-for-good--habit-stacking-table">Bad habits traded for good — habit stacking table</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Old habit (cue → routine → reward)</th><th>New habit</th><th>Stack on (anchor)</th><th>Minimum viable version</th><th>Track</th></tr>
+</thead>
+<tbody>
+<tr><td>Alarm → phone/feed → stimulation</td><td>Phone stays out; pray and read Scripture</td><td>Alarm off, before leaving bedroom</td><td>2 minutes of prayer + one verse</td><td>D1; first block on time</td></tr>
+<tr><td>Arrive at desk → open tabs/loops</td><td>5-minute mind sweep, then one block</td><td>First coffee / sitting down</td><td>5 lines on paper</td><td>D4; blocks completed</td></tr>
+<tr><td>After 25-min focus → drift</td><td>4-minute Tabata or martial drill</td><td>End of each focus block</td><td>60 seconds movement</td><td>D2; drills/week</td></tr>
+<tr><td>Late evening → screen/scroll</td><td>Evening shutdown: phone out, paper book</td><td>After last meal / dish done</td><td>10-minute shutdown list</td><td>D3, D10; bedtime</td></tr>
+<tr><td>New idea → open new venture loop</td><td>Write it in the 12-problems parking lot</td><td>Moment the idea appears</td><td>One line, no action</td><td>D6; active ventures ≤3</td></tr>
+<tr><td>3 pm dip → snack/impulse buy</td><td>Water or prepped beef/protein; wait 10 min</td><td>After lunch / energy dip</td><td>1 glass water + 10-min timer</td><td>D8; unlogged spend</td></tr>
+<tr><td>Weekly isolation → no contact</td><td>Send one message; schedule one visit</td><td>End of weekly review</td><td>One message</td><td>D7; contacts/week</td></tr>
+<tr><td>Open vault/repo → reorganize</td><td>Ship one artifact or 30-min build block</td><td>Opening the repo/PKM</td><td>One dated artifact/week</td><td>D5; artifacts/week</td></tr>
+<tr><td>Bored → feed/news scroll</td><td>Read one saved paper 10 minutes</td><td>After a meal or phone pickup</td><td>1 page</td><td>D3; screen defects</td></tr>
+<tr><td>Saturday → skip review</td><td>Shortened weekly review, never skipped</td><td>First Saturday block</td><td>5-minute version</td><td>Review fidelity; cycle time</td></tr>
+</tbody>
+</table>
+</div>
+<p>Habit rules:</p>
+<ol>
+<li><strong>Implementation intention.</strong> Write it as <em>When X happens, I do Y.</em> No vague resolutions.</li>
+<li><strong>Stack on an existing anchor.</strong> The anchor is something that already happens without fail — alarm, coffee, meal, end of block, Saturday.</li>
+<li><strong>Minimum viable version first.</strong> The 2-minute version survives a bad week; the heroic version does not.</li>
+<li><strong>Environment beats willpower.</strong> Move the biscuits out of the house; delete the bookmark; phone out of the room. Add friction, not a vow.</li>
+<li><strong>Never miss twice.</strong> A miss is data (defect code, trigger), not a moral collapse. Next rep restarts immediately.</li>
+<li><strong>One or two trades at a time.</strong> Three new habits at once is a new loop tax; trade one, hold it 30–60 days, then add.</li>
+<li><strong>Do not turn a preference into a prohibition.</strong> Make the bad option slower and louder, not impossible — unless it is a real wall.</li>
+</ol>
+<h2 id="dashboard-layout--one-page"><a class="header" href="#dashboard-layout--one-page">Dashboard layout — one page</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Panel</th><th>Numbers</th><th>Review cadence</th><th>Threshold → action</th></tr>
+</thead>
+<tbody>
+<tr><td>Daily strip</td><td>Holy Hour y/n; first block start; drill; capture count; bedtime</td><td>5 min at close</td><td>Red → tiny restart next morning, no lecture</td></tr>
+<tr><td>Weekly review</td><td>Blocks done/planned; artifacts shipped; defects by code; promises kept; contacts; spend vs budget; open loops</td><td>≤90 min, never skipped</td><td>Red → one dated change, put on calendar</td></tr>
+<tr><td>Monthly</td><td>Venture frontier; training trend; cycle time; defect Pareto; review misses; ledger</td><td>30 min</td><td>Retire any metric that changed no action in 4 weeks</td></tr>
+<tr><td>Quarterly</td><td>Habit trades won/lost; 40-principle / matrix refresh; dashboard refactor</td><td>Half day</td><td>Keep four things; date the new version</td></tr>
+</tbody>
+</table>
+</div>
+<p>Keep it on paper or plain text. One page. Same number every week inside a block. Pencil.</p>
+<h2 id="where-the-data-comes-from--evidence-spine"><a class="header" href="#where-the-data-comes-from--evidence-spine">Where the data comes from — evidence spine</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Source</th><th>Feeds</th><th>Rule</th><th>Check</th></tr>
+</thead>
+<tbody>
+<tr><td>Journal</td><td>Spiritual, attention, qualitative dates</td><td>One line daily; date it</td><td>Cold read weekly</td></tr>
+<tr><td>Calendar / time blocks</td><td>Planned vs actual</td><td>Scheduled vs done diff</td><td>Weekly</td></tr>
+<tr><td>Wall chart</td><td>One number per week per domain</td><td>Honest numbers only</td><td>Visible, in pencil</td></tr>
+<tr><td>Receipts / bank</td><td>Money, materials, cost</td><td>Weekly reconcile</td><td>Second hand check</td></tr>
+<tr><td>Training / health log</td><td>Body, sleep, injury</td><td>Mark missing; never impute silently</td><td>Weekly trend</td></tr>
+<tr><td>Repo / git / journal</td><td>Artifacts shipped</td><td>Dated commits / entries</td><td>Monthly audit</td></tr>
+<tr><td>Defect ledger</td><td>Defect counts, S/O/D, kill condition</td><td>One home per defect</td><td>Re-score after fix</td></tr>
+<tr><td>Messages / contacts</td><td>Promises, friendships</td><td>Log waiting-for</td><td>Weekly reach-out</td></tr>
+</tbody>
+</table>
+</div>
+<p>Evidence rules borrowed from the <a href="./TRIZ%20RSI%20Architecture%20Roadmap.html">RSI Architecture Roadmap</a>: raw immutable record; provenance IDs; separation of observation from inference; one home per fact; cold verification; missing data marked, not treated as zero. If it is not logged, it is not a witness.</p>
+<h2 id="cadence-thresholds-and-actions"><a class="header" href="#cadence-thresholds-and-actions">Cadence, thresholds and actions</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Cadence</th><th>Time</th><th>What</th><th>Stop condition</th></tr>
+</thead>
+<tbody>
+<tr><td>Daily close</td><td>5 min</td><td>Capture, daily strip, next block</td><td>All five written, even zeros</td></tr>
+<tr><td>Weekly review</td><td>≤90 min</td><td>Defect Pareto, re-score, one dated change</td><td>Over 90 min = re-planning, cut short</td></tr>
+<tr><td>Monthly</td><td>30 min</td><td>Domain KPIs, habit trade review, retire dead metrics</td><td>Only actions, no essay</td></tr>
+<tr><td>Quarterly</td><td>Half day</td><td>Refactor dashboard, refresh 40 principles/matrix, keep four</td><td>Date the new page</td></tr>
+</tbody>
+</table>
+</div>
+<p>Trigger table:</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Trigger</th><th>Action</th></tr>
+</thead>
+<tbody>
+<tr><td>Holy Hour ≤4/7</td><td>Restart next morning with 2-minute version; no guilt</td></tr>
+<tr><td>Blocks &lt;80% planned</td><td>Cut scope; kill a project before adding</td></tr>
+<tr><td>Any S ≥ 7 defect</td><td>Fix regardless of count; cold check after</td></tr>
+<tr><td>4+ active ventures/projects</td><td>Kill one in front of a witness</td></tr>
+<tr><td>Open loops &gt; threshold</td><td>Triage (must/should/release), not item-by-item processing</td></tr>
+<tr><td>Review missed 2 weeks</td><td>Run re-entry protocol; shortened review today</td></tr>
+<tr><td>Unlogged spend</td><td>Reconcile this week; cancel unused subscription</td></tr>
+<tr><td>No defect action changed in 4 weeks</td><td>Retire that metric</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="failure-modes-of-a-personal-dashboard"><a class="header" href="#failure-modes-of-a-personal-dashboard">Failure modes of a personal dashboard</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Failure mode</th><th>Symptom</th><th>Guardrail</th></tr>
+</thead>
+<tbody>
+<tr><td>Collector’s fallacy</td><td>Dashboard grows, nothing changes</td><td>One action per number; retire dead metrics</td></tr>
+<tr><td>Vanity metric</td><td>Score rises, life does not</td><td>Lead measures + cold verifier</td></tr>
+<tr><td>Over-measurement</td><td>Tracking costs more than it returns</td><td>Max 2–3 numbers per domain; 5-min daily cap</td></tr>
+<tr><td>Goodhart / gaming</td><td>Number optimized by fudging</td><td>Honest numbers; definition fixed; second hand</td></tr>
+<tr><td>Moralizing</td><td>Shame produces hiding</td><td>Numbers are facts, not verdicts; never miss twice</td></tr>
+<tr><td>Missing data treated as zero</td><td>Fake trend</td><td>Mark missing; state denominator</td></tr>
+<tr><td>Definition drift</td><td>Same metric means different things</td><td>One home per fact; typed definition</td></tr>
+<tr><td>The metric becomes master</td><td>The man serves the dashboard</td><td>Step 0. Person wins.</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="90-day-pilot--dated-agenda"><a class="header" href="#90-day-pilot--dated-agenda">90-day pilot — dated agenda</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Week</th><th>Drill / build</th><th>Done when</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>Pick five domains; pick ≤2 measures each; baseline week</td><td>Page written, all starting numbers recorded</td></tr>
+<tr><td>2</td><td>Build one-page paper dashboard + defect ledger</td><td>Sheet on wall; defect codes defined</td></tr>
+<tr><td>3</td><td>Daily strip only</td><td>7 consecutive days logged</td></tr>
+<tr><td>4</td><td>First weekly review</td><td>≤90 min; one dated change</td></tr>
+<tr><td>5</td><td>Trade habit #1 using stacking table</td><td>When/Then written; anchor named; tracked</td></tr>
+<tr><td>6</td><td>Weekly review; first FMEA re-score</td><td>Defect Pareto written; one fix logged</td></tr>
+<tr><td>7</td><td>Trade habit #2</td><td>Minimum viable version survives a bad day</td></tr>
+<tr><td>8</td><td>Monthly review</td><td>One dead metric retired</td></tr>
+<tr><td>9</td><td>Cold review by another person or verifier</td><td>Check run without builder’s explanation</td></tr>
+<tr><td>10</td><td>Shortened review under load</td><td>Capacity version completed in 5 min</td></tr>
+<tr><td>11</td><td>Quarterly refactor</td><td>Keep four; date next page</td></tr>
+<tr><td>12</td><td>Decide: keep, cut, or replace dashboard</td><td>One page for next quarter written</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="agentic-dashboard--2027-tie"><a class="header" href="#agentic-dashboard--2027-tie">Agentic dashboard — 2027+ tie</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Role</th><th>Job</th><th>Out</th><th>Gate</th></tr>
+</thead>
+<tbody>
+<tr><td>Collector</td><td>Pull journal, calendar, receipts, logs</td><td>Witnessed numbers</td><td>Missing marked, no invention</td></tr>
+<tr><td>Builder</td><td>Update the one-page dashboard</td><td>Numbers + trend</td><td>One home per fact</td></tr>
+<tr><td>Falsifier</td><td>Try to kill each number</td><td>Definition/source check</td><td>What would disprove it?</td></tr>
+<tr><td>Scribe</td><td>Weekly ledger</td><td>One line + defect counts</td><td>Dated</td></tr>
+<tr><td>Human</td><td>Step 0, action, habit trade</td><td>Decision</td><td>Never delegates Step 0</td></tr>
+<tr><td>Cold verifier</td><td>Check the numbers blind</td><td>Pass/fail</td><td>Not the builder</td></tr>
+</tbody>
+</table>
+</div>
+<p>This is the first application of the <a href="./TRIZ%20RSI%20Architecture%20Roadmap.html">evidence spine and guardrails</a>: personal metrics are the smallest live test of skills, guardrails, and sealed held-out verification before those patterns are built into forked weights.</p>
+<h2 id="grounding--established-methods-and-current-preprints"><a class="header" href="#grounding--established-methods-and-current-preprints">Grounding — established methods and current preprints</a></h2>
+<p>Established: ASQ CQE Body of Knowledge (risk assessment, FMEA, control charts, MSA), AIAG-VDA FMEA Handbook, Deming/PDCA, GTD, BASB/PARA, Jevons on classification, and the <a href="./TRIZ%20Strategy.html">TRIZ papers</a>.</p>
+<h3 id="annotated-preprints"><a class="header" href="#annotated-preprints">Annotated preprints</a></h3>
+<ul>
+<li><strong>Jevons (1874/1880), <a href="https://www.gutenberg.org/files/74864/74864-h.htm">The Principles of Science</a></strong> — Classification is arrangement by resemblances for the purpose in hand. A good classification is not an alphabetical list; it enables the greatest number of general assertions and leads most directly to knowledge. Every dashboard class must pass that test. Also <a href="http://troyspier.com/assets/files/bibliographies/teaching/jevons_lessons.pdf">Elementary Lessons in Logic, Lesson XXXII</a>: appropriateness to purpose is the first requisite.</li>
+<li><strong>Yi et al. (2026-12-14), <a href="https://arxiv.org/abs/2612.21573">arXiv:2612.21573</a></strong> — HabitSim models user consumption as an economic habit stock: past consumption accumulates and shapes current utility, with a concave intra-session reward plus a session-level habit bonus. It recovers cross-session persistence from noisy click/completion logs. The personal lesson: habits are stock, not events — measure the stock and the cue, not only the daily outcome.</li>
+<li><strong>Kapila (2026-11-20), <a href="https://arxiv.org/abs/2611.27795">arXiv:2611.27795</a></strong> — Four-Step Action Loop with Feedback: Sense, Process (perception as inference), Choose (habitual reaction or goal-directed response after a pause), Execute; feedback acts through all four steps via plasticity, habit formation and allostatic load. It places grounding, the pause, reduced stimulus and choice on the loop and derives seven testable propositions. Useful as the mechanism map behind a habit-stack and a defect trigger.</li>
+<li><strong>Fang et al. (2026-11-02), <a href="https://arxiv.org/abs/2611.02983">arXiv:2611.02983</a></strong> — Five-week field study (54 participants, 4,945 main meals) of smartphone supports for pre-meal photo capture targeting prompts/cues, focus on past success, and social support. 63.9% of meals were confirmed captures; adherence held across support, withdrawal and reinstatement, while perceived automaticity improved mainly during initial support. Participants combined spontaneous remembering with deliberate strategies and carried the practice on accumulated records, familiar tools, and chosen relationships. Habit support is a configurable arrangement, not a single feature.</li>
+<li><strong>Weber &amp; Taneja (2026-09-21), <a href="https://arxiv.org/abs/2609.25299">arXiv:2609.25299</a></strong> — On repeated work agents returned disagreeing answers 38–74% of the time and spent 95.3–97.2% of tokens re-deriving plans they already knew. Skill habit formation mines execution history for deterministic candidate skills with declared input regions and four ascending-cost gates; the habit-formed variant reproduced all 456 dispatches, was non-inferior to replaced arms, and used 14–56% fewer tokens, net positive after 7–53 reuses. The guard admitted work it should have deferred on 2.6% of natural paraphrases and 26% near its boundary; a bad habit repeats as reliably as a good one. Direct warning for personal habit stacking — verify the habit before automating it.</li>
+<li><strong>Sahdra et al. (2026-10-30), <a href="https://arxiv.org/abs/2610.41226">arXiv:2610.41226</a></strong> — Evaluates six imputation methods across four missingness mechanisms (10–80%) on seven long-term self-tracking athlete datasets from 231 individuals. No single method dominates: PAIN wins point-wise accuracy while deep methods preserve multivariate and temporal structure under higher missingness. Practical consequence: decide the analytical goal and missingness mechanism before filling a gap, and never silently treat missing as zero.</li>
+<li><strong>Srinivasan et al. (2026-11-15), <a href="https://arxiv.org/abs/2611.19843">arXiv:2611.19843</a></strong> — Sangyadhi audits a decade of HCI digital-health literature on self-tracking, family informatics and clinical AI with four lenses: contextual grounding, distributed responsibility, trust-mediated sharing, collaborative actionability. It surfaces structural omissions in how authority, trust and AI escalation are conceptualized. A reminder that a personal dashboard is a sociotechnical instrument with authority and trust baked in.</li>
+<li><strong>Zhang et al. (2026-11-30), <a href="https://arxiv.org/abs/2611.40844">arXiv:2611.40844</a></strong> — JARVIS-Bench is built from real users’ 28–44 days of multimodal self-tracking logs, structured personas and a 100-question implicit-preference survey across eight domains. Across 54 LLMs and 11 model families, memory and model scaling improve personalization, yet frontier models remain far from robust personal intelligence. Evidence that the personal data layer is the hard part, not the model.</li>
+<li><strong>Park et al. (2026-12-11), <a href="https://arxiv.org/abs/2612.19310">arXiv:2612.19310</a></strong> — A metric-centered knowledge graph lands every question on one typed Metric node with one-hop guardrails, dimensions and slice; deterministic arithmetic walks the full derivation cone and governance fires before an answer. Over 1,999 runs across three models it answered 82–90% within 0.5% tolerance vs 67–75% for a prose-skill baseline, with 1–2 tool calls instead of 11–15 and 98–100% of runs without a human turn. Because each fact has one home, a semantic change is a single-site edit versus a median of 16 and up to 96 edit sites in prose, avoiding up to 95 latent contradictions. The architecture for “one home per fact” on a personal dashboard.</li>
+<li><strong>Pham et al. (2026-12-14), <a href="https://arxiv.org/abs/2612.21360">arXiv:2612.21360</a></strong> — PostScore scores incident postmortems on 13 anchored dimensions under Facts, Analysis, Clarity and Transfer, stable across three LLM judge families (r ≥ 0.85) and good agreement on 7/13 dimensions. Within a team, a one-step higher quality composite at quarter q is associated with 34% lower incident rate at quarter q+1, while completion-field proxies return null. Score the weekly defect review for analysis quality, not for whether it was filled in.</li>
+<li><strong>Kovacevic (2026-06-16), <a href="https://arxiv.org/abs/2606.17767">arXiv:2606.17767</a></strong> — Talking to Your Data compares a traditional personal health dashboard with a dual-agent (Observer/Presenter) embodied conversational reflection in a simulated-self study (N=5). Participants rated dashboard exploration as requiring significantly more mental concentration (median 5.0 vs 2.0) while the agent produced more specific action plans (specificity 2.0 vs 1.25). One participant warned the agent could induce passive thought and erode the user’s own signal-reading. A dashboard should provoke action, not offload thinking.</li>
+<li><strong>My Heart Counts investigators (2026-03-02), <a href="https://www.medrxiv.org/content/10.64898/2026.03.02.26347447v1.full">medRxiv 10.64898/2026.03.02.26347447</a></strong> — The My Heart Counts “Heart Health” dashboard integrates nine variables (weekly exercise minutes, average sleep over two weeks, diet, mental well-being, blood pressure, LDL cholesterol, fasting glucose, BMI, nicotine exposure) into a single risk view with passive sensor and EHR inputs, targeting N=15,000 and an LLM-coaching crossover trial. A working example of a multi-domain personal health dashboard with explicit variables. Also a warning: a single composite score hides which input moved.</li>
+<li><strong>Kayongo (2026-04-17), <a href="https://hdl.handle.net/11572/482750">Quality-Aware Calendar Dashboard</a></strong> — Thesis developing a calendar-based personal dashboard that aligns planned activities, sensor behavior and self-reports in one temporal view while exposing missing entries, delayed responses and sensor gaps as data-quality indicators. Controlled study (N=130) showed quality-aware visualization improved behavioral reflection, and a six-week field deployment (N=73) detected gaps within 24 hours with reminders improving response rates. The planned-vs-actual calendar view is the core personal dashboard mechanism.</li>
+<li><strong>Albagli et al. (2026-12-10), <a href="https://arxiv.org/abs/2612.17197">arXiv:2612.17197</a></strong> — Membrane Intelligence’s Heart QC admits, defers, rejects, abstains from or quarantines candidate knowledge before active memory through six stages: precision validation, contradiction detection, entropy gating, interference analysis, governance scoring and spectral guard, with explicit provenance. Reported hallucination drops from 24% to 0% at sub-millisecond latency in the governance condition. A rule for what enters the weekly ledger at all.</li>
+<li><strong>Weng et al. (2026-12-17), <a href="https://arxiv.org/abs/2612.27806">arXiv:2612.27806</a></strong> — Loghub-3.0 links telemetry to real defects across 40 vulnerabilities and 410 runs; conventional telemetry recorded syntax and resource impact but omitted decision-plane events, and 30 of 40 CVEs lacked a check to log. Twelve unmodified RCA methods showed zero lift. If the data needed for the defect is not logged, no dashboard can recover it.</li>
+</ul>
+<h2 id="bottom-line"><a class="header" href="#bottom-line">Bottom line</a></h2>
+<p>Measure five domains, two numbers each, one page, one witness per number, one action per threshold. Trade bad habits one at a time by stacking the minimum viable replacement onto an anchor that already happens. Fix high-severity defects regardless of the count. Review weekly, never skip, shorten if needed. Keep the dashboard under the man, and the man under God.</p>
+<p><strong>“I don’t need ME … I NEED God!”</strong></p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../1.Projects/TRIZ RSI Architecture Roadmap.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../1.Projects/PersonalDashboardEngineeringSpec.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../1.Projects/TRIZ RSI Architecture Roadmap.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../1.Projects/PersonalDashboardEngineeringSpec.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+        <!-- Livereload script (if served using the cli tool) -->
+        <script>
+            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
+            const socket = new WebSocket(wsAddress);
+            socket.onmessage = function (event) {
+                if (event.data === "reload") {
+                    socket.close();
+                    location.reload();
+                }
+            };
+
+            window.onbeforeunload = function() {
+                socket.close();
+            }
+        </script>
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>
