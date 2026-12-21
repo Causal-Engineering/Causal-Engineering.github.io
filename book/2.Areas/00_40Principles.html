@@ -1,0 +1,623 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>40 Principles Areas - Improvement Of Applied Curiosity Discipline</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-8df52370.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-858e44e1.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Improvement Of Applied Curiosity Discipline</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="40-principles-of-causal-engineering"><a class="header" href="#40-principles-of-causal-engineering">40 Principles of Causal Engineering</a></h1>
+<p><em>Elemental moves for compare/contrast, experimental design, teasing/twisting/torturing, accelerated breaking, systems engineering, digraphs, Ishikawa fishbones, and seeing waste.</em></p>
+<p>Related: <a href="../1.Projects/TRIZ40Principles.html">TRIZ 40 Principles</a> · <a href="../1.Projects/TRIZIshikawaIntelligenceGathering.html">Full Ishikawa — Intelligence Gathering</a> · <a href="../1.Projects/CausalEngineeringTheoryBackgrounder.html">Causal Engineering Data Framework</a></p>
+<h2 id="step-0--the-precondition"><a class="header" href="#step-0--the-precondition">Step 0 — the precondition</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>Test</th><th>If fail</th></tr>
+</thead>
+<tbody>
+<tr><td>0</td><td>Do I love God above all else?</td><td>STOP. A clever method in the hands of a proud man just makes a better coincidence.</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="how-to-read-this"><a class="header" href="#how-to-read-this">How to read this</a></h2>
+<p>Each principle is a name, one law, three examples, and a test. The test is done-when: if you cannot point to the evidence, you have not done the principle. Five principles per family, eight families, forty total — the irreducible moves, not a curriculum.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Family</th><th>Principles</th></tr>
+</thead>
+<tbody>
+<tr><td>Compare / Contrast</td><td>1–5</td></tr>
+<tr><td>Experimental Design / Efficient Trial-and-Error</td><td>6–10</td></tr>
+<tr><td>Teasing / Twisting / Torturing</td><td>11–15</td></tr>
+<tr><td>Accelerated Breaking — TAAF &amp; HALT/HASS</td><td>16–20</td></tr>
+<tr><td>Systems Engineering</td><td>21–25</td></tr>
+<tr><td>Digraphs</td><td>26–30</td></tr>
+<tr><td>Ishikawa Fishbones</td><td>31–35</td></tr>
+<tr><td>LEAN / 5S / Seeing Waste</td><td>36–40</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="compare--contrast"><a class="header" href="#compare--contrast">Compare / Contrast</a></h2>
+<h3 id="1-the-counterfactual-is-the-reference"><a class="header" href="#1-the-counterfactual-is-the-reference">1. The counterfactual is the reference</a></h3>
+<p>Nothing has a size until it is compared with the world where nothing changed.</p>
+<ul>
+<li>The cover-crop strip sits beside an identical bare strip in the same field, same date; alone, the strip measures soil, not the crop.</li>
+<li>A prompt change is measured on a held-out eval set whose score was recorded before the change.</li>
+<li>The drill with the weighted vest against the same drill without it, same rest, same week.</li>
+</ul>
+<p><strong>Test.</strong> You can write the untreated sentence — “without X, Y would have been …” — with a unit, a date and a name.</p>
+<h3 id="2-change-one-thing-at-a-time--or-design-the-bundle"><a class="header" href="#2-change-one-thing-at-a-time--or-design-the-bundle">2. Change one thing at a time — or design the bundle</a></h3>
+<p>Change three things at once and you tested a bundle, not a cause; if you must bundle, design the bundle on purpose.</p>
+<ul>
+<li>System prompt and temperature both change, and the win cannot be attributed to either.</li>
+<li>Three amendments in one bed, a bumper crop, no knowledge of which one paid.</li>
+<li>Swap a plug and a coil, get a smooth idle, learn nothing.</li>
+</ul>
+<p><strong>Test.</strong> The diff between runs is one line, or the bundle is a designed factorial (#8) whose every corner gets a run.</p>
+<h3 id="3-compare-like-with-like--and-count-the-missing"><a class="header" href="#3-compare-like-with-like--and-count-the-missing">3. Compare like with like — and count the missing</a></h3>
+<p>A comparison is only as good as the matching of its units, and the sample that reached you is not the population.</p>
+<ul>
+<li>Same clone, same planting date, same row for two strips; otherwise you compare weather, not treatment.</li>
+<li>Treatment run at 9 a.m. peak against a control at 2 a.m. is a clock comparison, not a feature comparison.</li>
+<li>The 40 seedlings still standing are not the 100 you sowed; the 60 dead are the finding.</li>
+</ul>
+<p><strong>Test.</strong> You can name the matched variable, the nuisance held fixed, and everybody who left the sample.</p>
+<h3 id="4-effect-size-in-units-against-the-noise-floor"><a class="header" href="#4-effect-size-in-units-against-the-noise-floor">4. Effect size in units, against the noise floor</a></h3>
+<p>Say how much, in what units, against what wobble — and re-measure the extreme before you act on it.</p>
+<ul>
+<li>“+12 ms” when run-to-run noise is ±20 ms is nothing; 0.4 pH units against 0.1 pH lab repeatability is real.</li>
+<li>The worst day of the week usually comes back halfway next week: regression to the mean, not a new policy.</li>
+<li>“Significant at p = .03, a 1.1% lift, and it helps one farm only” — the average hides the subgroup, and the size is the decision.</li>
+</ul>
+<p><strong>Test.</strong> The claim carries a number, its units, a measured noise floor, and who the effect is actually for.</p>
+<h3 id="5-the-reading-is-a-system"><a class="header" href="#5-the-reading-is-a-system">5. The reading is a system</a></h3>
+<p>Every measurement is itself a causal process: an instrument with error, a proxy with a gap, and somebody watching it.</p>
+<ul>
+<li>A $30 soil probe reads differently wet and dry; its bias is part of the result.</li>
+<li>Asking a man how long his break is changes the break.</li>
+<li>The dashboard counts “resolved tickets” and people close tickets instead of resolving problems.</li>
+</ul>
+<p><strong>Test.</strong> You have calibrated or cross-checked the instrument, named the proxy, and know who changes because they are measured.</p>
+<h2 id="experimental-design--efficient-trial-and-error"><a class="header" href="#experimental-design--efficient-trial-and-error">Experimental Design / Efficient Trial-and-Error</a></h2>
+<h3 id="6-write-the-decision-and-the-falsifier-first"><a class="header" href="#6-write-the-decision-and-the-falsifier-first">6. Write the decision and the falsifier first</a></h3>
+<p>No test without a decision it can change and a result that would kill it.</p>
+<ul>
+<li>“Is the slow load the DB or the CDN?” points to different owners; if both answers point to the same owner, do not run the test.</li>
+<li>Written before data: “fixed if p50 reply is under 400 ms on the held-out set.”</li>
+<li>Kill criterion on the card: “under a 10% effect we drop the feature, whatever the p-value says.”</li>
+</ul>
+<p><strong>Test.</strong> The decision, the threshold and the killing result are written and dated before the first observation.</p>
+<h3 id="7-push-the-extremes-first"><a class="header" href="#7-push-the-extremes-first">7. Push the extremes first</a></h3>
+<p>The middle of a range is where every effect looks like nothing; probe the corners to find the signal.</p>
+<ul>
+<li>Dose at 0x and 10x, temperature at 40°F and 90°F — not a month at 68°F.</li>
+<li>Turn the limiter fully off and fully on before you tune a threshold.</li>
+<li>A catalyst that does nothing at 5% and 20% will not appear at 12%.</li>
+</ul>
+<p><strong>Test.</strong> Your first probes sit at the ends of the range, and you can show the output at both ends.</p>
+<h3 id="8-plan-for-interactions--use-a-factorial"><a class="header" href="#8-plan-for-interactions--use-a-factorial">8. Plan for interactions — use a factorial</a></h3>
+<p>Main effects lie when factors interact; vary them together on purpose.</p>
+<ul>
+<li>Two factors, two levels each is four runs; one-at-a-time may never see that the fix works only hot.</li>
+<li>Fertilizer pays only with water; each alone looks like zero.</li>
+<li>Speed and accuracy both improve only after a new mechanism, not a better balance of the same run.</li>
+</ul>
+<p><strong>Test.</strong> With two or more factors you either ran the corners together (a 2^k design) or wrote down why you assume no interaction.</p>
+<h3 id="9-the-design-buys-the-error-bar"><a class="header" href="#9-the-design-buys-the-error-bar">9. The design buys the error bar</a></h3>
+<p>Randomize to remove your thumb, replicate at the level of the effect, block what you know varies.</p>
+<ul>
+<li>Flip a coin to choose which half of the beds gets the compost — the sunny row does not get the prize for free.</li>
+<li>Three whole runs, not one run with three samples from the same batch.</li>
+<li>Block by machine, by weekday, by hydrometer when you cannot randomize everything.</li>
+</ul>
+<p><strong>Test.</strong> The assignment rule is written, n &gt; 1 exists at the level you claim the effect, and known nuisances are blocked.</p>
+<h3 id="10-the-record-is-the-experiment"><a class="header" href="#10-the-record-is-the-experiment">10. The record is the experiment</a></h3>
+<p>A trial not logged did not happen; the failures are the evidence, and an unexplained win is a hypothesis.</p>
+<ul>
+<li>Forty dead prompts in a ledger are how you know the one that worked was not luck.</li>
+<li>“It suddenly got fast” goes in reverse: find the mechanism before you celebrate.</li>
+<li>Date, hypothesis, change, result, cost — the cost line is what makes you ruthless.</li>
+</ul>
+<p><strong>Test.</strong> A stranger could re-run your last ten trials from the record, failures included.</p>
+<h2 id="teasing--twisting--torturing"><a class="header" href="#teasing--twisting--torturing">Teasing / Twisting / Torturing</a></h2>
+<p><em>Three pressures in order of force: teasing asks which knob matters, twisting runs the knob past its design and inverts the assumption, torturing loads the system until it confesses.</em></p>
+<h3 id="11-tease-small-perturbation-big-information"><a class="header" href="#11-tease-small-perturbation-big-information">11. Tease: small perturbation, big information</a></h3>
+<p>Poke it a little and see what moves; the size of the response names the knob.</p>
+<ul>
+<li>One config dial one notch, output doubles — that dial is the mechanism.</li>
+<li>Tap the joint; the rattle tells you where the play is.</li>
+<li>Nudge watering by 10%; if yield swings, water is the control.</li>
+</ul>
+<p><strong>Test.</strong> One small, reversible poke told you which knob matters most and which knobs are dead.</p>
+<h3 id="12-twist-run-it-off-nominal-and-reverse-the-assumption"><a class="header" href="#12-twist-run-it-off-nominal-and-reverse-the-assumption">12. Twist: run it off nominal and reverse the assumption</a></h3>
+<p>Push the operating point past its range, invert the question, swap the roles, and see what the system was hiding.</p>
+<ul>
+<li>The limiter at -20°F and 120°F, not at 68°F.</li>
+<li>Not “how do we get more yield?” but “what guarantees failure?”; not “what does the server do?” but “what if the client waited?”</li>
+<li>Reverse the arrow: the reviews may cause the sales, or the sales may cause the reviews.</li>
+</ul>
+<p><strong>Test.</strong> You ran the factor at zero, max and inverted, and wrote down what happened at each.</p>
+<h3 id="13-torture-load-to-the-first-break"><a class="header" href="#13-torture-load-to-the-first-break">13. Torture: load to the first break</a></h3>
+<p>Load it until something gives first; the weakest link is the finding, and the load at which it gives is data.</p>
+<ul>
+<li>Pull the printed bracket until it cracks; the crack at the bolt hole names the weak point.</li>
+<li>Feed the agent 100x the documents; the first thing that blows is the context budget, not the model.</li>
+<li>Add 10 lb until form breaks; the last good rep is your true max.</li>
+</ul>
+<p><strong>Test.</strong> You know which part broke first, at what load, and you did not stop at the spec.</p>
+<h3 id="14-inject-the-fault-on-purpose"><a class="header" href="#14-inject-the-fault-on-purpose">14. Inject the fault on purpose</a></h3>
+<p>Break one part or starve one input deliberately and watch what the system tells its users and its maintainers.</p>
+<ul>
+<li>Pull the network for 30 seconds mid-job and look at what the user sees.</li>
+<li>Cut one irrigation zone; what wilts first is your monitoring gap.</li>
+<li>Delete a config line at random and see whether anything pages.</li>
+</ul>
+<p><strong>Test.</strong> You broke one component on purpose and recorded the symptom before you fixed it.</p>
+<h3 id="15-chase-the-surprise"><a class="header" href="#15-chase-the-surprise">15. Chase the surprise</a></h3>
+<p>Where the system disobeys your model, that anomaly is the highest-value datum you own.</p>
+<ul>
+<li>The test ran faster because the cache answered stale requests.</li>
+<li>One corner of the field yields 2x; dig there before you replicate anything.</li>
+<li>“It only fails on Tuesdays” is a clue with a name — the cron, the delivery, the backup.</li>
+</ul>
+<p><strong>Test.</strong> Every surprise since the last review has a named mechanism or an open ticket with a date.</p>
+<h2 id="accelerated-breaking--taaf--halthass"><a class="header" href="#accelerated-breaking--taaf--halthass">Accelerated Breaking — TAAF &amp; HALT/HASS</a></h2>
+<h3 id="16-test-to-find-not-to-confirm"><a class="header" href="#16-test-to-find-not-to-confirm">16. Test to find, not to confirm</a></h3>
+<p>A test you cannot fail is a demonstration; the purpose of test is to discover the failure mode before the field does.</p>
+<ul>
+<li>HALT takes the unit past its envelope, not to its spec, to see where it breaks.</li>
+<li>A smoke test that can only pass is a demo; put a fault in the pipeline before you trust it.</li>
+<li>“It runs on my laptop at 9:25” proves 9:25 and the laptop.</li>
+</ul>
+<p><strong>Test.</strong> Every test you run has a written failure condition; none of them is a demonstration.</p>
+<h3 id="17-accelerate-the-clock"><a class="header" href="#17-accelerate-the-clock">17. Accelerate the clock</a></h3>
+<p>Raise the stress that actually degrades the thing and learn the stress-to-life law, not one pass/fail.</p>
+<ul>
+<li>30°C/min thermal cycling packs years of daily swings into a week.</li>
+<li>Run the job 1,000 times back to back instead of once a day for three years.</li>
+<li>Load double the rated cycles and fit the decay; a single point is not a law.</li>
+</ul>
+<p><strong>Test.</strong> The stress levels and the life expected at each are written as a curve, not as “passed”.</p>
+<h3 id="18-taaf-the-loop-closes-only-when-the-fix-survives-a-harder-test"><a class="header" href="#18-taaf-the-loop-closes-only-when-the-fix-survives-a-harder-test">18. TAAF: the loop closes only when the fix survives a harder test</a></h3>
+<p>Find the first failure, analyze to the mechanism, fix the cause, re-test harder — a patch that is not re-tested at the condition that exposed it is a guess.</p>
+<ul>
+<li>Loose connector found under thermal cycling → strain relief → passes a harder profile with no rattle.</li>
+<li>A rolled-back patch is not a root cause; the loop is closed when the harsher run is clean.</li>
+<li>“Fixed” at nominal and never re-run at the failure condition is an open loop with good PR.</li>
+</ul>
+<p><strong>Test.</strong> A harsher test than the one that failed now passes and the mechanism of the fix is written.</p>
+<h3 id="19-test-to-failure-then-set-the-margin"><a class="header" href="#19-test-to-failure-then-set-the-margin">19. Test to failure, then set the margin</a></h3>
+<p>The limit is measured data; the margin is a decision written below it with a number and a reason.</p>
+<ul>
+<li>Breaking load 400 lb, spec 160 lb (2.5x), written down.</li>
+<li>The bed crashes at 200 lb N/acre; the annual cycle stays under it on purpose.</li>
+<li>A margin you cannot justify is superstition; one you can is a design.</li>
+</ul>
+<p><strong>Test.</strong> The pair exists — measured limit, chosen margin in the same units, and the reason for the gap.</p>
+<h3 id="20-classify-the-failure-by-life-stage"><a class="header" href="#20-classify-the-failure-by-life-stage">20. Classify the failure by life stage</a></h3>
+<p>Infant mortality, random failure and wear-out have different causes and different countermeasures; match the stress screen to the stage.</p>
+<ul>
+<li>Two percent of new drives die in hour one → burn-in / HASS every unit.</li>
+<li>Random failures in useful life → redundancy and monitoring, not screening.</li>
+<li>Bearing, belt, gasket, battery → replace before wear-out, on a clock, not after the failure.</li>
+</ul>
+<p><strong>Test.</strong> The failure you just found is classified by life stage and the countermeasure matches that class.</p>
+<h2 id="systems-engineering"><a class="header" href="#systems-engineering">Systems Engineering</a></h2>
+<h3 id="21-the-boundary-is-the-first-decision"><a class="header" href="#21-the-boundary-is-the-first-decision">21. The boundary is the first decision</a></h3>
+<p>The system is its boundary plus its environment; name what crosses the line and what you are deliberately ignoring.</p>
+<ul>
+<li>“The irrigation controller” ends at the pump, the sensor and the power — weather, rodents and the neighbour’s well are inputs outside the fence.</li>
+<li>The agent harness stops at the model API; network latency is an input, not a bug in your code.</li>
+<li>A house’s thermal boundary is the envelope; heat, moisture, air and pests cross it.</li>
+</ul>
+<p><strong>Test.</strong> One diagram shows the line, everything crossing it, and what is outside on purpose.</p>
+<h3 id="22-behavior-lives-in-the-interfaces"><a class="header" href="#22-behavior-lives-in-the-interfaces">22. Behavior lives in the interfaces</a></h3>
+<p>Components pass on the bench and the system still fails at the seam; behavior is in the interactions and the emergence, not the parts.</p>
+<ul>
+<li>Both services pass their unit tests; the 500s live in the contract between them.</li>
+<li>Every valve part works; the leak is in the thread.</li>
+<li>The best machinist on the best mill still underperforms if the handoff between them is clumsy.</li>
+</ul>
+<p><strong>Test.</strong> Every seam has a test of its own with an owner, not only the parts.</p>
+<h3 id="23-a-requirement-is-a-testable-need-traced-both-ways"><a class="header" href="#23-a-requirement-is-a-testable-need-traced-both-ways">23. A requirement is a testable need, traced both ways</a></h3>
+<p>A requirement is a statement of need with an acceptance test, written before the solution; trace it down to a test and back to a need.</p>
+<ul>
+<li>“Fast” becomes “a 1 MB note opens under 400 ms on the reference laptop in the lab.”</li>
+<li>“A better field” becomes “pH 6.4 ± 0.2, twelve sample points, by May 15.”</li>
+<li>Every requirement in the spec carries a test ID; every test points to the requirement it buys.</li>
+</ul>
+<p><strong>Test.</strong> Each requirement traces to a test and each test traces back to a need; no orphans either way.</p>
+<h3 id="24-close-the-loop"><a class="header" href="#24-close-the-loop">24. Close the loop</a></h3>
+<p>Measure the output, compare it to the target, and let a named corrector act on the error; an open loop drifts however good the plan.</p>
+<ul>
+<li>The gauge reads 30% dry and the valve opens; without the gauge it is a timer, not irrigation.</li>
+<li>A deploy without a canary and a rollback condition is open-loop.</li>
+<li>A weekly plan with no Friday check is a prediction, not a control system.</li>
+</ul>
+<p><strong>Test.</strong> The output is measured, the error is compared, and a named corrector acts — or you have said out loud that it is open-loop.</p>
+<h3 id="25-simplify-first--eliminate-prevent-control-mitigate-warn"><a class="header" href="#25-simplify-first--eliminate-prevent-control-mitigate-warn">25. Simplify first — eliminate, prevent, control, mitigate, warn</a></h3>
+<p>The failure mode you designed out is the cheapest one; prefer the higher control, in order.</p>
+<ul>
+<li>Eliminate the need for the credential; prevent wrong polarity with a keyed plug; alarm on the leak; keep spares; label it last.</li>
+<li>Delete the subsystem before you add a monitor for it: fewer parts, fewer failures.</li>
+<li>The simplest design that meets the requirement is the most reliable one that can.</li>
+</ul>
+<p><strong>Test.</strong> You can name which level of the hierarchy you chose and why the level above was rejected.</p>
+<h2 id="digraphs"><a class="header" href="#digraphs">Digraphs</a></h2>
+<h3 id="26-draw-the-graph"><a class="header" href="#26-draw-the-graph">26. Draw the graph</a></h3>
+<p>Nodes are events or variables, arrows are “causes”, and direction is a claim; a correlation with no arrow is a fact waiting for a mechanism.</p>
+<ul>
+<li>Nodes “rain”, “soil moisture”, “fungus”; draw the arrows before the data, then collect what the arrows need.</li>
+<li>A correlation matrix has no arrows; a causal diagram has an arrow for every “because”.</li>
+<li>Two people draw the same failure differently: the disagreement is the experiment list.</li>
+</ul>
+<p><strong>Test.</strong> The graph fits on a page and every arrow is a claim someone will defend.</p>
+<h3 id="27-label-every-arrow"><a class="header" href="#27-label-every-arrow">27. Label every arrow</a></h3>
+<p>Every arrow gets a sign, a delay and a mechanism; cause precedes effect, and an unlabeled arrow is half a claim.</p>
+<ul>
+<li>“+” direct, “−” inverse, “d +3 weeks”; if “pyrite → acid” is known to take two years, a one-month test concludes “no effect” for the wrong reason.</li>
+<li>If the effect starts before the supposed cause, the arrow points the other way.</li>
+<li>The mechanism line is the sentence that says <em>how</em> A moves B; with no such sentence, the arrow is a hope.</li>
+</ul>
+<p><strong>Test.</strong> Every arrow carries a sign and any lag is in units; every arrow has a mechanism sentence or a “mechanism unknown” tag.</p>
+<h3 id="28-know-the-three-roles"><a class="header" href="#28-know-the-three-roles">28. Know the three roles</a></h3>
+<p>For every variable you adjust for, know whether it is a confounder, a mediator or a collider — adjustment can create the effect as easily as remove it.</p>
+<ul>
+<li>Confounder: hot weather makes both ice cream and drowning; condition on it or design around it.</li>
+<li>Mediator: the training changes the stance and the stance changes the punch — conditioning on stance erases the effect you want to measure.</li>
+<li>Collider: two causes of the same effect; conditioning on the effect (hospital patients, the 99th percentile) invents a relationship between the causes.</li>
+</ul>
+<p><strong>Test.</strong> Each adjusted variable is named as one of the three, with the reason it is safe to condition on.</p>
+<h3 id="29-loops-find-the-gain-and-the-delay"><a class="header" href="#29-loops-find-the-gain-and-the-delay">29. Loops: find the gain and the delay</a></h3>
+<p>Cycles are feedback loops; find the dominant loop, its gain and its delay.</p>
+<ul>
+<li>A viral loop with gain &gt; 1 grows until something saturates; gain &lt; 1 dies.</li>
+<li>The shower turns hot three seconds after the handle; correcting before the delay is how you scald yourself.</li>
+<li>The problem keeps coming back because the loop has no exit; name what closes it.</li>
+</ul>
+<p><strong>Test.</strong> You named the dominant loop, its gain (even as a sign), its delay in units, and the exit you can change.</p>
+<h3 id="30-no-causes-in-no-causes-out"><a class="header" href="#30-no-causes-in-no-causes-out">30. No causes in, no causes out</a></h3>
+<p>The graph is your assumptions, drawn; test the arrows you can, name the ones you can’t, and never call an assumed arrow observed.</p>
+<ul>
+<li>Each arrow is marked measured, assumed or argued, with an owner and a date.</li>
+<li>A regression finds association; the graph is the causal claim, and the design must honor it.</li>
+<li>“Assumed: the batch effect is negligible” is on the list, with what would change your mind.</li>
+</ul>
+<p><strong>Test.</strong> Every arrow is labeled measured / assumed / argued, and every assumption carries a falsifier and a date.</p>
+<h2 id="ishikawa-fishbones"><a class="header" href="#ishikawa-fishbones">Ishikawa Fishbones</a></h2>
+<h3 id="31-go-wide-before-deep--6m-and-add-a-bone"><a class="header" href="#31-go-wide-before-deep--6m-and-add-a-bone">31. Go wide before deep — 6M, and add a bone</a></h3>
+<p>The bones force the search across man, machine, method, material, measurement, mother nature; if a cause fits no bone, add a bone.</p>
+<ul>
+<li>Fill all six before you fall in love with one.</li>
+<li>The actual cause is the neighbour’s shed light schedule; add the bone, don’t force it under Machine.</li>
+<li>The 5 Whys dive only after the fishbone has covered the ground; deep first is a rabbit hole.</li>
+</ul>
+<p><strong>Test.</strong> All six bones carry at least one sourced entry, and every added bone has a date.</p>
+<h3 id="32-go-and-look--genchi-genbutsu"><a class="header" href="#32-go-and-look--genchi-genbutsu">32. Go and look — genchi genbutsu</a></h3>
+<p>A bone without evidence from the point of occurrence is a guess; go to the actual thing and see it.</p>
+<ul>
+<li>The probe says pH 6; dig, look at the compaction, look at the roots, with your own saucer and caliper.</li>
+<li>The ticket says “slow mornings”; sit at the operator’s screen at 08:00 and watch the spinner.</li>
+<li>“Shipping is slow” is settled on the loading dock at the shift change, not at the conference table.</li>
+</ul>
+<p><strong>Test.</strong> For every cause you keep, you can name what you saw, where, and when.</p>
+<h3 id="33-why-until-a-cause-you-can-change"><a class="header" href="#33-why-until-a-cause-you-can-change">33. Why until a cause you can change</a></h3>
+<p>Keep asking why until you reach something you can change; a cause you cannot act on is a description.</p>
+<ul>
+<li>“Server slow” → cache misses → key includes a timestamp → nobody owns the cache. Fix: the key.</li>
+<li>“Garden flooded” → gutter clogged → no rule after storms → nobody checks. Fix: the rule and a date.</li>
+<li>Stop when the next why would be a law of nature or an act of God.</li>
+</ul>
+<p><strong>Test.</strong> The chain ends at a change you can make, and you can name the next why that would be out of reach.</p>
+<h3 id="34-every-candidate-gets-a-status-and-a-falsifier"><a class="header" href="#34-every-candidate-gets-a-status-and-a-falsifier">34. Every candidate gets a status and a falsifier</a></h3>
+<p>Candidate, contributing, root, ruled out — each bone carries a status, an evidence date and a test; a ruled-out cause stays on the wall with the reason.</p>
+<ul>
+<li>Clean water vs dirty water, same tray: the test turns the candidate on and off.</li>
+<li>The failure started the same week as the new hire; coincidence is not a cause — test both.</li>
+<li>A root cause is the one that, removed, takes the problem with it; if removing it doesn’t, it wasn’t root.</li>
+</ul>
+<p><strong>Test.</strong> Every candidate on the fishbone has an evidence date and a test, or the reason it was ruled out.</p>
+<h3 id="35-the-fishbone-is-a-hypothesis-tree"><a class="header" href="#35-the-fishbone-is-a-hypothesis-tree">35. The fishbone is a hypothesis tree</a></h3>
+<p>A fishbone shows categories; a digraph shows the arrows between them; the moment the diagram leaves the wall it becomes a hypothesis tree with a test on every leaf.</p>
+<ul>
+<li>Redraw the bones as parent/child arrows; the shared cause two departments missed shows up as one node with two arrows.</li>
+<li>Each leaf becomes a test with a date or a falsifier; a leaf with neither is deleted.</li>
+<li>A loop between the bones (bad soil → bad crop → fodder → manure → bad soil) appears only in the graph.</li>
+</ul>
+<p><strong>Test.</strong> The wall diagram has been converted to arrows/loops and every leaf carries a test or is deleted.</p>
+<h2 id="lean--5s--seeing-waste"><a class="header" href="#lean--5s--seeing-waste">LEAN / 5S / Seeing Waste</a></h2>
+<h3 id="36-value-is-defined-by-the-receiver"><a class="header" href="#36-value-is-defined-by-the-receiver">36. Value is defined by the receiver</a></h3>
+<p>Every step that does not change the thing toward what the receiver wants is waste, however busy it looks.</p>
+<ul>
+<li>The customer values a working pump; the report is waste unless it changes the pump.</li>
+<li>The student values knowing it, the parent values safety, the operator values 30 seconds saved — different receivers, different values.</li>
+<li>A log line nobody reads is overproduction of a trend.</li>
+</ul>
+<p><strong>Test.</strong> Every step names the receiver and what changes for them at that step.</p>
+<h3 id="37-see-the-seven-wastes--and-the-eighth"><a class="header" href="#37-see-the-seven-wastes--and-the-eighth">37. See the seven wastes — and the eighth</a></h3>
+<p>Overproduction, waiting, transport, overprocessing, inventory, motion, defects; the eighth is talent nobody asked.</p>
+<ul>
+<li>Overproduction: 40 unreadable comments nobody asked for; shipping half the bins empty.</li>
+<li>Waiting: the whole team waits on the one shared dataset.</li>
+<li>Motion and transport: walking to the other shed for the tool, again; unused talent: the operator who saw the fix was never asked.</li>
+</ul>
+<p><strong>Test.</strong> Every waste you name has a location, an owner and a counterexample.</p>
+<h3 id="38-5s-the-place-of-work"><a class="header" href="#38-5s-the-place-of-work">38. 5S the place of work</a></h3>
+<p>Sort, set in order, shine, standardize, sustain: the setup is the first control, and a place for everything makes the abnormal visible.</p>
+<ul>
+<li>Sort: the bench holds the four tools the job needs; the rest is labeled in the drawer.</li>
+<li>Set in order: an outline on the pegboard for each tool; one gap is visible in a glance.</li>
+<li>Shine and sustain: the end-of-shift clean is on the card, and Monday’s audit is the same card.</li>
+</ul>
+<p><strong>Test.</strong> A stranger can find the tool and tell in five seconds what is out of place.</p>
+<h3 id="39-the-constraint-sets-the-rate"><a class="header" href="#39-the-constraint-sets-the-rate">39. The constraint sets the rate</a></h3>
+<p>The bottleneck sets the throughput; cap WIP, pull to the constraint, and never optimize a non-bottleneck.</p>
+<ul>
+<li>The mill grinds 40 bu/hr; a faster conveyor (80 bu/hr) changes nothing about the output.</li>
+<li>Twelve open projects is inventory; WIP hides which one is moving.</li>
+<li>The queue in front of the bottleneck is the only queue that matters; pull, don’t push.</li>
+</ul>
+<p><strong>Test.</strong> You named the bottleneck with a number and showed your change moved that number.</p>
+<h3 id="40-the-fix-ends-in-a-standard-or-it-isnt-done"><a class="header" href="#40-the-fix-ends-in-a-standard-or-it-isnt-done">40. The fix ends in a standard or it isn’t done</a></h3>
+<p>Make normal visible against the standard, stop at the defect, fix it at the source, and mistake-proof it so it cannot repeat.</p>
+<ul>
+<li>A photo of the correct assembly at the station makes a wrong cable visible at arm’s length.</li>
+<li>Stop at the defect, fix at the source, then make the wrong assembly physically impossible: a keyed connector that only fits one way.</li>
+<li>Write the new standard after the fix; with no baseline, “improvement” is a feeling.</li>
+</ul>
+<p><strong>Test.</strong> The standard exists, the abnormal is visible in ten seconds, and the fix cannot be assembled wrong.</p>
+<h2 id="revision-ledger--five-passes"><a class="header" href="#revision-ledger--five-passes">Revision ledger — five passes</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Pass</th><th>What changed</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>Forty Principles: inital commit, five principles per family, no shared test, no two principles telling the same story.</td></tr>
+</tbody>
+</table>
+</div>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../1.Projects/TRIZ Area.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../3.Resources/Template.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../1.Projects/TRIZ Area.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../3.Resources/Template.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+        <!-- Livereload script (if served using the cli tool) -->
+        <script>
+            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
+            const socket = new WebSocket(wsAddress);
+            socket.onmessage = function (event) {
+                if (event.data === "reload") {
+                    socket.close();
+                    location.reload();
+                }
+            };
+
+            window.onbeforeunload = function() {
+                socket.close();
+            }
+        </script>
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>
