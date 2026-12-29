@@ -2,6 +2,8 @@
 
 # **The Agentic BASB Architect: A 100-Day Plan for AI-Driven Personal Knowledge Management**
 
+**Worked example of the causal-engineering method with a multi-person, multi-agent, multi-terminal workflow:** [The 2,500-Person Power Plant](../1.Projects/TownWasteToSteam.md).
+
 ## **Introduction: The Shift to Agentic Development**
 
 This 100-day plan outlines a comprehensive journey to overhaul a Personal Knowledge Management (PKM) system, leveraging the power of agentic AI. This endeavor is framed not as a traditional software project but as a practical immersion into a new paradigm: agentic software development.1 The traditional, imperative model of programming, where a developer explicitly defines every instruction, is giving way to an autonomous model. In this new approach, the developer's role evolves from that of a programmer to an

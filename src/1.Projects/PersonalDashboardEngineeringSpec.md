@@ -2,7 +2,7 @@
 
 *Sparse on purpose. The UI, data-visualization and agent-harness specification for one man's dashboard, built to run inside [herdr](https://herdr.dev) 0.9.5 and [pi.dev](https://pi.dev) — keyboard-first, terminal-native, agent-operated, evidence-linked.*
 
-Related: [Personal Dashboards — Backgrounder](./PersonalDashboardsBackgrounder.md) · [TRIZ Implementation Strategy](./TRIZ%20Strategy.md) · [RSI Architecture Roadmap — 2027+](./TRIZ%20RSI%20Architecture%20Roadmap.md)
+Related: [Personal Dashboards — Backgrounder](./PersonalDashboardsBackgrounder.md) · [TRIZ Implementation Strategy](./TRIZ%20Strategy.md) · [RSI Architecture Roadmap — 2027+](./TRIZ%20RSI%20Architecture%20Roadmap.md) · [Foundations worked example: The 2,500-Person Power Plant](./TownWasteToSteam.md)
 
 ## Step 0 — the precondition
 
@@ -116,7 +116,7 @@ Pi in use: **pi 1.7.0**. Extensions are TypeScript modules loaded in-process wit
 
 **Event flow.** `session_start` starts the snapshot watcher; `session_shutdown` closes it. On ledger change, debounce re-read, invalidate caches, `tui.requestRender()`. In RPC mode emit `extension_ui_request` notifications/status only the same way the documented dialog/status subprotocol expects; never assume `custom()` exists.
 
-**Agent primitives around pi.** pi itself ships tools, sessions, skills, extensions and RPC, not sub-agents or plan mode; extra agency comes from the [herdr pane/agent API](./TRIZ%20MultiAgentSystem.md) or from extensions. The classic loop pi implements is ReAct-style think-act-observe (Yao et al. 2022); persistent improvement comes from storing lessons (Reflexion 2023) and skills (Voyager 2023), not from a bigger prompt (MT-Bench 2023; Lost in the Middle 2023). Context paging is the MemGPT pattern (Packer et al. 2023), and pi's session tree keeps the original history behind compaction.
+**Agent primitives around pi.** pi itself ships tools, sessions, skills, extensions and RPC, not sub-agents or plan mode; extra agency comes from the [herdr pane/agent API](./TRIZMultiAgentSystem.md) or from extensions. The classic loop pi implements is ReAct-style think-act-observe (Yao et al. 2022); persistent improvement comes from storing lessons (Reflexion 2023) and skills (Voyager 2023), not from a bigger prompt (MT-Bench 2023; Lost in the Middle 2023). Context paging is the MemGPT pattern (Packer et al. 2023), and pi's session tree keeps the original history behind compaction.
 
 ### Annotated references
 

@@ -2,6 +2,8 @@
 
 *This landing page will feature a list of ongoing **AREAS.** We will develop a template after we have experience with several examples.*
 
+Foundations worked example: [40 Principles of Causal Engineering](./00_40Principles.md) applied in [The 2,500-Person Power Plant](../1.Projects/TownWasteToSteam.md).
+
 An **AREA** begins first as a **PROJECT** and then graduates to **AREA** status after it is sufficiently mature, but still not fully developed.
 
 A Project is the start of a bigger development commitment and the basis of the P.A.R.A. method of the [*Building a Second Brain* (BASB)](https://fortelabs.com/blog/category/building-a-second-brain/) methodology. The BASB method systematically manages information differently than just notetaking apps ... **PROJECTS**, have goals, reqmts and deadlines ... **AREAS** are about roles/responsibilities or obligations or capabilities that need to be earnestly developed ... **RESOURCES**, mostly finished AREAS, but also ongoing interests, assets, future inspiration, may req continual maintenance and refactoring but, for now, are *backburner*able  ... **ARCHIVES**, inactive matl from P A R that shouldn't be used, except for informational purposes.

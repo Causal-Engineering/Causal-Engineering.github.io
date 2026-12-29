@@ -2,7 +2,7 @@
 
 *Sparse on purpose. The theory behind the causal-engineering model data framework: provenance-carrying claims, assumptions as contracts, contradictions as first-class records, and deterministic verification gates. The Anthropic Rattle/AnTT preview is treated as one data point only and underweighted; the foundations here come from the wider verification, proof-assistant, causal-inference and provenance literature.*
 
-Related: [Personal Dashboard — Engineering Spec](./PersonalDashboardEngineeringSpec.md) · [TRIZ Implementation Strategy](./TRIZ%20Strategy.md) · [RSI Architecture Roadmap — 2027+](./TRIZ%20RSI%20Architecture%20Roadmap.md)
+Related: [Personal Dashboard — Engineering Spec](./PersonalDashboardEngineeringSpec.md) · [TRIZ Implementation Strategy](./TRIZ%20Strategy.md) · [RSI Architecture Roadmap — 2027+](./TRIZ%20RSI%20Architecture%20Roadmap.md) · [Worked example: The 2,500-Person Power Plant](./TownWasteToSteam.md) · [AI and Agentic Engineering](./TownWasteToSteamAIAgents.md)
 
 ## Step 0 — the precondition
 

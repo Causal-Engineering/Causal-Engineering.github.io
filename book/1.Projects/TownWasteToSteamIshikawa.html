@@ -1,0 +1,601 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>Full Ishikawa — The Case - Improvement Of Applied Curiosity Discipline</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-f2167103.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-f2c690bc.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Improvement Of Applied Curiosity Discipline</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="ishikawa--the-2500-person-power-plant"><a class="header" href="#ishikawa--the-2500-person-power-plant">Ishikawa — The 2,500-Person Power Plant</a></h1>
+<p><em>Paper 1 of the case: the full fishbone. Every cause has an ID, a branch, a witness and a status.</em></p>
+<p>Case index: <a href="./TownWasteToSteam.html">The 2,500-Person Power Plant</a> · <a href="./TownWasteToSteamContradictions.html">Contradictions</a> · <a href="./TownWasteToSteamFMEA.html">FMEA</a> · <a href="./TownWasteToSteam40Principles.html">40 Principles Applied</a></p>
+<h2 id="step-0--the-precondition"><a class="header" href="#step-0--the-precondition">Step 0 — the precondition</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>Test</th><th>If fail</th></tr>
+</thead>
+<tbody>
+<tr><td>0</td><td>Do I love God above all else?</td><td>STOP. The town is not a stage for a clever man; the fishbone is for the town’s children, not his reputation.</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="the-head-of-the-fishbone"><a class="header" href="#the-head-of-the-fishbone">The head of the fishbone</a></h2>
+<p><strong>Problem statement (v0.1, dated 2026-12-29):</strong> the plant does not deliver net benefit to the 2,500 residents and their descendants for 1,000 years.</p>
+<p>Two heads, because one is not enough:</p>
+<ul>
+<li><strong>Head A — benefit not delivered:</strong> less net electricity, more downtime, higher cost per tonne, less waste handled, less money kept in town than promised.</li>
+<li><strong>Head B — harm delivered:</strong> mercury, fluoride, dioxins, heavy metals, leachate, CO or explosion reach the people, the water, the air or the soil.</li>
+</ul>
+<p>A cause that does not make one of these heads worse is not in the fishbone. No witness, no cause: every row carries a status and a test. <strong>M</strong> measured, <strong>O</strong> observed, <strong>A</strong> assumed, <strong>S</strong> suspected. In v0.1 most rows are A or S on purpose — the assumption list is the Year-1 research programme.</p>
+<h2 id="the-eleven-branches"><a class="header" href="#the-eleven-branches">The eleven branches</a></h2>
+<p>The classic 6M plus five bones this system forces us to add. If a cause fits no bone, add a bone; never force it.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Code</th><th>Branch</th><th>What it asks</th><th>Why it is there</th></tr>
+</thead>
+<tbody>
+<tr><td>ME</td><td>Method</td><td>How the process is run: temperature, residence, quench, dosing, ash recipe, startup</td><td>The design is mostly method</td></tr>
+<tr><td>MA</td><td>Machine</td><td>Equipment that fails or drifts: gasifier, boiler, turbine, ESP, feeder, CEMS</td><td>The usual 6M machine bone</td></tr>
+<tr><td>MN</td><td>Man</td><td>People, procedures, training, incentives, trust</td><td>The operator is part of the plant</td></tr>
+<tr><td>MT</td><td>Material</td><td>Feedstock and inputs: Hg, F, Cl, moisture, ash, LHV, sorbent, lime</td><td>The waste is the fuel and the hazard</td></tr>
+<tr><td>MS</td><td>Measurement</td><td>Sampling, CEMS, calibration, mass balance, records</td><td>What is not measured cannot be controlled</td></tr>
+<tr><td>EN</td><td>Environment</td><td>Flood, freeze, outage, water, wind, politics, rules, price</td><td>Mother nature and the town</td></tr>
+<tr><td>GA</td><td>Gate / feed control</td><td>What is allowed in the gate and what is kept out</td><td><strong>Added bone</strong>: the cheapest control is refusal</td></tr>
+<tr><td>AR</td><td>Ash and residue path</td><td>Ash, char, sorbent, sludge, leachate, closure, and the 1,000-year ledger</td><td><strong>Added bone</strong>: the plant’s long tail</td></tr>
+<tr><td>MG</td><td>Money, law, governance</td><td>Capital, revenue, O&amp;M budget, liability, bond, contract, permit</td><td><strong>Added bone</strong>: physics does not fund O&amp;M</td></tr>
+<tr><td>TM</td><td>Time and maintenance</td><td>Corrosion, wear, drift, turnover, waste-composition change, obsolete spares</td><td><strong>Added bone</strong>: the 20-year failure lives here</td></tr>
+<tr><td>AI</td><td>AI and agentic workflow</td><td>Model choice, prompts, RAG, tools, provenance, validation, drift, overreliance</td><td><strong>Added bone</strong> (2026 pass): the design now runs on LLM agents and simulations</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="me--method"><a class="header" href="#me--method">ME — Method</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>ID</th><th>Cause</th><th>Status</th><th>Witness or test</th><th>Controllable</th></tr>
+</thead>
+<tbody>
+<tr><td>ME-1</td><td>Tar condensation / cold zone in the gasifier and gas line</td><td>A</td><td>Thermocouple profile; tar-trap catch in a cold-start run</td><td>Yes</td></tr>
+<tr><td>ME-2</td><td>Incomplete burn: temperature too low, residence too short</td><td>A</td><td>CO/O₂ log plus stack dioxin sample at low load</td><td>Yes</td></tr>
+<tr><td>ME-3</td><td>Slow quench through the 250–450°C dioxin window</td><td>A</td><td>Quench temperature profile; dioxin sample at quench outlet</td><td>Yes</td></tr>
+<tr><td>ME-4</td><td>Sorbent under-dose, or the wrong sorbent for the Hg species</td><td>A</td><td>Dose-response bench test; Hg CEMS and sorbent traps</td><td>Yes</td></tr>
+<tr><td>ME-5</td><td>Lime under-dose / poor scrubber pH control</td><td>A</td><td>Scrubber pH log; HCl/HF measurement</td><td>Yes</td></tr>
+<tr><td>ME-6</td><td>Feed blending and moisture control absent</td><td>A</td><td>Moisture meter at gate; run at 55% moisture</td><td>Yes</td></tr>
+<tr><td>ME-7</td><td>No ash stabilization recipe; one recipe assumed for all ash</td><td>A</td><td>Leach test (TCLP/SPLP and pH 4/7/10) on each stream</td><td>Yes</td></tr>
+<tr><td>ME-8</td><td>Bypass open during startup, shutdown or upset</td><td>A</td><td>Damper position log; startup stack test</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="ma--machine"><a class="header" href="#ma--machine">MA — Machine</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>ID</th><th>Cause</th><th>Status</th><th>Witness or test</th><th>Controllable</th></tr>
+</thead>
+<tbody>
+<tr><td>MA-1</td><td>ESP undersized, voltage drift, electrode broken</td><td>A</td><td>Voltage/current log; PM test; opacity</td><td>Yes</td></tr>
+<tr><td>MA-2</td><td>Baghouse bag leak or cage failure</td><td>A</td><td>Bag-leak detector; differential pressure; inspection</td><td>Yes</td></tr>
+<tr><td>MA-3</td><td>Fan/duct leakage, air in-leakage</td><td>A</td><td>O₂/CO profile; duct leak survey</td><td>Yes</td></tr>
+<tr><td>MA-4</td><td>Turbine blade erosion or overspeed</td><td>A</td><td>Vibration trend; inspection after 500 h</td><td>Yes</td></tr>
+<tr><td>MA-5</td><td>Boiler tube corrosion or leak</td><td>A</td><td>Water chemistry; tube coupons; ultrasonic thickness</td><td>Yes</td></tr>
+<tr><td>MA-6</td><td>Feeder, valve or actuator failure (sorbent, lime, quench)</td><td>A</td><td>Position feedback; flow meters; proof test</td><td>Yes</td></tr>
+<tr><td>MA-7</td><td>Shredder jam or oversize feed</td><td>O</td><td>Ampere draw; jam log</td><td>Yes</td></tr>
+<tr><td>MA-8</td><td>CEMS or sensor failure</td><td>O</td><td>Calibration gas; spike test; redundant sensor</td><td>Yes</td></tr>
+<tr><td>MA-9</td><td>Interlock or PLC failure</td><td>A</td><td>Proof test; HAZOP review</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="mn--man"><a class="header" href="#mn--man">MN — Man</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>ID</th><th>Cause</th><th>Status</th><th>Witness or test</th><th>Controllable</th></tr>
+</thead>
+<tbody>
+<tr><td>MN-1</td><td>Gate sorter misses battery, lamp or e-waste</td><td>O</td><td>Load audit; random sample of incoming loads</td><td>Yes</td></tr>
+<tr><td>MN-2</td><td>Night shift skips checklist or rounds</td><td>A</td><td>Checklist audit; camera spot check</td><td>Yes</td></tr>
+<tr><td>MN-3</td><td>Maintenance deferred for budget</td><td>A</td><td>CMMS overdue queue; budget line</td><td>Partly</td></tr>
+<tr><td>MN-4</td><td>Training gap; no written procedure</td><td>A</td><td>Drill; competency check</td><td>Yes</td></tr>
+<tr><td>MN-5</td><td>Key-person dependency: one operator knows</td><td>A</td><td>Vacation test; cross-training matrix</td><td>Yes</td></tr>
+<tr><td>MN-6</td><td>Community distrust or misinformation</td><td>O</td><td>Meeting notes; survey; open-data page</td><td>Partly</td></tr>
+<tr><td>MN-7</td><td>Ownership and accountability unclear</td><td>A</td><td>Contract; named owner per subsystem</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="mt--material"><a class="header" href="#mt--material">MT — Material</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>ID</th><th>Cause</th><th>Status</th><th>Witness or test</th><th>Controllable</th></tr>
+</thead>
+<tbody>
+<tr><td>MT-1</td><td>Mercury in batteries, lamps, thermometers, e-waste</td><td>A</td><td>Feed assay; source audit by load</td><td>Yes (gate)</td></tr>
+<tr><td>MT-2</td><td>Fluorine in PTFE, PVC, fluoropolymers, refrigerants</td><td>A</td><td>Feed F assay; product list in the town</td><td>Yes (gate)</td></tr>
+<tr><td>MT-3</td><td>Chlorine in PVC, salt, deicers</td><td>A</td><td>Feed Cl assay; chlorine balance</td><td>Yes (gate)</td></tr>
+<tr><td>MT-4</td><td>Moisture in yard and wood waste</td><td>M</td><td>Moisture meter, 4-season sample</td><td>Yes</td></tr>
+<tr><td>MT-5</td><td>High ash/inert fraction</td><td>M</td><td>Ash assay; LHV</td><td>Partly</td></tr>
+<tr><td>MT-6</td><td>Sulfur and chloride attack on alloys and refractory</td><td>A</td><td>Feed S/Cl assay; coupon test</td><td>Partly</td></tr>
+<tr><td>MT-7</td><td>Metals in ash: Pb, Cd, Zn, Cu, Al, Fe</td><td>A</td><td>Total metals and leach test per stream</td><td>Partly</td></tr>
+<tr><td>MT-8</td><td>Sorbent or lime off-spec</td><td>A</td><td>Certificate of analysis; bench activity test</td><td>Yes</td></tr>
+<tr><td>MT-9</td><td>Feed LHV swings: paper, plastic, wood mix</td><td>A</td><td>Lab assay; load-cell and temperature response</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="ms--measurement"><a class="header" href="#ms--measurement">MS — Measurement</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>ID</th><th>Cause</th><th>Status</th><th>Witness or test</th><th>Controllable</th></tr>
+</thead>
+<tbody>
+<tr><td>MS-1</td><td>Feed Hg/F sampling error (tiny mass in a heterogeneous pile)</td><td>A</td><td>Replicate samples; spike recovery; sampling plan</td><td>Yes</td></tr>
+<tr><td>MS-2</td><td>Hg CEMS drift or detection limit too high</td><td>A</td><td>Daily calibration; sorbent-trap comparison</td><td>Yes</td></tr>
+<tr><td>MS-3</td><td>Fluoride measurement method not validated</td><td>A</td><td>Round-robin lab test; method detection limit</td><td>Yes</td></tr>
+<tr><td>MS-4</td><td>Flow/temperature calibration drift</td><td>A</td><td>Calibration record; check standard</td><td>Yes</td></tr>
+<tr><td>MS-5</td><td>Mass balance does not close: kg out ≠ kg in</td><td>A</td><td>Monthly weighbridge and assay balance</td><td>Yes</td></tr>
+<tr><td>MS-6</td><td>Proxy metric (kWh, opacity) mistaken for the real outcome</td><td>A</td><td>Independent stack test; Hg/F balance</td><td>Yes</td></tr>
+<tr><td>MS-7</td><td>Records incomplete or not permanent</td><td>A</td><td>Data audit; backup; paper archive in town vault</td><td>Yes</td></tr>
+<tr><td>MS-8</td><td>Sampling location not representative</td><td>A</td><td>Method-1 traverse check; velocity profile</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="en--environment"><a class="header" href="#en--environment">EN — Environment</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>ID</th><th>Cause</th><th>Status</th><th>Witness or test</th><th>Controllable</th></tr>
+</thead>
+<tbody>
+<tr><td>EN-1</td><td>Flood / high water table reaches the ash cell</td><td>A</td><td>Site hydrology; flood map; groundwater monitoring</td><td>Partly</td></tr>
+<tr><td>EN-2</td><td>Freeze-thaw and storm damage to pipes and stack</td><td>O</td><td>Winter event log; design review</td><td>Partly</td></tr>
+<tr><td>EN-3</td><td>Utility outage stops quench, fans or power export</td><td>O</td><td>Generator test; outage drill</td><td>Yes</td></tr>
+<tr><td>EN-4</td><td>Water supply shortage for steam, quench, scrubber</td><td>A</td><td>Water budget; well test; storage</td><td>Partly</td></tr>
+<tr><td>EN-5</td><td>Wind and plume deposit pollutants on the town</td><td>A</td><td>Dispersion model; ambient monitoring</td><td>Partly</td></tr>
+<tr><td>EN-6</td><td>Imported contaminated feed</td><td>A</td><td>Incoming assay; contract clause; gate audit</td><td>Yes</td></tr>
+<tr><td>EN-7</td><td>Temperature and humidity change storage and combustion</td><td>M</td><td>Weather log; pile temperature</td><td>Partly</td></tr>
+<tr><td>EN-8</td><td>Air, ash or waste rules change</td><td>A</td><td>Rule watch; permit margin; counsel memo</td><td>Partly</td></tr>
+<tr><td>EN-9</td><td>Power price or PPA changes</td><td>A</td><td>Contract terms; sensitivity analysis</td><td>Partly</td></tr>
+<tr><td>EN-10</td><td>Town politics and opposition</td><td>O</td><td>Meeting record; survey; open data</td><td>Partly</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="ga--gate--feed-control-added-bone"><a class="header" href="#ga--gate--feed-control-added-bone">GA — Gate / feed control (added bone)</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>ID</th><th>Cause</th><th>Status</th><th>Witness or test</th><th>Controllable</th></tr>
+</thead>
+<tbody>
+<tr><td>GA-1</td><td>No pre-sort station; no battery/e-waste drop-off</td><td>A</td><td>Site design; load audit</td><td>Yes</td></tr>
+<tr><td>GA-2</td><td>No PVC/fluoropolymer separation in town collection</td><td>A</td><td>Ordinance; hauler contract; load audit</td><td>Yes</td></tr>
+<tr><td>GA-3</td><td>No weighbridge or source tracing by load</td><td>A</td><td>Scale records; hauler manifest</td><td>Yes</td></tr>
+<tr><td>GA-4</td><td>No quality specification in the waste contract</td><td>A</td><td>Contract clause; rejection log</td><td>Yes</td></tr>
+<tr><td>GA-5</td><td>No backup feedstock (wood, ag residue) contracted</td><td>A</td><td>Letters of intent; supply curve</td><td>Yes</td></tr>
+<tr><td>GA-6</td><td>Hauler mixes streams; no separate collection</td><td>O</td><td>Load audit; route sheet</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="ar--ash-and-residue-path-added-bone"><a class="header" href="#ar--ash-and-residue-path-added-bone">AR — Ash and residue path (added bone)</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>ID</th><th>Cause</th><th>Status</th><th>Witness or test</th><th>Controllable</th></tr>
+</thead>
+<tbody>
+<tr><td>AR-1</td><td>All ash, char, spent sorbent and sludge mixed into one stream</td><td>A</td><td>Stream inventory; sampling each bin</td><td>Yes</td></tr>
+<tr><td>AR-2</td><td>Char sold or spread without a product specification</td><td>A</td><td>Batch leach test; total Hg/F/metals</td><td>Yes</td></tr>
+<tr><td>AR-3</td><td>Separated metals contaminated with Hg/Pb — a new hazard stream</td><td>A</td><td>Assay of separated product; dust sampling</td><td>Yes</td></tr>
+<tr><td>AR-4</td><td>Liner and leachate collection unmonitored for 1,000 years</td><td>A</td><td>Design-life review; monitoring plan; bond</td><td>Yes</td></tr>
+<tr><td>AR-5</td><td>Ash and sorbent dust exposure to workers</td><td>A</td><td>Personal air sampling; PPE audit</td><td>Yes</td></tr>
+<tr><td>AR-6</td><td>Char stockpile spontaneous combustion</td><td>A</td><td>Pile temperature log; pile-size limit</td><td>Yes</td></tr>
+<tr><td>AR-7</td><td>Scrubber sludge not stabilized or dried; F redissolves</td><td>A</td><td>Dewatering test; leach test at pH 4/7/10</td><td>Yes</td></tr>
+<tr><td>AR-8</td><td>No closure bond or aftercare fund</td><td>A</td><td>Escrow or bond document; annual statement</td><td>Yes</td></tr>
+<tr><td>AR-9</td><td>Wastewater/condensate route not closed</td><td>A</td><td>Water balance; discharge or evaporation permit</td><td>Yes</td></tr>
+<tr><td>AR-10</td><td>Annual ash output exceeds the cell’s capacity</td><td>A</td><td>Fill-rate projection vs cell volume</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="mg--money-law-governance-added-bone"><a class="header" href="#mg--money-law-governance-added-bone">MG — Money, law, governance (added bone)</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>ID</th><th>Cause</th><th>Status</th><th>Witness or test</th><th>Controllable</th></tr>
+</thead>
+<tbody>
+<tr><td>MG-1</td><td>Capital cost overrun</td><td>A</td><td>FEED estimate; independent cost review</td><td>Partly</td></tr>
+<tr><td>MG-2</td><td>Revenue below forecast: tipping fee and power price</td><td>A</td><td>Signed contracts; sensitivity analysis</td><td>Partly</td></tr>
+<tr><td>MG-3</td><td>O&amp;M budget underfunded</td><td>A</td><td>Five-year budget; reserve account</td><td>Yes</td></tr>
+<tr><td>MG-4</td><td>Liability owner unclear after closure</td><td>A</td><td>Legal agreement; named entity; bond</td><td>Yes</td></tr>
+<tr><td>MG-5</td><td>Grant dependence</td><td>A</td><td>Funding plan with and without grant</td><td>Partly</td></tr>
+<tr><td>MG-6</td><td>Insurance or force majeure absent</td><td>A</td><td>Policy review</td><td>Yes</td></tr>
+<tr><td>MG-7</td><td>Permit conditions change or the unit is reclassified</td><td>A</td><td>Counsel memo; margin analysis</td><td>Partly</td></tr>
+<tr><td>MG-8</td><td>Town contract shorter than the plant’s life</td><td>A</td><td>Contract term sheet</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tm--time-and-maintenance-added-bone"><a class="header" href="#tm--time-and-maintenance-added-bone">TM — Time and maintenance (added bone)</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>ID</th><th>Cause</th><th>Status</th><th>Witness or test</th><th>Controllable</th></tr>
+</thead>
+<tbody>
+<tr><td>TM-1</td><td>Corrosion and fouling accumulate</td><td>A</td><td>Coupons; inspection interval; thickness survey</td><td>Yes</td></tr>
+<tr><td>TM-2</td><td>Refractory wear</td><td>A</td><td>Thickness survey every shutdown</td><td>Yes</td></tr>
+<tr><td>TM-3</td><td>Sensor drift over months</td><td>A</td><td>Calibration trend chart</td><td>Yes</td></tr>
+<tr><td>TM-4</td><td>Spares obsolete or unavailable</td><td>A</td><td>Critical spares list; vendor lead times</td><td>Yes</td></tr>
+<tr><td>TM-5</td><td>Staff turnover</td><td>A</td><td>Training records; retention</td><td>Partly</td></tr>
+<tr><td>TM-6</td><td>Waste composition shifts over decades</td><td>A</td><td>Annual waste survey; trend review</td><td>Partly</td></tr>
+<tr><td>TM-7</td><td>Vendor disappears; drawings unavailable</td><td>A</td><td>Open drawings; source escrow</td><td>Yes</td></tr>
+<tr><td>TM-8</td><td>Maintenance backlog grows</td><td>A</td><td>CMMS overdue trend</td><td>Yes</td></tr>
+<tr><td>TM-9</td><td>Ledger, data or test records lost</td><td>A</td><td>Backup; paper archive; annual external audit</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="ai--ai-and-agentic-workflow-added-bone-2026"><a class="header" href="#ai--ai-and-agentic-workflow-added-bone-2026">AI — AI and agentic workflow (added bone, 2026)</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>ID</th><th>Cause</th><th>Status</th><th>Witness or test</th><th>Controllable</th></tr>
+</thead>
+<tbody>
+<tr><td>AI-1</td><td>Agent hallucinates a solver keyword or config that passes syntax but is physically wrong</td><td>A</td><td>Executability vs fidelity check; blind review</td><td>Yes</td></tr>
+<tr><td>AI-2</td><td>Wrong boundary conditions, turbulence model or kinetics lifted from an unrelated paper</td><td>A</td><td>Reproduce the source paper’s own result; compare</td><td>Yes</td></tr>
+<tr><td>AI-3</td><td>Benchmark overfit: public scores do not transfer to this plant</td><td>A</td><td>Plant-specific holdout set; blind test</td><td>Yes</td></tr>
+<tr><td>AI-4</td><td>Physical fidelity gap: run converges, result is not physically meaningful</td><td>A</td><td>Compare to measured flame or pilot; fidelity score</td><td>Yes</td></tr>
+<tr><td>AI-5</td><td>Silent model drift: same prompt gives a different answer after a vendor change</td><td>A</td><td>Pin version; monthly regression suite</td><td>Yes</td></tr>
+<tr><td>AI-6</td><td>Provenance loss: no record of prompt, version, config or tool trace</td><td>A</td><td>Stranger reconstruction audit</td><td>Yes</td></tr>
+<tr><td>AI-7</td><td>Instruction conflict: user or peer agent overrides a permit or safety rule</td><td>A</td><td>Conflict injection test; compliance check</td><td>Yes</td></tr>
+<tr><td>AI-8</td><td>Simplification bias: agent drops multiphysics or picks the easy case</td><td>A</td><td>Force a hard multiphysics case with no hint</td><td>Yes</td></tr>
+<tr><td>AI-9</td><td>Tool/MCP mis-selection or silent tool error</td><td>A</td><td>Tool assertion tests; redundant calculation</td><td>Yes</td></tr>
+<tr><td>AI-10</td><td>Operator overreliance and deskilling: the number is accepted because an agent produced it</td><td>A</td><td>Blind wrong-answer test; independent check</td><td>Yes</td></tr>
+<tr><td>AI-11</td><td>Literature extraction error: the paper is misread into the model</td><td>A</td><td>Human check of the cited paper; reproduce its figure</td><td>Yes</td></tr>
+<tr><td>AI-12</td><td>Token or loop blow-up: unbounded planning burns the budget</td><td>A</td><td>Cost cap; step cap; stop rule</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="step-2--the-fishbone-as-a-digraph"><a class="header" href="#step-2--the-fishbone-as-a-digraph">Step 2 — the fishbone as a digraph</a></h2>
+<p>Arrows are causal claims; each carries a sign, a delay and a mechanism. Seven arrows carry most of the story:</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Edge</th><th>From</th><th>To</th><th>Sign</th><th>Delay</th><th>Mechanism</th><th>Status</th></tr>
+</thead>
+<tbody>
+<tr><td>E1</td><td>GA-1 gate miss</td><td>MT-1 Hg in feed</td><td>+</td><td>hours</td><td>Battery/lamp crushed into the pile</td><td>A</td></tr>
+<tr><td>E2</td><td>MT-1</td><td>stack Hg</td><td>+</td><td>minutes</td><td>Hg volatilizes, passes ESP as vapor unless sorbent captures it</td><td>A</td></tr>
+<tr><td>E3</td><td>MT-4 moisture</td><td>net electric output</td><td>−</td><td>minutes</td><td>Latent heat leaves with the flue gas</td><td>M</td></tr>
+<tr><td>E4</td><td>MT-3 chlorine</td><td>ME-5 acid load</td><td>+</td><td>minutes</td><td>PVC → HCl</td><td>A</td></tr>
+<tr><td>E5</td><td>ME-5</td><td>TM-1 corrosion</td><td>+</td><td>months</td><td>HCl/HF attack tubes at dew point</td><td>A</td></tr>
+<tr><td>E6</td><td>ME-4 sorbent dose</td><td>Hg capture</td><td>+</td><td>seconds</td><td>Carbon adsorbs Hg</td><td>A</td></tr>
+<tr><td>E7</td><td>ME-4 sorbent dose</td><td>AR-1 spent sorbent mass</td><td>+</td><td>hours</td><td>The cure becomes a waste stream</td><td>A</td></tr>
+<tr><td>E8</td><td>ME-3 slow quench</td><td>dioxin</td><td>+</td><td>tens of seconds</td><td>De novo formation in 250–450°C</td><td>A</td></tr>
+<tr><td>E9</td><td>MG-3 O&amp;M shortfall</td><td>MN-3 deferred maintenance</td><td>+</td><td>months</td><td>Budget pressure</td><td>A</td></tr>
+<tr><td>E10</td><td>ME-7 ash recipe absent</td><td>AR-4 leachate risk</td><td>+</td><td>years</td><td>Unstabilized soluble salts and metals</td><td>A</td></tr>
+<tr><td>E11</td><td>MN-6 distrust</td><td>EN-10 opposition</td><td>+</td><td>months</td><td>Fear fills the information vacuum</td><td>O</td></tr>
+<tr><td>E12</td><td>TM-6 waste shift</td><td>MT-1/MT-2 load</td><td>+</td><td>years</td><td>Plastics and electronics rise in the stream</td><td>A</td></tr>
+<tr><td>E13</td><td>AI-2, AI-4 simulation error</td><td>design decision</td><td>+</td><td>weeks–months</td><td>A wrong but converged model is accepted as evidence</td><td>A</td></tr>
+<tr><td>E14</td><td>AI-6 provenance loss</td><td>audit failure</td><td>+</td><td>—</td><td>The run cannot be reconstructed by a stranger</td><td>A</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Loops.</strong> The two that govern the design:</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Loop</th><th>Sign</th><th>Gain</th><th>Delay</th><th>Where to break it</th></tr>
+</thead>
+<tbody>
+<tr><td>Mercury-capture loop: sorbent dose → Hg captured → spent sorbent → ash mass → disposal hazard → more sorbent needed</td><td>Reinforcing at the plant, balancing at the town</td><td>High</td><td>hours to years</td><td>Break at the gate (take Hg out before it is burned), and at the ash cell (stabilize the small concentrated stream)</td></tr>
+<tr><td>Budget loop: revenue → maintenance → reliability → revenue</td><td>Reinforcing (vicious or virtuous)</td><td>Moderate</td><td>months</td><td>Bond and ring-fenced O&amp;M reserve; published ledger</td></tr>
+<tr><td>Trust loop: emissions → trust → permit/funding → maintenance → emissions</td><td>Reinforcing</td><td>High</td><td>months</td><td>Open data, advisory group, independent stack test</td></tr>
+<tr><td>Corrosion loop: chlorides → corrosion → leaks → downtime → more start/stop → thermal cycling → more corrosion</td><td>Reinforcing</td><td>Moderate</td><td>months to years</td><td>Gate removal of PVC/salt, corrosion allowance, coupons</td></tr>
+<tr><td>Automation-confidence loop: more automation → fewer human checks → deskilling → fewer errors caught → more trust in automation → more automation</td><td>Reinforcing (vicious)</td><td>High</td><td>months</td><td>Blind holdout validation; rotate human checks; keep manual fallback</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Confounder, mediator, collider — the three roles on this plant.</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Role</th><th>Example here</th><th>What goes wrong if mishandled</th><th>Correct handling</th></tr>
+</thead>
+<tbody>
+<tr><td>Confounder</td><td>Season drives both feed mix (wet yard waste) and plant temperature/output</td><td>You credit the sorbent for an emission change that was seasonal feed</td><td>Record season and feed assay; block by season; compare like with like</td></tr>
+<tr><td>Mediator</td><td>Sorbent dose lies between gate Hg load and stack Hg</td><td>Adjusting for sorbent dose erases the effect of gate control you want to measure</td><td>Do not condition on dose when judging the gate; measure the chain</td></tr>
+<tr><td>Collider</td><td>“Passed the stack test” is caused by both low feed Hg and high sorbent dose</td><td>Looking only at compliant plants makes feed Hg and sorbent dose look negatively related</td><td>Do not select on compliance; include failures and near-misses</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="step-3--candidate-root-causes"><a class="header" href="#step-3--candidate-root-causes">Step 3 — candidate root causes</a></h2>
+<p>The algorithm’s Step 2 question: which cause, removed, takes the problem with it? Named root cause plus falsifier.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>ID</th><th>Candidate root cause</th><th>Causes it removes</th><th>Falsifier (what would show it is not root)</th><th>Removed, does the problem go?</th></tr>
+</thead>
+<tbody>
+<tr><td>RC-1</td><td>Source contamination is not controlled at the gate</td><td>GA-1..6, MT-1..3, MS-1, MN-1</td><td>Gate-controlled feed still exceeds the design Hg/F load</td><td>Largely — the acute Hg/F/Cl load collapses</td></tr>
+<tr><td>RC-2</td><td>Residue fate is undesigned: mixed ash, no stable form, no bond</td><td>AR-1..10, MG-4, MG-8</td><td>Stabilized single stream leaches below limits with passive monitoring</td><td>Largely — the 1,000-year liability is the residue</td></tr>
+<tr><td>RC-3</td><td>The Hg/F mass balance is not measured and closed</td><td>MS-1..8, ME-4, ME-5</td><td>Closed balance still shows no controllable lever</td><td>Partly — you cannot hold a line you cannot see</td></tr>
+<tr><td>RC-4</td><td>Feedstock volume, dryness and LHV are not secured</td><td>GA-3..6, MT-4, MT-5, MT-9, MG-2</td><td>8 t/day dry feed for 30 days from town + contracts</td><td>Yes, for the benefit head</td></tr>
+<tr><td>RC-5</td><td>A particle separator is relied on for molecular pollutants</td><td>ME-4, ME-5, MA-1, MS-6</td><td>Wet ESP inlet already below limit with no sorbent/lime</td><td>Yes, for non-compliance</td></tr>
+<tr><td>RC-6</td><td>Firebox and quench operate outside the destruction window</td><td>ME-1..3, ME-8, MA-5</td><td>Stack dioxin below limit with slow quench and cold zones</td><td>Yes, for dioxin/CO</td></tr>
+<tr><td>RC-7</td><td>Governance lets O&amp;M and closure be deferred</td><td>MG-1..8, MN-3, AR-8</td><td>Ring-fenced bond and 5-year O&amp;M budget survive a bad year</td><td>Yes, for slow decay</td></tr>
+<tr><td>RC-8</td><td>Single points of failure with no redundancy or cold check</td><td>MA-6..9, MN-5, TM-5</td><td>One feeder/operator/sensor failure still passes all limits</td><td>Partly</td></tr>
+<tr><td>RC-9</td><td>Design decisions rest on unvalidated simulation or agent output</td><td>AI-1..11, MS-6</td><td>Independent bench or pilot data confirm the simulation predictions</td><td>Yes, for wrong-design risk</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="completion-test"><a class="header" href="#completion-test">Completion test</a></h2>
+<ul>
+<li>Every row has a status. V0.2: <strong>M</strong> 3, <strong>O</strong> 8, <strong>A</strong> 85, <strong>S</strong> 0 of 96 causes (the 2026 AI pass added 12). The A rows are the Year-1 research tasks, not findings.</li>
+<li>Every leaf is either evidenced, tested or ruled out with a reason. No guesses presented as causes.</li>
+<li>Every degree of the eleven branches is considered; new bones are allowed, missing bones are not papered over.</li>
+</ul>
+<h2 id="the-unknown-leaves--year-1-must-move-these-to-m-or-o"><a class="header" href="#the-unknown-leaves--year-1-must-move-these-to-m-or-o">The unknown leaves — Year 1 must move these to M or O</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Rank</th><th>Unknown</th><th>Test that settles it</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>Feed Hg and F by source, dry basis, 4 seasons</td><td>Assay protocol with spikes and replicates (MS-1)</td></tr>
+<tr><td>2</td><td>Hg species and capture vs sorbent dose</td><td>Bench sorbent-trap test (ME-4)</td></tr>
+<tr><td>3</td><td>HF capture vs lime dose and pH</td><td>Bench scrubber test (ME-5)</td></tr>
+<tr><td>4</td><td>Dioxin formation vs quench rate</td><td>Bench quench profile + dioxin sample (ME-3)</td></tr>
+<tr><td>5</td><td>Ash and sludge leachability at pH 4/7/10</td><td>Leach test per stream (ME-7, AR-7)</td></tr>
+<tr><td>6</td><td>Net electric output vs moisture and LHV</td><td>30-day run or validated model (MT-4, MT-9)</td></tr>
+<tr><td>7</td><td>Metal content and value of bottom ash</td><td>Total metals assay + scrap quote (MT-7, AR-3)</td></tr>
+<tr><td>8</td><td>Feedstock mass available within 15 miles</td><td>Scale data and letters of intent (GA-5)</td></tr>
+<tr><td>9</td><td>Corrosion rate in HCl/HF flue gas</td><td>Coupon test at temperature (MT-6, TM-1)</td></tr>
+<tr><td>10</td><td>Mass balance closure of Hg and F</td><td>Weighbridge + assay campaign (MS-5)</td></tr>
+<tr><td>11</td><td>Physical fidelity of agent-built CFD/FEA on plant cases</td><td>Blind holdout cases against published and pilot data (AI-3, AI-4)</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>A fishbone without a status is a drawing. A fishbone with a test on every leaf is a research programme.</strong></p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../1.Projects/TownWasteToSteam.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../1.Projects/TownWasteToSteamContradictions.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../1.Projects/TownWasteToSteam.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../1.Projects/TownWasteToSteamContradictions.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+        <!-- Livereload script (if served using the cli tool) -->
+        <script>
+            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
+            const socket = new WebSocket(wsAddress);
+            socket.onmessage = function (event) {
+                if (event.data === "reload") {
+                    socket.close();
+                    location.reload();
+                }
+            };
+
+            window.onbeforeunload = function() {
+                socket.close();
+            }
+        </script>
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

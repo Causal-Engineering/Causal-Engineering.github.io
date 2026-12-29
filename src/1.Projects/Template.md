@@ -2,6 +2,8 @@
 
 *This landing page will feature a list of ongoing **PROJECTS.** We will develop a template after we have experience with several examples.*
 
+Foundations worked example: [The 2,500-Person Power Plant](./TownWasteToSteam.md) — the full causal-engineering method, with the multi-person, multi-agent, multi-terminal workflow.
+
 A Project is the start of a bigger development commitment and the basis of the P.A.R.A. method of the [*Building a Second Brain* (BASB)](https://fortelabs.com/blog/category/building-a-second-brain/) methodology. The BASB method systematically manages information differently than just notetaking apps ... **PROJECTS**, have goals, reqmts and deadlines ... **AREAS** are about roles/responsibilities or obligations or capabilities that need to be earnestly developed ... **RESOURCES**, mostly finished AREAS, but also ongoing interests, assets, future inspiration, may req continual maintenance and refactoring but, for now, are *backburner*able  ... **ARCHIVES**, inactive matl from P A R that shouldn't be used, except for informational purposes.
 
 We will rely upon the GitHub Discussion and Issue functionality, BEFORE graduating something to "Project" status ... when something becomes a Project on GitHub, it will simultaneously become a PROJECT in our P.A.R.A. hierarchy.

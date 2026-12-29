@@ -1,0 +1,384 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>Contradictions and Matrix Cells — The Case - Improvement Of Applied Curiosity Discipline</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-f2167103.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-f2c690bc.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Improvement Of Applied Curiosity Discipline</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="contradictions--the-2500-person-power-plant"><a class="header" href="#contradictions--the-2500-person-power-plant">Contradictions — The 2,500-Person Power Plant</a></h1>
+<p><em>Paper 2 of the case: improving one parameter worsens another; the matrix cells point to the inventive principles; resolve, don’t compromise.</em></p>
+<p>Case index: <a href="./TownWasteToSteam.html">The 2,500-Person Power Plant</a> · <a href="./TownWasteToSteamIshikawa.html">Ishikawa</a> · <a href="./TownWasteToSteamFMEA.html">FMEA</a> · <a href="./TownWasteToSteam40Principles.html">40 Principles Applied</a></p>
+<h2 id="step-0--the-precondition"><a class="header" href="#step-0--the-precondition">Step 0 — the precondition</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>Test</th><th>If fail</th></tr>
+</thead>
+<tbody>
+<tr><td>0</td><td>Do I love God above all else?</td><td>STOP. A contradiction is not a clever puzzle; it is a place where the town pays for an engineer’s shortcut or a false compromise.</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="two-different-40s--read-this-first"><a class="header" href="#two-different-40s--read-this-first">Two different 40s — read this first</a></h2>
+<ul>
+<li><strong>Causal-engineering 40</strong> (numbered 1–40 in <a href="../2.Areas/00_40Principles.html">40 Principles of Causal Engineering</a>, and applied in <a href="./TownWasteToSteam40Principles.html">40 Principles Applied</a>) is the general method: counterfactual, extremes, tease/twist/torture, FMEA, digraphs, waste.</li>
+<li><strong>TRIZ inventive 40</strong> (numbered 1–40 in the classical contradiction matrix: 1 Segmentation, 2 Taking out, … 35 Transformation of properties, … 40 Composite materials) is what the matrix cells return.</li>
+</ul>
+<p>Numbers in this file are <strong>TRIZ</strong> numbers. Numbers in the FMEA’s action column are the <strong>causal-engineering</strong> set. Same digits, different books; a reader who mixes them will draw the wrong conclusion twice.</p>
+<h2 id="the-39-parameters-that-matter-here"><a class="header" href="#the-39-parameters-that-matter-here">The 39 parameters that matter here</a></h2>
+<p>Only the parameters this case actually uses; the rest of the 39 stay on the shelf.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>TRIZ #</th><th>Parameter</th><th>What it means on this plant</th></tr>
+</thead>
+<tbody>
+<tr><td>13</td><td>Stability of composition</td><td>Does the ash/Hg/F stream stay in one chemical form for 1,000 years?</td></tr>
+<tr><td>14</td><td>Strength</td><td>Alloy and refractory life in hot HCl/HF gas</td></tr>
+<tr><td>17</td><td>Temperature</td><td>Firebox ≥850°C, quench &lt;200°C; no 250–450°C soak</td></tr>
+<tr><td>19</td><td>Use of energy by moving object</td><td>Parasitic power: fans, pumps, ESP, sorbent handling</td></tr>
+<tr><td>22</td><td>Loss of energy</td><td>Moisture, condenser, pressure drop, unburned carbon</td></tr>
+<tr><td>23</td><td>Loss of substance</td><td>Ash, char, sorbent, sludge sent to landfill or lost</td></tr>
+<tr><td>25</td><td>Loss of time</td><td>Downtime, start-up, sampling delays, permit delay</td></tr>
+<tr><td>26</td><td>Quantity of substance</td><td>Tonnes per day processed; kg of sorbent/lime per tonne</td></tr>
+<tr><td>27</td><td>Reliability</td><td>Availability, single points of failure</td></tr>
+<tr><td>28</td><td>Measurement accuracy</td><td>Hg, F, flow, temperature, mass balance</td></tr>
+<tr><td>30</td><td>Object-generated harmful factors</td><td>Hg, HF, HCl, SO₂, NOₓ, dioxins, PM, lead, cadmium, leachate</td></tr>
+<tr><td>32</td><td>Ease of manufacture</td><td>Capital cost, complexity of building and running</td></tr>
+<tr><td>33</td><td>Ease of operation</td><td>Can a three-person crew run it a cold Tuesday night?</td></tr>
+<tr><td>34</td><td>Ease of repair</td><td>Mean time to repair; replaceable modules</td></tr>
+<tr><td>35</td><td>Adaptability / versatility</td><td>Feed mix changes with season and town habits</td></tr>
+<tr><td>36</td><td>Device complexity</td><td>Number of unit operations and instruments</td></tr>
+<tr><td>38</td><td>Extent of automation</td><td>CEMS feedback, interlocks, unattended operation</td></tr>
+<tr><td>39</td><td>Productivity</td><td>Tonnes per hour and net kWh per tonne</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="the-contradictions"><a class="header" href="#the-contradictions">The contradictions</a></h2>
+<p>The matrix cell was looked up for each pair (classical Altshuller 39×39, 2-of-3 transcription; cell values checked against the machine copy). “Resolution” is what this plant does with the principles, not a recital of the principle name.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>ID</th><th>Improve →</th><th>Worsen →</th><th>TRIZ params</th><th>Matrix cell (TRIZ principles)</th><th>Resolution in this plant</th><th>Test</th></tr>
+</thead>
+<tbody>
+<tr><td>C1</td><td>Throughput</td><td>Harmful emissions</td><td>39 → 30</td><td>22, 35, 13, 24 (Blessing in disguise; Transformation of properties; The other way round; Intermediary)</td><td>35: turn Hg/F into particles/salts before collection; 24: sorbent + lime as intermediary; 13: cap at 10 t/day and sell cleanliness over extra tonnes; 22: hazard becomes a product spec (clean char, CaF2)</td><td>Stack Hg/HF/dioxin at 80, 100, 110% feed; confirm the cap</td></tr>
+<tr><td>C2</td><td>Less harmful factors</td><td>Less energy lost</td><td>30 → 22</td><td>21, 22, 35, 2 (Skipping; Blessing in disguise; Transformation of properties; Taking out)</td><td>2: take batteries, lamps, PVC/PTFE out at the gate so less gas cleaning is needed; 22: recover pressure-drop heat to dry feed; 35: dry sorbent before the wet ESP; 21: skip stages that earn nothing</td><td>Parasitic load per tonne; removal vs energy</td></tr>
+<tr><td>C3</td><td>Less harmful factors</td><td>Less energy use</td><td>30 → 19</td><td>1, 24, 6, 27 (Segmentation; Intermediary; Universality; Cheap short-living objects)</td><td>1: capture a small concentrated Hg/F stream, not all the gas; 24: sorbent; 6: one carbon/biochar sorbent for Hg and dioxins; 27: make sorbent from own char, cheap and disposable</td><td>kg sorbent per tonne; capture vs dose</td></tr>
+<tr><td>C4</td><td>Measurement accuracy</td><td>Device complexity</td><td>28 → 36</td><td>27, 35, 10, 34 (Cheap short-living objects; Transformation of properties; Preliminary action; Discarding and recovering)</td><td>27: sorbent traps and indicator tubes for frequent checks instead of a gold-plated CEMS; 34: extractive sampling that returns gas; 10: pre-calibrated, spiked QA samples; 35: validated proxy variables (T, pH, flow)</td><td>Trap vs certified CEMS round-robin</td></tr>
+<tr><td>C5</td><td>Reliability</td><td>Device complexity</td><td>27 → 36</td><td>13, 35, 1 (The other way round; Transformation of properties; Segmentation)</td><td>1: modular gas train with isolation and parallel feeders; 13: design for failure so a single fault fails safe and visible; 35: corrosion-resistant materials</td><td>Single-fault test matrix; availability</td></tr>
+<tr><td>C6</td><td>Ease of repair</td><td>Device complexity</td><td>34 → 36</td><td>35, 1, 13, 11 (Transformation of properties; Segmentation; The other way round; Beforehand cushioning)</td><td>11: spare feeders, electrodes, bags; 1: replaceable cartridges/skids; 13: pull the module, not the plant; 35: material choice</td><td>MTTR under 4 h; spares audit</td></tr>
+<tr><td>C7</td><td>Adaptability to variable waste</td><td>Measurement accuracy</td><td>35 → 28</td><td>35, 5, 1, 10 (Transformation of properties; Merging; Segmentation; Preliminary action)</td><td>5: blend and homogenise to a target; 1: separate sources and assay each; 10: dry and test before the run; 35: tune gas train to measured load</td><td>Step-change feed trials; assay vs response</td></tr>
+<tr><td>C8</td><td>Less loss of substance (ash kept out of landfill)</td><td>Device complexity</td><td>23 → 36</td><td>35, 10, 28, 24 (Transformation of properties; Preliminary action; Mechanics substitution; Intermediary)</td><td>35: stabilise ash into a mineral monolith; 24: char → activated carbon for own Hg capture; 10: sort at the gate before burning; 28: magnet/eddy-current only where costed</td><td>Leach test; cost per tonne; recovered value</td></tr>
+<tr><td>C9</td><td>Less loss of substance</td><td>Less loss of energy</td><td>23 → 22</td><td>35, 27, 2, 31 (Transformation of properties; Cheap short-living objects; Taking out; Porous materials)</td><td>2: take clean char and ferrous out before they become mixed ash; 31: porous biochar/activated carbon; 27: cheap single-use sorbent; 35: stable mineral product</td><td>Energy per tonne vs product value</td></tr>
+<tr><td>C10</td><td>Less harmful factors</td><td>Ease of manufacture / cost</td><td>30 → 32</td><td>24, 35, 2 (Intermediary; Transformation of properties; Taking out)</td><td>2: source control at the gate — the cheapest control; 24: one sorbent injection reactor instead of many stages; 35: convert Hg/F to stable solids</td><td>Cost per kg pollutant captured; capex review</td></tr>
+<tr><td>C11</td><td>Stability of composition (ash, 1,000 yr)</td><td>Device complexity</td><td>13 → 36</td><td>2, 35, 22, 26 (Taking out; Transformation of properties; Blessing in disguise; Copying)</td><td>2: isolate the small toxic fraction (spent sorbent/sludge) from clean char; 35: HgS/cement matrix, CaF2; 22: clean char becomes biochar/activated carbon; 26: copy a proven hazardous-waste monofill</td><td>Accelerated leach; mineralogy; third-party review</td></tr>
+<tr><td>C12</td><td>Stability of composition</td><td>Ease of manufacture / cost</td><td>13 → 32</td><td>35, 19 (Transformation of properties; Periodic action)</td><td>35: convert soluble salts/metals to insoluble phases; 19: annual monolithic inspection and leach test, batch certification</td><td>Annual test; pass/fail</td></tr>
+<tr><td>C13</td><td>Ease of operation</td><td>Measurement accuracy</td><td>33 → 28</td><td>25, 13, 2, 34 (Self-service; The other way round; Taking out; Discarding and recovering)</td><td>25: operator-run sample/check station; 2: take manual sampling out of the night path; 13: measure the effect (stack, leach) not the defect; 34: return or discard the sample cleanly</td><td>Operator check vs lab; night audit</td></tr>
+<tr><td>C14</td><td>Automation</td><td>Reliability</td><td>38 → 27</td><td>11, 27, 32 (Beforehand cushioning; Cheap short-living objects; Color changes)</td><td>11: manual fallback, UPS, redundant sensors; 27: cheap redundant sensors; 32: visible status at the panel</td><td>Instrument-failure drill</td></tr>
+<tr><td>C15</td><td>Temperature for destruction</td><td>Less loss of energy</td><td>17 → 22</td><td>21, 17, 35, 38 (Skipping; Another dimension; Transformation of properties; Accelerated oxidation)</td><td>38: staged combustion/secondary air; 21: skip heat recovery inside the 250–450°C window — quench rapidly; 17: hold 850°C/2 s in the firebox; 35: catalytic/adsorptive polish</td><td>Dioxin vs quench rate; stack test</td></tr>
+<tr><td>C16</td><td>Less loss of substance</td><td>Less harmful factors</td><td>23 → 30</td><td>33, 22, 30, 40 (Parameter changes; Blessing in disguise; Flexible shells/thin films; Composite materials)</td><td>33: control pH/redox so F stays CaF2 and metals stay insoluble; 30: capped, lined cells; 40: cement/pozzolan composite; 22: sell clean char or aggregate where tests pass</td><td>Leach at pH 4/7/10, 12 weeks</td></tr>
+<tr><td>C17</td><td>More substance processed</td><td>Less harmful factors</td><td>26 → 30</td><td>35, 33, 29, 31 (Transformation of properties; Parameter changes; Pneumatics and hydraulics; Porous materials)</td><td>33: feed specification (Hg &lt; X, F &lt; Y, moisture &lt; Z) as a contract parameter; 31: porous sorbent; 29: pneumatic feed/sorbent handling; 35: dry and size the feed</td><td>Accept/reject log; contract spec</td></tr>
+<tr><td>C18</td><td>Productivity</td><td>Reliability</td><td>39 → 27</td><td>1, 35, 10, 38 (Segmentation; Transformation of properties; Preliminary action; Accelerated oxidation)</td><td>1: parallel feeders and isolatable modules; 10: pre-dry, pre-mix, pre-test; 35: wear-resistant materials; 38: burn the tar before it reaches the boiler</td><td>Availability after 500 h</td></tr>
+<tr><td>C19</td><td>Strength</td><td>Device complexity</td><td>14 → 36</td><td>2, 13, 25, 28 (Taking out; The other way round; Self-service; Mechanics substitution)</td><td>2: put the corrosion attack on a replaceable coupon/liner; 28: sacrifice the cheap part instead of a thick exotic wall; 13: let the cheap part fail first; 25: self-checking thickness</td><td>Coupon rate; cost per year</td></tr>
+<tr><td>C20</td><td>More substance processed</td><td>Less loss of time</td><td>26 → 25</td><td>35, 38, 18, 16 (Transformation of properties; Accelerated oxidation; Mechanical vibration; Partial or excessive actions)</td><td>35: quick dry/mix; 38: fast start-up burner and O2; 16: over-dose sorbent during upsets; 18: vibrators on hoppers</td><td>Start-up time; upset recovery time</td></tr>
+<tr><td>C21</td><td>Extent of automation (AI agents)</td><td>Measurement accuracy</td><td>38 → 28</td><td>28, 26, 10, 34 (Mechanics substitution; Copying; Preliminary action; Discarding and recovering)</td><td>28: the agent must call the deterministic solver, not reason the flow; 26: copy validated benchmark cases into the plant’s own suite; 10: pre-register the validation case before the run; 34: discard any run that fails the fidelity check</td><td>Blind holdout case; report executability and physical fidelity separately (F-46, F-47)</td></tr>
+<tr><td>C22</td><td>Speed</td><td>Reliability</td><td>9 → 27</td><td>11, 35, 27, 28 (Beforehand cushioning; Transformation of properties; Cheap short-living objects; Mechanics substitution)</td><td>11: checkpoint every stage with fallback to manual; 28: real solver, not LLM arithmetic; 27: cheap disposable sandbox runs; 35: convert outputs to typed files with checks</td><td>Inject a bad config mid-chain; time to recover (F-49, F-55)</td></tr>
+<tr><td>C23</td><td>Speed</td><td>Measurement accuracy</td><td>9 → 28</td><td>28, 32, 1, 24 (Mechanics substitution; Color changes; Segmentation; Intermediary)</td><td>28: deterministic post-processing and metrics; 1: split generation and checking into separate agents and sessions; 24: file-mediated intermediate results; 32: visible status flags on provenance</td><td>Same case on two agent stacks; compare metrics and traces (F-46, F-50)</td></tr>
+<tr><td>C24</td><td>Productivity</td><td>Measurement accuracy</td><td>39 → 28</td><td>1, 10, 34, 28 (Segmentation; Preliminary action; Discarding and recovering; Mechanics substitution)</td><td>1: cap each agent to one stage; 10: pre-register objective and tolerances; 34: unverified runs never enter the results; 28: actual solver does the number-crunching</td><td>Cost per accepted result, not per generated result (F-55)</td></tr>
+<tr><td>C25</td><td>Extent of automation</td><td>Difficulty of detecting and measuring</td><td>38 → 37</td><td>34, 27, 25 (Discarding and recovering; Cheap short-living objects; Self-service)</td><td>34: keep a reference case and compare every run; 27: cheap frequent verification runs; 25: agent self-checks against the reference before a human sees it</td><td>The agent must fail a known-bad case and say why (F-51, F-53)</td></tr>
+<tr><td>C26</td><td>Loss of information</td><td>Reliability</td><td>24 → 27</td><td>10, 28, 23 (Preliminary action; Mechanics substitution; Feedback)</td><td>10: write model, prompt, config and seed before the run; 28: execute in tools and log, not in memory; 23: solver feedback feeds the next step</td><td>A stranger reconstructs the result from files, not from chat (F-50)</td></tr>
+<tr><td>C27</td><td>Adaptability / versatility</td><td>Reliability</td><td>35 → 27</td><td>35, 13, 8, 24 (Transformation of properties; The other way round; Anti-weight; Intermediary)</td><td>35: transform outputs into typed data; 13: reverse the test — ask what would make the model wrong; 8: cheap failure in the sandbox, forbidden at the plant; 24: an independent verifier agent</td><td>Model change or new feed: rerun the validation suite (F-49, F-57)</td></tr>
+<tr><td>C28</td><td>Ease of operation</td><td>Reliability</td><td>33 → 27</td><td>17, 27, 8, 40 (Another dimension; Cheap short-living objects; Anti-weight; Composite materials)</td><td>17: add a second verification dimension — the physical bench, not just code execution; 27: cheap repeated runs; 40: composite human + agent + solver role chain; 8: make the wrong path heavier than the right one</td><td>A wrong answer is caught by an independent physical test (F-54, F-57)</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="what-the-cells-say--principle-frequency"><a class="header" href="#what-the-cells-say--principle-frequency">What the cells say — principle frequency</a></h2>
+<p>Across these twenty-eight cells there are 105 principle references. The ranking is the matrix’s advice to this design:</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Rank</th><th>TRIZ principle</th><th>Appearances</th><th>Where it lands in the plant</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>35 Transformation of properties</td><td>17</td><td>Convert Hg/F/Cl to solids (sorbent, CaF2, HgS), condition ash, turn waste heat and waste char into inputs</td></tr>
+<tr><td>2</td><td>1 Segmentation; 27 Cheap short-living objects; 10 Preliminary action; 28 Mechanics substitution</td><td>7 each</td><td>Modular gas train and agent stages; disposable sorbent and sorbent traps; pre-sort/pre-dry/pre-register; let the deterministic solver compute</td></tr>
+<tr><td>3</td><td>13 The other way round; 24 Intermediary; 2 Taking out</td><td>6 each</td><td>Design for failure; sorbent/lime between firebox and ESP; gate removal of batteries, lamps, e-waste, PVC, PTFE</td></tr>
+<tr><td>4</td><td>34 Discarding and recovering</td><td>5</td><td>Discard runs that fail the fidelity check; recover sample and heat</td></tr>
+<tr><td>5</td><td>22 Blessing in disguise</td><td>4</td><td>Hazard becomes a product spec; clean char → biochar/AC; pressure-drop heat → drying</td></tr>
+<tr><td>6</td><td>11 Beforehand cushioning; 25 Self-service; 38 Accelerated oxidation</td><td>3 each</td><td>Spares and manual fallback; operator-run checks; staged combustion and tar burn-out</td></tr>
+<tr><td>7</td><td>21 Skipping, 31 Porous materials, 26 Copying, 32 Color changes, 17 Another dimension, 33 Parameter changes, 40 Composite materials, 8 Anti-weight</td><td>2 each</td><td>Fast quench; porous sorbent; copy a proven monofill; visible status flags; second verification dimension; feed parameter spec; cement/pozzolite composite; cheap sandbox failures</td></tr>
+<tr><td>8</td><td>6, 5, 19, 30, 29, 18, 16, 23</td><td>1 each</td><td>Universality, merging, periodic action, flexible liners, pneumatics, vibration, over-dose at upset, feedback</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Reading.</strong> The matrix does not say “build a bigger scrubber.” It says the contradictions of this plant are resolved by <strong>changing the chemical/physical state of the pollutants (35)</strong>, <strong>taking the small dangerous fraction out early (2)</strong> and <strong>putting an intermediary in the path (24)</strong>. That is the design thesis, derived from the matrix rather than from a vendor brochure. <strong>35 appears in 17 of 28 cells</strong> — a warning that every problem here is a phase/chemistry problem wearing a mechanical costume.</p>
+<p><strong>The agentic cells (C21–C28) say something different and specific:</strong> their top principle is <strong>28 Mechanics substitution (5 appearances)</strong> — let a real solver, meter, or tool do the calculation instead of letting the language model reason it. Then 10 Preliminary action, 34 Discarding and recovering and 27 Cheap short-living objects (3 each): pre-register the test, throw away failed runs, and keep verification cheap. The matrix is telling us that the fix for an AI workflow is not a bigger model; it is more real tools and more discardable checks.</p>
+<h2 id="physical-contradictions--both-a-and-not-a"><a class="header" href="#physical-contradictions--both-a-and-not-a">Physical contradictions — both A and not-A</a></h2>
+<p>A technical contradiction has two parameters; a physical contradiction says the same thing must be both. These need separation in space, time, condition or scale, not a matrix cell.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>ID</th><th>The thing must be</th><th>And must be</th><th>Separation</th><th>How the plant does it</th></tr>
+</thead>
+<tbody>
+<tr><td>P1</td><td>Ash is a resource (char, metals, aggregate)</td><td>Ash is a hazardous waste</td><td><strong>Space</strong></td><td>Separate clean char (bottom, low metals) from fly ash + spent sorbent + sludge; only the tested clean stream is a product</td></tr>
+<tr><td>P2</td><td>Waste is fuel</td><td>Waste is excluded</td><td><strong>Space / condition</strong></td><td>Gate: batteries, lamps, e-waste, PVC/PTFE out before the furnace; the remaining stream is fuel</td></tr>
+<tr><td>P3</td><td>Flue gas is hot (destroy dioxins)</td><td>Flue gas is cold (stop dioxin formation)</td><td><strong>Time</strong></td><td>850°C for 2 s, then rapid quench below 200°C; no heat recovery in the 250–450°C window</td></tr>
+<tr><td>P4</td><td>Hg must be captured (more sorbent)</td><td>Ash must be small and stable (less sorbent)</td><td><strong>Space / condition</strong></td><td>Capture in a small dedicated sorbent stream; build the sorbent from own char; stabilize that stream alone</td></tr>
+<tr><td>P5</td><td>Plant must be cheap</td><td>Plant must be clean</td><td><strong>Scale / time / condition</strong></td><td>10 t/day, phase the build, gate control first (cheapest), pay for gas cleaning where it buys the permit</td></tr>
+<tr><td>P6</td><td>The agent must be fast and autonomous</td><td>Every claim must be cold-verified and attributable</td><td><strong>Time / role / condition</strong></td><td>Produce and verify in separate sessions/agents; a human signs; promote only after a blind holdout; file-mediated provenance</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="honest-cells"><a class="header" href="#honest-cells">Honest cells</a></h2>
+<ul>
+<li>An <strong>empty cell</strong> is a research task, not a licence to invent a number. The rule is to reason directly from the 40 principles, write the move as an inference, and give it a test like any other.</li>
+<li>Three near-miss pairs from a first pass gave weak or irrelevant cells and were dropped; only pairs that earn their place are listed above.</li>
+<li>The matrix is asymmetric: 30→23 gives 33, 22, 19, 40 while 23→30 gives 33, 22, 30, 40. The direction you name the contradiction in changes the advice. Name both, keep the one that matches the real trade-off.</li>
+<li>No cell is evidence. The cell is a <strong>seeded analogy</strong>; the test column is the evidence. A cell that fails its test twice is deleted from our working matrix.</li>
+</ul>
+<p><strong>A contradiction resolved by a clever compromise is a compromise. A contradiction resolved by separating space, time or condition is a design.</strong></p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../1.Projects/TownWasteToSteamIshikawa.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../1.Projects/TownWasteToSteamFMEA.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../1.Projects/TownWasteToSteamIshikawa.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../1.Projects/TownWasteToSteamFMEA.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+        <!-- Livereload script (if served using the cli tool) -->
+        <script>
+            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
+            const socket = new WebSocket(wsAddress);
+            socket.onmessage = function (event) {
+                if (event.data === "reload") {
+                    socket.close();
+                    location.reload();
+                }
+            };
+
+            window.onbeforeunload = function() {
+                socket.close();
+            }
+        </script>
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

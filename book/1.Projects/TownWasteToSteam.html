@@ -1,0 +1,657 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>The 2,500-Person Power Plant — Foundations in Practice - Improvement Of Applied Curiosity Discipline</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-f2167103.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-f2c690bc.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Improvement Of Applied Curiosity Discipline</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="the-2500-person-power-plant"><a class="header" href="#the-2500-person-power-plant">The 2,500-Person Power Plant</a></h1>
+<p><em>A worked example of causal engineering for a skeptical reader: one town, one waste stream, one thousand years, and a team of people and agents on separate terminals.</em></p>
+<p><strong>The plant is the test case. The method is the deliverable. This document asks a skeptic to approve a 30-day, one-artifact pilot — not a $4–12M plant.</strong></p>
+<p><strong>Short version for a skeptic:</strong> read §2 (what it caught), §4 (how a multi-person, multi-agent, multi-terminal team runs it), §7 (how to test the method), §8 (the 30-day ask). The rest is the record.</p>
+<p>Foundations: <a href="../Manifesto.html">I don’t need ME!</a> · <a href="./TRIZ%20Strategy.html">TRIZ Implementation Strategy</a> · <a href="./CausalEngineeringTheoryBackgrounder.html">Causal Engineering Data Framework</a> · <a href="../2.Areas/00_40Principles.html">40 Principles of Causal Engineering</a></p>
+<p>Evidence papers: <a href="./TownWasteToSteamIshikawa.html">Full Ishikawa</a> · <a href="./TownWasteToSteamContradictions.html">Contradictions and matrix cells</a> · <a href="./TownWasteToSteamFMEA.html">FMEA</a> · <a href="./TownWasteToSteam40Principles.html">40 Principles Applied</a> · <a href="./TownWasteToSteamAIAgents.html">AI and Agentic Engineering (41-paper annotated bibliography)</a></p>
+<h2 id="step-0--the-precondition"><a class="header" href="#step-0--the-precondition">Step 0 — the precondition</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>Test</th><th>If fail</th></tr>
+</thead>
+<tbody>
+<tr><td>0</td><td>Do I love God above all else?</td><td>STOP. A method in the hands of a proud man becomes a machine for justifying what he already wanted. The town is not a stage.</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="preface--for-the-skeptic"><a class="header" href="#preface--for-the-skeptic">Preface — for the skeptic</a></h2>
+<p>Most method documents are advertisements for a vocabulary. This one is a worked example that can be checked line by line.</p>
+<p>The problem is ordinary and nasty: a town of 2,500 wants to turn up to 10 tonnes a day of carbonaceous waste into electricity with a steam turbine and an electrostatic gas-cleaning train, while leaving less mercury, fluoride and long-lived hazard to its descendants than the landfill and grid it uses now. Real money, real permits, real groundwater, real people who will read about it at the town meeting.</p>
+<p>We ran the full causal-engineering loop on it: boundary and objective first, a full Ishikawa with a status and a test on every cause, contradictions looked up in the classical TRIZ matrix, an FMEA whose every row imports an Ishikawa cause, all forty causal-engineering principles applied, the agentic workflow that the 2020–2026 literature now makes possible, and a 1,000-year residue ledger with a mass, a chemical form and a fate for every stream.</p>
+<p>The rest of this document states what the method caught, how a multi-person, multi-agent, multi-terminal team actually runs it, how the ash decision falls out of the objective, how to try the method in 30 days, and what would prove it wrong.</p>
+<p><strong>What this is not:</strong> it is not a promise of 1,000-year certainty; not a claim that AI is trustworthy; not a substitute for pilot tests, counsel, the regulator, the insurer or the town. Every number marked <strong>A</strong> is an assumption with a named test. Every number marked <strong>M</strong> is measured; anything else is not evidence.</p>
+<h2 id="1-the-problem-in-one-page"><a class="header" href="#1-the-problem-in-one-page">1. The problem in one page</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Item</th><th>v0.1 target</th><th>Grade</th></tr>
+</thead>
+<tbody>
+<tr><td>Town</td><td>2,500 residents, ~1,000 households</td><td>M (census)</td></tr>
+<tr><td>Design throughput</td><td>10 t/day as received, <strong>hard cap 10.0</strong></td><td>A — 4-season survey</td></tr>
+<tr><td>Feedstock</td><td>~2.5–3.5 t/day own MSW + contracted wood, yard, paper, ag residue within ~15 miles</td><td>A — scale records, LOIs</td></tr>
+<tr><td>Thermal input</td><td>~1.1–1.4 MWth at 8–12 MJ/kg as received</td><td>A — assay</td></tr>
+<tr><td>Gross / net electric</td><td>200–300 kWe gross; 150–250 kWe net at 18–25% steam efficiency</td><td>A — cycle model, turbine quote</td></tr>
+<tr><td>Steam</td><td>~1.5–2 t/h, 20–40 bar, 350–400°C</td><td>A — vendor, Y2</td></tr>
+<tr><td>Gas train</td><td>850°C / 2 s firebox → rapid quench &lt; 200°C → dry lime + sorbent → baghouse → wet ESP (alkaline) → CEMS → stack</td><td>Design</td></tr>
+<tr><td>Residues</td><td>1.5–2.8 t/day solids (15–28% of feed), three streams</td><td>A — assays</td></tr>
+<tr><td>CapEx</td><td>Order $4–12M placeholder</td><td>A — replaced by quotes Y2–Y3</td></tr>
+<tr><td>Staff</td><td>1 manager, 3–4 operators, 1 maintenance</td><td>Plan</td></tr>
+<tr><td>Regulatory class</td><td>Very small municipal waste combustion unit (&lt;35 t/day); the 2025 OSWI rule splits at 10 t/day; confirm with counsel</td><td>A — counsel, Y1</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>The flowsheet.</strong></p>
+<pre><code>waste shed → gate/pre-sort → shred/dry → pyrolysis/gasifier → boiler → steam turbine → 12.47 kV grid
+                                   ↘ char → gasifier or clean char/AC      ↘ flue gas → quench → lime + sorbent
+                                                                                    → baghouse → wet ESP → CEMS → stack
+ash + fly ash + spent sorbent + scrubber sludge → leach test → product / stabilized monofill → groundwater → 1,000 years
+</code></pre>
+<p><strong>Four facts that decide the design before any calculation:</strong></p>
+<ol>
+<li><strong>An ESP moves particles, not molecules.</strong> Vapor-phase Hg and HF pass a dry ESP unless they are first made into particles or dissolved. The gas train is chemistry → sorbent → electrostatics, not “ESP at the end”.</li>
+<li><strong>The town’s own waste is ~2.5–3.5 t/day, not 10.</strong> The other ~7 t/day must be contracted before steel is bought. Feedstock is the project; the reactor is downstream of it.</li>
+<li><strong>10 t/day sits on a regulatory line</strong> (40 CFR 60 subpart EEEE, 2025 amendments; a very small municipal waste combustion unit is &lt;35 t/day, and the tables split at ≤10 t/day — counsel to confirm the exact table and dates). The cap is a design decision, not an accident.</li>
+<li><strong>The small steam turbine is the efficiency risk.</strong> At 200–300 kWe gross, parasitic load and moisture can eat the net output; the first energy model has to show ≥ 150 kWe net or the project fails early.</li>
+</ol>
+<h2 id="1b-the-objective--who-receives-the-value"><a class="header" href="#1b-the-objective--who-receives-the-value">1b. The objective — who receives the value</a></h2>
+<p>Value is defined by the receiver (principle 36). There are three receivers, and they do not want the same thing:</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Receiver</th><th>Gets</th><th>Must not get</th></tr>
+</thead>
+<tbody>
+<tr><td>The 2,500 residents now</td><td>Net electricity (order 1,500–2,200 MWh/yr), waste service, heat, local income, resilience, fewer truck miles</td><td>Hg, F, dioxins, PM, odour, noise, higher bills, a plant that is a political grenade</td></tr>
+<tr><td>Their descendants at 1,000 years</td><td>A closed, documented, stable residue, a funded bond, a ledger they can read</td><td>A leaking cell, a pump that needs an operator who no longer exists, an unlabelled pile of Hg-laden sludge</td></tr>
+<tr><td>The town as a body</td><td>A lawful, insurable, auditable asset the next council can run or close</td><td>An unfunded liability, an obsolete proprietary design, a vendor lock, a hidden subsidy</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Objective (lexicographic, not a weighted average — some things are not traded for money):</strong></p>
+<ol>
+<li><strong>Hard floor.</strong> Meet every permit limit at the stack and every leachate/water limit at the ash cell, with ≥ 2× margin; no off-site pathway above the applicable limit.</li>
+<li><strong>Maximise B_now.</strong> Net kWh/yr + tonnes of waste handled + dollars kept in town + jobs + optionality, measured per resident and per tonne of feed.</li>
+<li><strong>Minimise H_1000.</strong> Kg of Hg, mobile F, Cd, Pb and dioxins left in a mobile or leachable form, with <strong>no discount rate</strong> across the 1,000 years.</li>
+<li><strong>Minimise</strong> cost per tonne and per MWh, complexity, single points of failure.</li>
+<li><strong>Prefer</strong> what is reversible, observable, repairable and can be handed to a stranger.</li>
+</ol>
+<p><strong>Two rules that settle most decisions:</strong> the <strong>1,000-year test</strong> — if the town had no budget after the bond ran out, what is still in the ground? Answer: the smallest mass of the most stable chemical form, in the smallest volume, in the driest place, with the least active maintenance. The <strong>descendants test</strong> — every residue stream has a named chemical form and a number. <strong>The counterfactual</strong> is county landfill + grid + current recycling, measured; if the plant cannot beat that on the same ledger, do not build it.</p>
+<h2 id="2-what-the-method-caught"><a class="header" href="#2-what-the-method-caught">2. What the method caught</a></h2>
+<p>This is the part a skeptic should test. None of these came out of a slogan; each came out of a row in one of the evidence papers.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>Without this method</th><th>What the record forced</th><th>Where to check</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>“Put an ESP at the end; it cleans the smoke.”</td><td>ESPs capture particles, not vapor-phase Hg or HF. Chemistry (lime) and sorbent must precede the wet ESP. Test is a stack test plus a closed Hg/F balance.</td><td>C1–C3; F-16, F-17, F-23</td></tr>
+<tr><td>2</td><td>“Burn garbage, separate and sell the metals from the ash.”</td><td>At 10 t/day a metals-recovery line is likely net-negative (A: assay + scrap quote needed): rough order 75 kg Fe/day ($8–22) and 30 kg mixed non-ferrous/day ($15–60) before separation losses, versus $0.5–2M capex plus labour, dust control and a Hg/Pb-contaminated product stream. The cheap separation is the <strong>gate</strong>, not the ash plant.</td><td>C8, C10; F-28; AR-3; RC-1</td></tr>
+<tr><td>3</td><td>Size the plant at 12–15 t/day “to be safe”.</td><td>10 t/day is a legal class boundary and a cost cliff. Cap at 10.0, prove the feed, verify the classification with counsel before sizing equipment.</td><td>C17; F-43</td></tr>
+<tr><td>4</td><td>Recover heat across the whole gas cool-down.</td><td>Dioxins re-form in the 250–450°C window. 850°C for 2 s, then rapid quench below 200°C; no heat recovery in that window; test dioxin at the quench outlet.</td><td>C15; F-10, F-11</td></tr>
+<tr><td>5</td><td>Assume the town’s waste fills the plant.</td><td>Town MSW is only ~2.5–3.5 t/day. Contract ≥ 8 t/day of wood/yard/ag within 15 miles or the plant fails on feedstock, not on technology.</td><td>RC-4; F-44; GA-5</td></tr>
+<tr><td>6</td><td>Feed whatever comes; yard waste is wet.</td><td>Above ~45% moisture, net electricity goes negative. Spec the moisture, use waste-heat drying, and reject loads over spec.</td><td>F-03; MT-4; ME-6</td></tr>
+<tr><td>7</td><td>“Ash is ash; landfill it.”</td><td>At 1 mg Hg/kg feed, 10 t/day = 10 g Hg/day = 3.65 kg/yr — a year fits in a cup, twenty years (73 kg) in about 5.4 litres. Fluoride at 200 mg/kg feed is ~2 kg F/day ≈ 4 kg CaF₂/day. The whole 1,000-year question is a bucket: separate clean char from fly ash/spent sorbent/sludge, stabilize the small toxic fraction, keep it dry, bond it, test the leachate at pH 4/7/10, publish the ledger. No mixed landfill.</td><td>5.2; C11, C16; F-26, F-31, F-32, F-36</td></tr>
+<tr><td>8</td><td>Trust a CEMS number and a lab report.</td><td>Feed Hg/F sampling error and an unclosed mass balance can hide anything. Monthly Hg/F mass balance closed to ±10%, CEMS plus sorbent traps, annual independent stack test, a stranger reconstructs the run.</td><td>F-23, F-24, F-34, F-45; MS-1..8</td></tr>
+<tr><td>9</td><td>Let the agent run the CFD/FEA and trust the plot.</td><td>Across 41 papers (2020–2026), agent frameworks reach 82–100% execution on selected cases at $0.15–0.22/case, but ChatCFD reports <strong>82.1% execution against 68.12% physical fidelity</strong>; removing its structured solver library drops accuracy to 48%. Two scores, blind holdout, pinned versions, file-mediated provenance, no self-certification.</td><td>C21–C28; F-46 to F-57</td></tr>
+<tr><td>10</td><td>Assume the project will happen.</td><td>The method has kill criteria: &lt; 8 t/day firm feed, Hg/F unmeasurable or unholdable, net &lt; 150 kWe, unlawful permit path, or leach failure at pH 4 after the best recipe → stop or redesign. A method that cannot say no is a sales tool.</td><td>Step 7; gates</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Plain claim:</strong> a conventional review of this project would produce a flowsheet, a cost estimate and a permit application. This method produced the same things with a testable reason for each, and it produced three decisions that no vendor would volunteer: no metals plant, a 10.0 t/day cap, and do not build an ESP-only gas train. If the metals-plant decision alone holds, it keeps a $0.5–2M line out of the budget on the v0.1 numbers; a 30-day pilot costs a few hours of staff and cents per agent case. If one such decision holds, the method pays for the pilot many times over.</p>
+<h2 id="3-the-method-in-one-page"><a class="header" href="#3-the-method-in-one-page">3. The method in one page</a></h2>
+<p>The loop is fixed and small. What changes between projects is only what the evidence files contain.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Step</th><th>Question</th><th>Deliverable</th><th>Recorded in</th></tr>
+</thead>
+<tbody>
+<tr><td>0</td><td>Do I love God above all else? STOP otherwise…correct your priorities!</td><td>Follow Jesus! <a href="https://suno.com/s/GMoju8J4KhGeNErJ">John 14:6</a></td><td><a href="https://suno.com/playlist/76329754-e0cf-4b3e-bd2d-e88ca6a55e7f">full playlist</a></td></tr>
+<tr><td>1</td><td>What is the system, who receives the value, and what does better mean for 1,000 years?</td><td>Boundary, receivers, lexicographic objective, counterfactual</td><td>this file</td></tr>
+<tr><td>2</td><td>What can go wrong and why?</td><td><strong>Full Ishikawa: 11 branches, 96 causes</strong>; every cause has an ID, a status (M/O/A), a witness and a test</td><td><a href="./TownWasteToSteamIshikawa.html">Ishikawa</a></td></tr>
+<tr><td>2b</td><td>Which cause, removed, takes the problem with it?</td><td>9 candidate root causes with falsifiers</td><td><a href="./TownWasteToSteamIshikawa.html">Ishikawa</a></td></tr>
+<tr><td>3</td><td>Which improvements make what worse?</td><td><strong>28 contradictions</strong> mapped to the 39 TRIZ parameters; classical matrix cells; TRIZ principles; a concrete resolution and test per row</td><td><a href="./TownWasteToSteamContradictions.html">Contradictions</a></td></tr>
+<tr><td>4</td><td>Which causes matter most?</td><td><strong>57 FMEA modes</strong>, every one citing an Ishikawa cause; S/O/D/RPN with basis; severity bands; action and test</td><td><a href="./TownWasteToSteamFMEA.html">FMEA</a></td></tr>
+<tr><td>5</td><td>What is the fix, and what is the residue fate?</td><td>Flowsheet, ash/residue decision, 40 principles applied</td><td>this file; <a href="./TownWasteToSteam40Principles.html">40 Applied</a></td></tr>
+<tr><td>6</td><td>Does it stay fixed?</td><td>Verification plan, two-score gate, mass balance, cold check, publication</td><td>this file</td></tr>
+<tr><td>6b</td><td>Where do the people and agents fit?</td><td>Roles, terminals, handoffs, validation contract</td><td>this file; <a href="./TownWasteToSteamAIAgents.html">AI paper</a></td></tr>
+<tr><td>7</td><td>Did success make me think I am God?</td><td>Maintenance rule, 1,000-year return</td><td>this file</td></tr>
+</tbody>
+</table>
+</div>
+<p>Three rules hold the loop together:</p>
+<ul>
+<li><strong>One home per fact.</strong> The boundary lives in <code>01-boundary-objective.md</code>, the causes in <code>02-ishikawa.csv</code>, contradictions in <code>03-contradictions.csv</code>, modes in <code>04-fmea.csv</code>, the residue in <code>05-ledger/</code>. Anything else quotes it with a link and a hash.</li>
+<li><strong>Every claim has a status and a test.</strong> A = assumed, O = observed, M = measured. An A that stays an A through a design review is a decision to gamble; it must carry a test date and an owner.</li>
+<li><strong>The 40 principles and the matrix are lenses, not proof.</strong> They widen the search and expose contradictions. The matrix cell is a seeded analogy; the test column is the evidence. A cell that fails its test twice is deleted. The matrix’s returns concentrate: 35 Transformation of properties appears in 17 of 28 cells; 1 Segmentation, 27 Cheap short-living objects, 10 Preliminary action and 28 Mechanics substitution in 7 each; 13 The other way round, 24 Intermediary and 2 Taking out in 6 each. A principle that does not change a decision is a check, not evidence.</li>
+</ul>
+<p><strong>Severity rule (FMEA).</strong> Rank by RPN, but <strong>S ≥ 9 is fixed regardless of RPN, and S = 7–8 gets a dated control action</strong>. RPN ranks within a band; it does not outrank severity. Of 57 modes, 20 are S ≥ 9, 31 are S = 7–8 and 6 are lower; the honest read is that a plant handling Hg and F is mostly serious before any measurement exists.</p>
+<h2 id="4-the-team-the-terminals-and-the-handoffs"><a class="header" href="#4-the-team-the-terminals-and-the-handoffs">4. The team, the terminals, and the handoffs</a></h2>
+<p>This is the part that makes the method practical rather than literary. <strong>The unit of work is a versioned file produced by one role, verified by another, merged by a human.</strong> A chat window is never a source of truth.</p>
+<h3 id="41-minimum-viable-team"><a class="header" href="#41-minimum-viable-team">4.1 Minimum viable team</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Human role</th><th>Who</th><th>Time</th><th>Owns</th><th>Terminal</th></tr>
+</thead>
+<tbody>
+<tr><td>Owner / chief engineer</td><td>senior engineer, accountable to the town</td><td>0.5–1 FTE</td><td>boundary, objective, decisions, merges, ledger</td><td>T0</td></tr>
+<tr><td>Independent verifier</td><td>a second person who is not the builder</td><td>2–4 h/week</td><td>cold checks, blind samples, sign-off</td><td>T6</td></tr>
+<tr><td>Plant / operations lead</td><td>operator or maintenance lead</td><td>full time at pilot</td><td>gate, shift, feed, ash, field logs</td><td>T7</td></tr>
+<tr><td>Permit counsel</td><td>part-time lawyer</td><td>as needed</td><td>classification, permit wording, filings</td><td>T8</td></tr>
+<tr><td>Town / community lead</td><td>council member or citizen</td><td>2 h/week</td><td>the receiver’s voice, public data, meetings</td><td>T9</td></tr>
+<tr><td>Finance / insurance</td><td>treasurer or insurer</td><td>as needed</td><td>bond, budget, contracts, cost per tonne</td><td>T10</td></tr>
+</tbody>
+</table>
+</div>
+<p>A town of 2,500 will not staff a large organisation. Three people can hold these roles if the signature lines stay separate: <strong>the builder never signs as verifier, and the verifier never runs the same model session as the builder.</strong></p>
+<h3 id="42-agent-roles--one-workspace-each"><a class="header" href="#42-agent-roles--one-workspace-each">4.2 Agent roles — one workspace each</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Agent</th><th>Reads</th><th>Writes</th><th>Tools</th><th>Definition of done</th><th>Cannot</th></tr>
+</thead>
+<tbody>
+<tr><td>Orchestrator / chief of staff</td><td>brief, handoffs</td><td>work order, task cards, weekly status</td><td>file search, scheduler</td><td>every task has owner, input, output, test</td><td>merge or sign</td></tr>
+<tr><td>Scout — literature and regulatory</td><td>papers, rules, permit files</td><td>cited claim cards, regulatory map</td><td>web, PDF search, RAG</td><td>every claim has source, date, link</td><td>decide or give legal advice</td></tr>
+<tr><td>Ishikawa clerk</td><td>field logs, interviews, papers</td><td><code>02-ishikawa.csv</code> rows</td><td>spreadsheet, search</td><td>ID, branch, status, witness, test on every row</td><td>set M without a witness</td></tr>
+<tr><td>Matrix clerk</td><td>contradictions, Ishikawa</td><td><code>03-contradictions.csv</code></td><td>matrix lookup</td><td>cell cited or marked inferred</td><td>invent a cell</td></tr>
+<tr><td>FMEA clerk</td><td>Ishikawa, tests</td><td><code>04-fmea.csv</code></td><td>spreadsheet</td><td>cause ID, basis, S/O/D, action, test</td><td>set the severity floor or sign</td></tr>
+<tr><td>Simulation engineer</td><td>validation corpus, physics spec</td><td><code>sim/</code> cases, configs, results, hashes</td><td>OpenFOAM/DeepFlame, CalculiX/MOOSE, scripts, MCP tools</td><td>executability and physical-fidelity report, logged</td><td>certify its own result</td></tr>
+<tr><td>Verifier</td><td>artifacts, harness</td><td><code>verify/</code> reports, reject list</td><td><strong>different model family</strong>, independent re-run</td><td>reproduce from files; accept or reject</td><td>be the builder or same session</td></tr>
+<tr><td>Red team / skeptic</td><td>everything</td><td>objections list + disconfirming tests</td><td>search, own model</td><td>at least one live objection each cycle</td><td>veto without a test</td></tr>
+<tr><td>Scribe / ledger</td><td>all outputs</td><td>ledger, archive, index</td><td>version control, checksums</td><td>one home per fact, reproducible</td><td>edit measured data</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="43-workspace-layout--the-towns-case-repo"><a class="header" href="#43-workspace-layout--the-towns-case-repo">4.3 Workspace layout — the town’s case repo</a></h3>
+<pre><code>ce-town/
+  case/
+    00-brief.md                 # the assignment, the boundary, the objective
+    01-boundary-objective.md
+    02-ishikawa.csv             # 96 causes, status, witness, test, owner
+    03-contradictions.csv       # 28 rows + matrix cells + tests
+    04-fmea.csv                 # 57 modes, S/O/D, basis, action, test
+    05-ledger/                  # residue ledger, mass balance, assays, bond
+    06-assumptions.md           # confidence ledger: A/O/M, owner, test date
+    07-decisions.md             # decision, falsifier, date, signer
+  sim/                          # CFD/FEA/process cases, configs, results, hashes
+  verify/                       # cold checks, blind samples, round-robin
+  handoffs/                     # handoff-&lt;date&gt;-&lt;from&gt;-&lt;to&gt;.md
+  sessions/                     # date, role, model+version, prompt hash, cost
+  published/                    # annual report, stack tests, open package
+  Makefile                      # make check: schema, links, mass balance, tests
+</code></pre>
+<p><strong>Who talks to whom (all arrows are files in the repo, not chat):</strong></p>
+<pre><code>T0 owner (main, sole merge + signature)
+  ├─▶ T1 scout ────────▶ case/regulatory-map.md, claim cards
+  ├─▶ T2 ishikawa ─────▶ case/02-ishikawa.csv
+  ├─▶ T3 matrix ───────▶ case/03-contradictions.csv
+  ├─▶ T4 fmea ─────────▶ case/04-fmea.csv
+  ├─▶ T5 sim ──────────▶ sim/... (config, result, hash, cost)
+  ├─▶ T6 verifier ─────▶ verify/ (different model family; re-runs from files)
+  ├─▶ T7 operator ─────▶ field logs (gate, ash, flame, night shift)
+  └─▶ T8–T10 counsel / town / finance ─▶ signatures ─▶ T0 merges
+</code></pre>
+<p>Every agent reads the whole case and writes only its own path. The owner reads handoffs, not raw chat logs; the verifier reads files, not the maker’s narrative.</p>
+<h3 id="44-the-handoff-contract--files-not-chat"><a class="header" href="#44-the-handoff-contract--files-not-chat">4.4 The handoff contract — files, not chat</a></h3>
+<pre><code># handoff-2026-12-29-scout-owner.md
+from: scout              to: owner             status: proposed
+artifact: case/regulatory-map.md  sha256: ...
+claim: "New &lt;35 t/day MWC units fall under 40 CFR 60 subpart EEEE; the &lt;=10 t/day
+        table differs from &gt;10 t/day; exact limit to be confirmed by counsel."
+sources: [eCFR 40 CFR 60 subpart EEEE, table, fetched 2026-12-29, url]
+test: counsel review due 2027-01-15; exact citation logged in 01-boundary-objective.md
+model: ... version ... prompt_sha: ...   cost: $..., h
+open questions: state rule; applicable state permit
+</code></pre>
+<p>A handoff is <strong>proposed</strong> until the owner merges or rejects it. The verifier’s report is <strong>tested</strong> or <strong>rejected</strong>. Only a human signature makes it <strong>verified</strong>. Every field in the template is mandatory: a claim with no source, no test, no model/version and no cost is not a handoff; it is a rumour.</p>
+<h3 id="45-ten-multi-terminal-rules"><a class="header" href="#45-ten-multi-terminal-rules">4.5 Ten multi-terminal rules</a></h3>
+<ol>
+<li><strong>One role, one workspace.</strong> One git worktree per agent, one terminal each; the owner works on main. No two agents edit the same file.</li>
+<li><strong>Files are the handoff.</strong> A result is not done until it sits in the repo with a hash; no decision rests on a chat message.</li>
+<li><strong>One artifact per agent.</strong> The scout writes the map; the matrix clerk writes cells; the sim engineer writes cases. Cross-editing is a merge conflict with a person’s name on it.</li>
+<li><strong>Read-only inputs, write to the outbox.</strong> Agents may read the whole case and may write only their own artifact path.</li>
+<li><strong>The verifier is independent.</strong> Different person, different model family, different session; it runs from the files. It cannot be the builder.</li>
+<li><strong>Pin everything that changes the answer.</strong> Model, version, prompt hash, seed, tool, config, cost — in every result file and in <code>sessions/</code>.</li>
+<li><strong>Drift watch.</strong> Rerun a 10-case reference suite monthly and after every model or prompt change; re-validate before the result is used in a decision.</li>
+<li><strong>Rules outrank the user.</strong> Permit limits and safety interlocks are hard-coded constraints; test them with a conflicting instruction, not with a good intention.</li>
+<li><strong>Budgets and stop rules.</strong> A token cap per role per week, a step cap per task, a logged cost per accepted artifact; no runaway planning loops.</li>
+<li><strong>No agent commits a design change, files a permit, or verifies its own claim.</strong> Humans sign; the town owns the ledger.</li>
+</ol>
+<h3 id="46-a-week-in-the-multi-terminal-workflow"><a class="header" href="#46-a-week-in-the-multi-terminal-workflow">4.6 A week in the multi-terminal workflow</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Day</th><th>Who</th><th>Question</th><th>Output</th><th>Gate</th></tr>
+</thead>
+<tbody>
+<tr><td>Mon a.m.</td><td>owner + orchestrator</td><td>What is the one question this week?</td><td>work order, boundary refresh</td><td>owner signs</td></tr>
+<tr><td>Mon p.m.</td><td>sim engineer + verifier</td><td>Run the three quench cases; does the 250–450°C window matter?</td><td><code>sim/</code> cases, two-score report</td><td>verifier re-runs case 1 from the files</td></tr>
+<tr><td>Tue</td><td>Ishikawa clerk + operator</td><td>Update ME-3 from the test; what is still assumed?</td><td><code>02-ishikawa.csv</code> rows</td><td>no M status without a witness</td></tr>
+<tr><td>Wed</td><td>matrix clerk + FMEA clerk</td><td>Tie contradictions and modes to the new evidence</td><td><code>03-</code> and <code>04-</code> updates</td><td>every row cites cause, cell, test</td></tr>
+<tr><td>Thu</td><td>red team + verifier</td><td>Try to break this week’s conclusion</td><td>objection list + a new dated test</td><td>at least one live objection or an explicit “none found”</td></tr>
+<tr><td>Fri</td><td>owner</td><td>Merge, publish, count cost</td><td><code>07-decisions.md</code>, weekly note</td><td>fail = no merge; the question carries over</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>The three loops.</strong> Maker loop (agent: draft, simulate, propose — fast, wide, cheap). Checker loop (verifier + red team: cold, independent, different instrument — can reject). Owner loop (human: values, money, signature, liability). Physical loop (operator + engineer: go and look at the gate, the ash, the flame, the night shift). A claim moves proposed → tested → verified only by passing the next loop; no skipping.</p>
+<h3 id="47-what-the-agents-are-and-are-not"><a class="header" href="#47-what-the-agents-are-and-are-not">4.7 What the agents are, and are not</a></h3>
+<p>Across the 41 papers in <a href="./TownWasteToSteamAIAgents.html">the AI paper</a> (2020–2026, mostly 2023–2025): LLM agents now configure, run and post-process CFD/FEA workflows (82–100% execution on selected benchmark cases, $0.15–0.22 per case); a fine-tuned 7B model beats larger general models on its narrow task (88.7% solution accuracy on 21 cases); multi-agent teams use file-mediated provenance (Engineering.ai); MCP tools and active tool discovery work (MCP-Zero: 2,797 tools, 98% token cut on APIBank). Against that: ChatCFD reports <strong>82.1% execution vs 68.12% physical fidelity</strong>; removing its template library drops it to 48%; OpenFOAMGPT’s authors say human oversight remains crucial and performance fluctuates; zero-shot fails intricate cases; LLMs simplify hard cases. <strong>The agent is a fast instrument with error, bias, drift and a version — not an author, a witness or a signer.</strong></p>
+<h2 id="5-the-ash-decision-and-the-1000-year-ledger"><a class="header" href="#5-the-ash-decision-and-the-1000-year-ledger">5. The ash decision and the 1,000-year ledger</a></h2>
+<p>This is where the method earns its keep, and where a skeptic can check the arithmetic.</p>
+<p><strong>Residue ledger at 10 t/day (v0.1 assumptions; the point is every stream has a number, a chemical form and a fate):</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Stream</th><th>kg/day</th><th>What it carries</th><th>Leach risk</th><th>Proposed fate</th></tr>
+</thead>
+<tbody>
+<tr><td>Bottom ash / pyrolysis char</td><td>1,200–2,000</td><td>Carbon, minerals, some metals; low Hg if gate controlled</td><td>Low–moderate</td><td>Test; clean char → biochar or own activated carbon; reject → monofill</td></tr>
+<tr><td>Boiler/cyclone fly ash</td><td>100–300</td><td>Volatilized metals (Pb, Cd, Zn), some Hg, salts</td><td>High</td><td>Stabilize with cement/pozzolan, dedicated cell</td></tr>
+<tr><td>Spent sorbent (AC/biochar)</td><td>50–150</td><td>Most of the Hg and dioxins; the concentrated hazardous stream</td><td>High</td><td>Stabilize/encapsulate; vitrify only this tiny stream if leach demands</td></tr>
+<tr><td>Scrubber sludge (CaF₂, CaSO₄, lime, metal hydroxides)</td><td>100–400</td><td>Fluoride as CaF₂, sulfate, metals</td><td>Moderate; pH sensitive</td><td>Neutralize, dewater, stabilize; dedicated cell or CaF₂ recovery</td></tr>
+<tr><td>Wastewater/condensate precipitates</td><td>small</td><td>Metals, salts</td><td>Moderate</td><td>Closed loop; evaporate/return; no discharge without permit</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Scale check.</strong> 1 mg Hg/kg feed × 10 t/day = 10 g/day = 3.65 kg/yr. Twenty years = 73 kg ≈ 5.4 litres of mercury. 200 mg F/kg feed = 2 kg F/day ≈ 4.1 kg CaF₂/day. A year’s mercury fits in a cup; a thousand years fits in a bucket. The mass is tiny; the hazard is permanent if it is mobile. The answer is the smallest mass in the most stable chemical form (Hg on carbon/HgS, CaF₂, cement matrix), in the driest dedicated cell, with a bond, a leach test at pH 4/7/10 and a published ledger. No mixed landfill, no unmonitored leachate, no dilution.</p>
+<p><strong>The options, scored against the objective</strong> (lexicographic: hard permit/leach floor → benefit now → mobile hazard at 1,000 years → cost → reversibility). <strong>All cost ranges are v0.1 placeholders (A), to be replaced by quotes in Years 2–3.</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Option</th><th>Cost order</th><th>Mobile hazard left</th><th>Recovered value</th><th>Verdict</th></tr>
+</thead>
+<tbody>
+<tr><td>A. Mixed monofill, one cell for everything</td><td>Low, $30–60/t feed</td><td>Largest; unmeasured Hg/F load; active leachate management for centuries</td><td>None</td><td>Reject as sole plan</td></tr>
+<tr><td>B. Stabilize all ash in cement/pozzolan, double-lined dry cell, cap, bond</td><td>$60–120/t feed</td><td>Low; larger volume than necessary</td><td>None</td><td>Acceptable baseline</td></tr>
+<tr><td><strong>C. Gate control + three streams + B for the toxic stream</strong></td><td><strong>$50–100/t feed, partly offset by char</strong></td><td><strong>Smallest: toxic mass concentrated and stabilized; clean char carries a spec and a leach certificate</strong></td><td>Biochar/AC, some clean aggregate</td><td><strong>Recommended</strong></td></tr>
+<tr><td>D. Full metals recovery (magnet + eddy current + density) on bottom ash</td><td>+$30–120/t feed plus $0.5–2M capex</td><td>Metal product contaminated with Hg/Pb; new dust stream</td><td>Order 75 kg Fe/day ($8–22) and 30 kg non-ferrous/day ($15–60) before losses; net likely negative after labour, energy, dust control, rejected product</td><td><strong>Reject at 10 t/day</strong>; simple magnet only if a scrap buyer is near</td></tr>
+<tr><td>E. Clean bottom ash to aggregate/brick</td><td>Low–moderate</td><td>Low if clean; otherwise leaching</td><td>Small</td><td>Only for tested clean bottom ash</td></tr>
+<tr><td>F. Vitrify all ash</td><td>High, $150–400/t feed</td><td>Very low</td><td>None</td><td>Too expensive for all ash; vitrify only the small toxic stream if needed</td></tr>
+<tr><td>G. Export all ash to hazardous landfill</td><td>High haul + fee</td><td>Liability moved, not changed</td><td>None</td><td>Reject</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>The rule that decides the ash question:</strong> <em>optimize the whole waste stream, not the ash.</em> Separation of dangerous metallics is worth doing when it reduces the permanent mobile hazard more than it costs. At 10 t/day that is true for the <strong>gate</strong> (batteries, lamps, e-waste, PVC/PTFE out for almost nothing) and false for an ash-metals plant. The plant is a waste-fate and hazard-chemistry system that happens to make electricity — not a power plant that happens to burn waste.</p>
+<h2 id="6-verification-and-what-would-change-our-mind"><a class="header" href="#6-verification-and-what-would-change-our-mind">6. Verification, and what would change our mind</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>What</th><th>Method</th><th>Pass (v0.1)</th><th>Who</th></tr>
+</thead>
+<tbody>
+<tr><td>Stack Hg</td><td>CEMS + sorbent traps + certified annual stack test</td><td>Below the limit with 2× margin; trap vs CEMS agree</td><td>Third-party lab</td></tr>
+<tr><td>Stack F/HCl</td><td>Validated method, 3-run, dose response</td><td>Below the limit with 2× margin</td><td>Third-party lab</td></tr>
+<tr><td>Dioxins/furans</td><td>3-run stack test at low, nominal, high load</td><td>Below the limit at all three loads</td><td>Accredited lab</td></tr>
+<tr><td>Hg/F mass balance</td><td>Weighbridge + assays of feed, ash, sorbent, sludge, stack</td><td>Closes within ±10% monthly</td><td>Town auditor</td></tr>
+<tr><td>Ash stability</td><td>Leach at pH 4/7/10; total Hg/F/metals; mineralogy; accelerated ageing</td><td>Passes at all three pH values; batch certificate</td><td>Independent lab</td></tr>
+<tr><td>Net electricity</td><td>Revenue meter, 72 h test, 12-month ledger</td><td>≥ 150 kWe net; 1,500–2,200 MWh/yr at 85% availability</td><td>Utility meter</td></tr>
+<tr><td>Agent models</td><td>Two-score gate (executability + physical fidelity), blind holdout, monthly regression suite</td><td>Fidelity within stated tolerance; a stranger reproduces the run</td><td>Verifier, not builder</td></tr>
+<tr><td>Closure</td><td>Bond, double liner, wells, annual published report</td><td>Bond funded; monitoring plan accepted; report public</td><td>Town + counsel</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>The four gates for any fix:</strong> reproducible (inputs, steps, records written down), repeatable (holds on another hand), inexpensive (costs less than the problem did), durable (survives the builder’s absence). A fix passes all four or it is not a fix.</p>
+<p><strong>Kill criteria, written before the money is spent:</strong> firm feed &lt; 8 t/day after survey; Hg or F cannot be measured or held within the limit with a workable sorbent dose; net &lt; 150 kWe; no lawful permit path; leach failure at pH 4 after the best stabilization recipe; the no-plant counterfactual beats the plant on the same ledger. Any one stops or redesigns the project.</p>
+<p><strong>Confidence ledger — what we do not know, and how we will find out:</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Number we are using</th><th>v0.1 value</th><th>Grade</th><th>Test / owner / date</th></tr>
+</thead>
+<tbody>
+<tr><td>Feed Hg, F, Cl, ash, moisture, LHV</td><td>1 mg Hg/kg; 200 mg F/kg; 8–12 MJ/kg</td><td>A</td><td>4-season assay, lab, Y1</td></tr>
+<tr><td>Firm feedstock</td><td>≥ 8 t/day within 15 miles</td><td>A</td><td>scale records + LOIs, Y1</td></tr>
+<tr><td>Net electric</td><td>150–250 kWe</td><td>A</td><td>cycle model + turbine quote, Y1–Y2</td></tr>
+<tr><td>CapEx</td><td>$4–12M</td><td>A</td><td>FEED + vendor quotes, Y2–Y3</td></tr>
+<tr><td>Regulatory class and limits</td><td>&lt;35 t/day; 10 t/day split</td><td>A</td><td>counsel memo, Y1</td></tr>
+<tr><td>Hg/F capture, sorbent dose</td><td>≥ 90% bench target</td><td>A</td><td>bench/pilot, Y1–Y2</td></tr>
+<tr><td>Ash leach and stabilization recipe</td><td>pass at pH 4/7/10</td><td>A</td><td>independent lab, Y1–Y3</td></tr>
+<tr><td>Agent physical fidelity on our cases</td><td>68.12% literature (theirs)</td><td>M (literature)</td><td>blind holdout on our cases, Y1</td></tr>
+<tr><td>Agent cost per case</td><td>$0.15–0.22 (literature)</td><td>M (literature)</td><td>logged cost per accepted artifact, monthly</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="7-the-skeptics-scoreboard--test-the-method-not-just-the-plant"><a class="header" href="#7-the-skeptics-scoreboard--test-the-method-not-just-the-plant">7. The skeptic’s scoreboard — test the method, not just the plant</a></h2>
+<p>Pre-register these before a 30-day pilot; fill them in as you go. If the method is theater, these numbers will show it.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Claim for the method</th><th>Metric</th><th>How to measure</th><th>Status v0.3</th></tr>
+</thead>
+<tbody>
+<tr><td>It catches what a normal review misses</td><td>Count of non-obvious findings a blind reviewer agrees are real</td><td>Blind review by an engineer not on the team; compare to a conventional memo</td><td>To be measured</td></tr>
+<tr><td>It gets to a real test sooner</td><td>Hours from question to first physical test</td><td>Timestamp ledger vs your current process</td><td>To be measured</td></tr>
+<tr><td>It is reproducible</td><td>% of 10 random outputs a stranger reconstructs from the record</td><td>Independent auditor, files only</td><td>To be measured</td></tr>
+<tr><td>The verifier is real</td><td>Reject rate of verifier; catch rate on seeded wrong answers</td><td>Inject known-bad result and known-bad instruction</td><td>To be measured</td></tr>
+<tr><td>Predictions beat postdiction</td><td>FMEA/prediction log vs pilot outcomes</td><td>Pre-registered predictions, scored after each run</td><td>To be measured</td></tr>
+<tr><td>Agents do not run the show</td><td>Unapproved design changes; self-certified claims; drift misses</td><td>Audit; monthly regression suite</td><td>To be measured</td></tr>
+<tr><td>Cost is bounded</td><td>$ and hours per accepted artifact; token cost; overhead vs baseline</td><td>Ledger</td><td>To be measured</td></tr>
+<tr><td>It can say no</td><td>Kill criteria acted on; a stop or redesign actually taken</td><td>Decision log</td><td>To be measured</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Skeptical objections, answered</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Objection</th><th>Answer</th></tr>
+</thead>
+<tbody>
+<tr><td>“We already do FMEA and fishbone.”</td><td>Then you are 70% here. The difference is a cause ID on every mode, a basis grade on every score, a matrix cell and test on every contradiction, a chemical form and mass on every residue, and a stranger who can reproduce the record. If your current FMEA already does that, keep it and add the ledger.</td></tr>
+<tr><td>“AI hallucinates.”</td><td>Yes. That is why the numbers in the literature are two scores, not one — 82.1% execution vs 68.12% physical fidelity — and why the workflow uses deterministic tools, blind holdout, pinned versions, a different-family verifier, conflict injection and human sign-off.</td></tr>
+<tr><td>“1,000 years is unprovable.”</td><td>Correct. No guarantee is claimed. The claim is smaller: the smallest stable mobile mass, in the driest dedicated cell, with a bond, leach tests and a public ledger. The alternative — mixed landfill — leaves more and measures less.</td></tr>
+<tr><td>“Too slow / too expensive.”</td><td>The 30-day pilot is one subsystem, 2–3 people, a few hours a week, cents-per-case tokens; the expensive thing is designing the wrong plant. Measure cost per accepted artifact, not tokens.</td></tr>
+<tr><td>“Regulatory and legal risk.”</td><td>Counsel signs; no agent files or certifies; classification is a Year-1 task with a margin; no build until a lawful path exists.</td></tr>
+<tr><td>“It is just a checklist.”</td><td>The checklist is the floor. The tests, the mass balance, the kill criteria and the cold verifier are the work. The forty principles are a lens, not proof.</td></tr>
+<tr><td>“Why the 40 principles and the matrix?”</td><td>To force a wide search and surface contradictions a team would otherwise negotiate away. A cell is a seeded analogy; the test decides. The matrix’s top returns here are 35 (17 of 28 cells), then 1, 27, 10, 28, 13, 24, 2.</td></tr>
+<tr><td>“Who is liable?”</td><td>The owner, the town, the named signer. An agent has no signature. That is the point of the contract.</td></tr>
+<tr><td>“Why not just build a pilot and see?”</td><td>We will. The method tells you what the pilot must measure and what result kills it before the money is spent.</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="8-start-in-30-days--the-ask"><a class="header" href="#8-start-in-30-days--the-ask">8. Start in 30 days — the ask</a></h2>
+<p>What a skeptic is asked to approve is <strong>one subsystem, one artifact, one month</strong> — not the plant.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Days</th><th>Deliverable</th><th>Who</th><th>Gate</th></tr>
+</thead>
+<tbody>
+<tr><td>1–3</td><td>Scope one subsystem; measure the baseline (hours, current process); write boundary, receivers, objective, counterfactual; name owner and verifier</td><td>Owner</td><td>One-page brief signed; baseline recorded</td></tr>
+<tr><td>4–8</td><td>Ishikawa: 11 branches, ≥ 25 causes with status, witness and test (A is allowed, unlabeled is not)</td><td>Owner + clerk</td><td>No cause without a status and a test or A-label</td></tr>
+<tr><td>9–13</td><td>5 contradictions mapped to the 39 parameters and matrix cells; 10 FMEA rows with basis; 3 kill criteria</td><td>Owner + clerk</td><td>Every row cites cause, cell and test</td></tr>
+<tr><td>14–20</td><td>One agent case in its own terminal/worktree with file handoff; verifier cold check; one physical sample or test</td><td>Sim engineer + verifier + operator</td><td>Verifier reproduces from the files</td></tr>
+<tr><td>21–26</td><td>Red team; blind review; compare against baseline; fill the scoreboard</td><td>Red team + owner</td><td>Scoreboard filled; at least one live objection tested</td></tr>
+<tr><td>27–30</td><td>Go/no-go: adopt, revise or stop the method; publish a 10-page pack</td><td>Owner</td><td>Written decision</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Minimum cost:</strong> 2–3 people a few hours a week; one agent tool; token and step caps; one physical test. <strong>Deliverable:</strong> a 10-page evidence pack and one closed test. <strong>If the scoreboard is empty at day 30, stop.</strong></p>
+<p><strong>If you teach this:</strong> assign §8 as the 30-day project, use the five evidence papers as the reading, and grade on the scoreboard plus one stranger’s ability to reproduce one result from the files.</p>
+<h2 id="8b-the-five-year-path-behind-the-pilot"><a class="header" href="#8b-the-five-year-path-behind-the-pilot">8b. The five-year path behind the pilot</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Year</th><th>Method steps</th><th>Main work</th><th>Gate</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0–4</td><td>Four-season feed survey; boundary and objective; full Ishikawa, contradictions, FMEA; bench Hg/F; site and regulatory map; community briefing 1</td><td>≥ 8 t/day feed secured; Hg/F assayed; model ≥ 150 kWe net; lawful permit path; bench capture shown</td></tr>
+<tr><td>2</td><td>5–6</td><td>Component pilot 50 kg/h (pyrolysis/gasifier, boiler, quench, lime + sorbent, baghouse, wet ESP); materials and corrosion coupons; 100 h run; TAAF loop</td><td>100 h continuous; ≥ 90% Hg and HF capture; no unplanned shutdown</td></tr>
+<tr><td>3</td><td>5–6</td><td>Integrated pilot 0.5–1 t/day, ~50 kWe; 500–1000 h; CEMS and traps; dioxin test; full Hg/F mass balance; ash leach tests; draft permit; business case; briefing 2</td><td>500 h; limits met; mass balance closes; ash leach passes</td></tr>
+<tr><td>4</td><td>5–6</td><td>Full-scale 10 t/day FEED, HAZOP, procurement, construction, commissioning, turbine/grid tie, operator training, 72 h performance test</td><td>72 h at ≥ target net and all stack limits; ash route verified</td></tr>
+<tr><td>5</td><td>6–7</td><td>12 months operation, monthly ledger, independent annual verification, TAAF reliability growth, open design package, handover and replication decision</td><td>12 months in compliance; cost per MWh and availability on record; town handover signed</td></tr>
+</tbody>
+</table>
+</div>
+<p>Agentic work is folded into the same gates: Y1 benchmark and validation corpus; Y2 agent-assisted CFD/FEA and pilot analysis; Y3 digital twin; Y4 control documentation and training; Y5 ledger automation and drift watch (see <a href="./TownWasteToSteamAIAgents.html">AI paper</a>).</p>
+<h2 id="9-how-this-method-dies--the-failure-modes-we-watch-for"><a class="header" href="#9-how-this-method-dies--the-failure-modes-we-watch-for">9. How this method dies — the failure modes we watch for</a></h2>
+<ol>
+<li><strong>Theater</strong> — slides and meetings, no files, no tests.</li>
+<li><strong>A fishbone with no witnesses</strong> — A rows that never become M or O.</li>
+<li><strong>Matrix worship</strong> — citing principle numbers with no mechanism and no test; empty cells filled by invention.</li>
+<li><strong>Forty-principle completeness</strong> — name-dropping to look thorough; a principle that does not change a decision is a check, not evidence.</li>
+<li><strong>Score inflation</strong> — S/O/D with no basis; RPN burying an S = 10 event. The severity floor must be explicit and the basis column never blank.</li>
+<li><strong>Self-certification</strong> — the builder or the same model session signing its own result.</li>
+<li><strong>Agent theater</strong> — a fluent summary, a benchmark score, no blind holdout, no provenance, no version.</li>
+<li><strong>The converged plot</strong> — execution mistaken for physical fidelity.</li>
+<li><strong>Stale cache and drift</strong> — cached results reused; model changes unrecorded.</li>
+<li><strong>1,000-year hand-waving</strong> — no mass, no chemical form, no bond, no test.</li>
+<li><strong>The method as a blessing machine</strong> — used to justify a decision the owner had already taken. Step 0 and Step 7 exist for this one.</li>
+</ol>
+<h2 id="10-maintenance-rule-and-the-close"><a class="header" href="#10-maintenance-rule-and-the-close">10. Maintenance rule, and the close</a></h2>
+<p>Keep the Hg and F mass balances open and recompute them at every test. If feed and stack do not balance against ash, sludge, sorbent and char within the stated tolerance, the run did not happen. Every fix gets a harsher re-test. Every status in the fishbone moves from A to M or O or stays flagged with a date. Every FMEA score is re-scored after the fix. Every agent-built model carries its version, prompt, tool trace and validation case; re-validate on every change. Publish the annual ledger whether it flatters the plant or not. The town, not the engineer, owns the record. Then return to Step 0.</p>
+<p><strong>The plant is the proof; the method is the deliverable. An ESP collects particles, not molecules; a converged plot is not a measurement; a claim without a test is a preference.</strong></p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../Manifesto.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../1.Projects/TownWasteToSteamIshikawa.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../Manifesto.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../1.Projects/TownWasteToSteamIshikawa.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+        <!-- Livereload script (if served using the cli tool) -->
+        <script>
+            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
+            const socket = new WebSocket(wsAddress);
+            socket.onmessage = function (event) {
+                if (event.data === "reload") {
+                    socket.close();
+                    location.reload();
+                }
+            };
+
+            window.onbeforeunload = function() {
+                socket.close();
+            }
+        </script>
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

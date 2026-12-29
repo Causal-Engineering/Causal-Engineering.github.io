@@ -2,6 +2,8 @@
 
 We will use the **P.A.R.A.** method (Projects, Areas, Resources, Archive) as a conceptual guide to organize the top-level chapters and sections within this mdBook's **src** directory as the foundational information architecture for your mdBook project. In contrast to a freeform approach OR generally adaptible mdBook approach that fits appropriately to the software being documented and implemented simultaneously, this mdBook is somewhat self-referential in terms of developing a PKE, thus following the PARA structured, hierarchical approach from the outset makes sense for developing a PARA-influence PKE. 
 
+A worked example of the full causal-engineering method built in this architecture is [The 2,500-Person Power Plant](../1.Projects/TownWasteToSteam.md). 
+
 In general, an issue-driven approach will be followed as we progress working through the daily modules in this mdBook's PKE development process, using the Zettelkasten concept of atomic notes. Each new issue that arises will be given it's own self-contained piece of research or issue#.md page.  At first the issue#.md page will be in the **1.Projects** folder until they are dispatched or dispositioned appropriately within the book's structure, all will be linked hierarchically by the SUMMARY.md file. 
 
 The **1.Projects** folder will be the landing place for new issues and thereafter for short-term, less than one week efforts which are currently underway and should be regarded as *under HEAVY construction*. Issues that take on a larger life as much larger, ongoing effort will go to the **2.Areas** folder. Issues that are developed and completed will go to he **3.Resources** folder. Issues that are dismissed, after even a minor expenditure of dev effort, will go to the **4.Archive** folder.

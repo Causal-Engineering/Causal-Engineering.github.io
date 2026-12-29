@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-8df52370.js";
+            window.path_to_searchindex_js = "../searchindex-f2167103.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-858e44e1.js"></script>
+        <script src="../toc-f2c690bc.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -176,7 +176,7 @@
                     <main>
                         <h1 id="personal-dashboard--engineering-specification-backgrounder"><a class="header" href="#personal-dashboard--engineering-specification-backgrounder">Personal Dashboard — Engineering Specification Backgrounder</a></h1>
 <p><em>Sparse on purpose. The UI, data-visualization and agent-harness specification for one man’s dashboard, built to run inside <a href="https://herdr.dev">herdr</a> 0.9.5 and <a href="https://pi.dev">pi.dev</a> — keyboard-first, terminal-native, agent-operated, evidence-linked.</em></p>
-<p>Related: <a href="./PersonalDashboardsBackgrounder.html">Personal Dashboards — Backgrounder</a> · <a href="./TRIZ%20Strategy.html">TRIZ Implementation Strategy</a> · <a href="./TRIZ%20RSI%20Architecture%20Roadmap.html">RSI Architecture Roadmap — 2027+</a></p>
+<p>Related: <a href="./PersonalDashboardsBackgrounder.html">Personal Dashboards — Backgrounder</a> · <a href="./TRIZ%20Strategy.html">TRIZ Implementation Strategy</a> · <a href="./TRIZ%20RSI%20Architecture%20Roadmap.html">RSI Architecture Roadmap — 2027+</a> · <a href="./TownWasteToSteam.html">Foundations worked example: The 2,500-Person Power Plant</a></p>
 <h2 id="step-0--the-precondition"><a class="header" href="#step-0--the-precondition">Step 0 — the precondition</a></h2>
 <div class="table-wrapper">
 <table>
@@ -297,7 +297,7 @@
 </div>
 <p><strong>Screen contract.</strong> <code>/dash</code> opens <code>ctx.ui.custom()</code> returning a component that renders at the supplied width, handles keys via <code>keybindings.matches()</code>, supports <code>esc</code> back, <code>tab</code> next panel, <code>enter</code> drill, <code>?</code> help, <code>q</code> close; caches render lines by width + snapshot version; redraws only on snapshot change or <code>requestRender()</code>. The widget is a 1–2 line strip. Nothing animates unless a value changed, then once with a marker (<code>▲</code>, <code>▼</code>, <code>•</code>).</p>
 <p><strong>Event flow.</strong> <code>session_start</code> starts the snapshot watcher; <code>session_shutdown</code> closes it. On ledger change, debounce re-read, invalidate caches, <code>tui.requestRender()</code>. In RPC mode emit <code>extension_ui_request</code> notifications/status only the same way the documented dialog/status subprotocol expects; never assume <code>custom()</code> exists.</p>
-<p><strong>Agent primitives around pi.</strong> pi itself ships tools, sessions, skills, extensions and RPC, not sub-agents or plan mode; extra agency comes from the <a href="./TRIZ%20MultiAgentSystem.html">herdr pane/agent API</a> or from extensions. The classic loop pi implements is ReAct-style think-act-observe (Yao et al. 2022); persistent improvement comes from storing lessons (Reflexion 2023) and skills (Voyager 2023), not from a bigger prompt (MT-Bench 2023; Lost in the Middle 2023). Context paging is the MemGPT pattern (Packer et al. 2023), and pi’s session tree keeps the original history behind compaction.</p>
+<p><strong>Agent primitives around pi.</strong> pi itself ships tools, sessions, skills, extensions and RPC, not sub-agents or plan mode; extra agency comes from the <a href="./TRIZMultiAgentSystem.html">herdr pane/agent API</a> or from extensions. The classic loop pi implements is ReAct-style think-act-observe (Yao et al. 2022); persistent improvement comes from storing lessons (Reflexion 2023) and skills (Voyager 2023), not from a bigger prompt (MT-Bench 2023; Lost in the Middle 2023). Context paging is the MemGPT pattern (Packer et al. 2023), and pi’s session tree keeps the original history behind compaction.</p>
 <h3 id="annotated-references-3"><a class="header" href="#annotated-references-3">Annotated references</a></h3>
 <ul>
 <li><strong>Pi documentation, <a href="https://github.com/earendil-works/pi/blob/main/docs/tui.md">Terminal UI</a></strong> — The <code>pi-tui</code> contract: component render(width), immutable render arrays, width helpers, focus/cursor, mouse, themes, <code>ctx.ui.custom()</code> with state/invalidate/requestRender, overlay semantics and blocking status. Primary source for the <code>/dash</code> component.</li>

@@ -2,7 +2,7 @@
 
 *Elemental moves for compare/contrast, experimental design, teasing/twisting/torturing, accelerated breaking, systems engineering, digraphs, Ishikawa fishbones, and seeing waste.*
 
-Related: [TRIZ 40 Principles](../1.Projects/TRIZ40Principles.md) · [Full Ishikawa — Intelligence Gathering](../1.Projects/TRIZIshikawaIntelligenceGathering.md) · [Causal Engineering Data Framework](../1.Projects/CausalEngineeringTheoryBackgrounder.md)
+Related: [TRIZ 40 Principles](../1.Projects/TRIZ40Principles.md) · [Full Ishikawa — Intelligence Gathering](../1.Projects/TRIZIshikawaIntelligenceGathering.md) · [Causal Engineering Data Framework](../1.Projects/CausalEngineeringTheoryBackgrounder.md) · [Worked example: The 2,500-Person Power Plant](../1.Projects/TownWasteToSteam.md) · [40 Principles Applied](../1.Projects/TownWasteToSteam40Principles.md)
 
 ## Step 0 — the precondition
 

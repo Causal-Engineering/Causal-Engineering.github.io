@@ -1,0 +1,359 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>40 Principles Applied — The Case - Improvement Of Applied Curiosity Discipline</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-f2167103.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-f2c690bc.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Improvement Of Applied Curiosity Discipline</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="40-principles-applied--the-2500-person-power-plant"><a class="header" href="#40-principles-applied--the-2500-person-power-plant">40 Principles Applied — The 2,500-Person Power Plant</a></h1>
+<p><em>Paper 4 of the case: all forty causal-engineering principles, one at a time, on one plant.</em></p>
+<p>Case index: <a href="./TownWasteToSteam.html">The 2,500-Person Power Plant</a> · <a href="./TownWasteToSteamIshikawa.html">Ishikawa</a> · <a href="./TownWasteToSteamContradictions.html">Contradictions</a> · <a href="./TownWasteToSteamFMEA.html">FMEA</a></p>
+<h2 id="step-0--the-precondition"><a class="header" href="#step-0--the-precondition">Step 0 — the precondition</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>Test</th><th>If fail</th></tr>
+</thead>
+<tbody>
+<tr><td>0</td><td>Do I love God above all else?</td><td>STOP. None of the forty is a trick to win an argument; they are checks on a man who wants to be right.</td></tr>
+</tbody>
+</table>
+</div>
+<p>The forty names below are the causal-engineering forty from <a href="../2.Areas/00_40Principles.html">40 Principles of Causal Engineering</a>. The TRIZ inventive principles are a different list (see <a href="./TownWasteToSteamContradictions.html">Contradictions</a>). The FMEA action column cites these numbers.</p>
+<h2 id="the-table"><a class="header" href="#the-table">The table</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>Principle</th><th>How it shows in this plant</th><th>Concrete action or test</th><th>FMEA / contradiction</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>The counterfactual is the reference</td><td>Compare the plant with the world without it: waste to the county landfill 40 miles away, grid power, current recycling</td><td>Write the “without the plant” sentence with units; measure baseline leachate, haul miles and electricity; if the plant loses on the 1,000-year ledger, do not build it</td><td>C2, F-40, F-42</td></tr>
+<tr><td>2</td><td>Change one thing at a time — or design the bundle</td><td>Bench runs vary one set-point at a time; pilot logs list every change; bundles only in a designed factorial</td><td>Diff between runs is one line, or a factorial (#8) with every corner run</td><td>C7</td></tr>
+<tr><td>3</td><td>Compare like with like — and count the missing</td><td>Assays on a dry basis; pair by source and season; count the loads rejected at the gate and the waste that never arrives</td><td>Name the matched variable, the fixed nuisance, and the residents whose waste never reached the plant</td><td>F-01, F-34, MS-1</td></tr>
+<tr><td>4</td><td>Effect size in units, against the noise floor</td><td>Hg in µg/dscm against CEMS noise; net kWh/t against ±20% run noise; re-measure the extreme test result; look for the subgroup (Hg⁰ vs Hg²⁺, season)</td><td>Claim carries number, units, noise floor, and who the effect is for</td><td>F-23, F-45</td></tr>
+<tr><td>5</td><td>The reading is a system</td><td>CEMS, sorbent trap, flow meter and moisture meter are each causal processes with error, bias and someone watching</td><td>Calibrate or cross-check each instrument; name the proxy; say who changes because it is measured</td><td>F-23, F-24, F-45</td></tr>
+<tr><td>6</td><td>Write the decision and the falsifier first</td><td>Stop rules: net &lt; 150 kWe at 10 t/day → stop; bench Hg capture &lt; 90% → do not scale; leach fails at pH 4 → monofill route only</td><td>Decision, threshold and killing result written and dated before the test</td><td>F-40, C1</td></tr>
+<tr><td>7</td><td>Push the extremes first</td><td>Feed moisture 30% and 60%; throughput 50% and 110%; sorbent zero and 3×; firebox 800°C and 900°C</td><td>First probes sit at the ends of the range and both ends are reported</td><td>F-03, F-05, C17</td></tr>
+<tr><td>8</td><td>Plan for interactions — use a factorial</td><td>2×2×2: moisture × sorbent dose × quench rate; ash pH × cement dose; steam pressure × temperature</td><td>Corners run together or a written reason no interaction is assumed</td><td>F-05, F-10</td></tr>
+<tr><td>9</td><td>The design buys the error bar</td><td>Replicate the 3-run stack test; randomize the order of sorbent settings; block by season; 500 h run, not three samples from one batch</td><td>Assignment rule written; n &gt; 1 at the level of the claim; known nuisances blocked</td><td>F-10, F-24</td></tr>
+<tr><td>10</td><td>The record is the experiment</td><td>Pilot ledger with failed runs and cost line; stack-test archive; the 1,000-year mass-balance ledger kept in the town vault</td><td>A stranger re-runs your last ten trials from the record, failures included</td><td>F-34, MS-7, TM-9</td></tr>
+<tr><td>11</td><td>Tease: small perturbation, big information</td><td>Add one battery to a test batch; nudge quench water 10%; tap the baghouse; turn one feeder off for five minutes</td><td>Small reversible poke names the knob that matters and the dead knobs</td><td>F-01, F-16, F-19</td></tr>
+<tr><td>12</td><td>Twist: run it off nominal and reverse the assumption</td><td>Ask what guarantees Hg escapes; run with zero sorbent; run ESP-first; reverse “ash is waste” into “ash is a product with a specification”; wood-only vs plastic-heavy feed</td><td>Factor run at zero, max and inverted; written result at each</td><td>F-02, F-27, C15</td></tr>
+<tr><td>13</td><td>Torture: load to the first break</td><td>Ramp feed to 110%; overload the ESP; 60% moisture; coupons to failure; worst-case turbine load; find the weakest link</td><td>Record which part broke first and at what load; do not stop at spec</td><td>F-08, F-12, F-20</td></tr>
+<tr><td>14</td><td>Inject the fault on purpose</td><td>Trip the sorbent feeder, lime pump, quench pump, CEMS, one ESP field; break a bag; unannounced night audit</td><td>Record the symptom and the alarm before the fix</td><td>F-07, F-16, F-22, F-37</td></tr>
+<tr><td>15</td><td>Chase the surprise</td><td>Hg fell with no sorbent: check chloride oxidation or ash carry-over; 2× output at one feed corner; “only fails on delivery day”</td><td>Every surprise gets a named mechanism or an open ticket with a date</td><td>F-01, F-05</td></tr>
+<tr><td>16</td><td>Test to find, not to confirm</td><td>Every bench and pilot test has a written failure condition; use spiked feed, cold start, upset, not a demonstration</td><td>No test is a demo; the test can fail</td><td>F-07, F-09, F-10</td></tr>
+<tr><td>17</td><td>Accelerate the clock</td><td>Corrosion coupons; accelerated leach at pH 4/7/10 for 12 weeks; 500 h thermal cycling in weeks; sensor drift trend</td><td>Stress levels and expected life written as a curve, not “passed”</td><td>F-12, F-26, F-31</td></tr>
+<tr><td>18</td><td>TAAF: the loop closes only when the fix survives a harder test</td><td>Fix feeder bridging → run a harder feed; fix quench → faster quench test; fix corrosion → 500 h coupon</td><td>A harsher test than the one that failed passes, and the mechanism is written</td><td>F-16, F-22, F-39</td></tr>
+<tr><td>19</td><td>Test to failure, then set the margin</td><td>Measure Hg vs dose; set dose above the knee with margin; cap feed at 10.0 t/day below the 10 t/day line; ESP field margin</td><td>Measured limit, chosen margin in the same units, reason for the gap</td><td>F-19, F-23, F-43</td></tr>
+<tr><td>20</td><td>Classify the failure by life stage</td><td>Commissioning failures (HAZOP, FAT/SAT); random failures (redundancy, spares); wear-out (refractory, bags, sensors → scheduled replacement)</td><td>Failure classified by life stage and the countermeasure matches the class</td><td>F-39, TM-1, TM-2</td></tr>
+<tr><td>21</td><td>The boundary is the first decision</td><td>Boundary: waste shed → gate → plant → ash cell → groundwater → town grid → descendants. Flows in and out: waste, air, water, power, money, data, hazard</td><td>One diagram shows the line, what crosses it, and what is outside on purpose</td><td>F-32, F-41, C8</td></tr>
+<tr><td>22</td><td>Behavior lives in the interfaces</td><td>Test each seam: gate-to-reactor, reactor-to-boiler, boiler-to-quench, scrubber-to-ESP, ash-to-cell, plant-to-grid</td><td>Every seam has a test and an owner, not only the parts</td><td>F-25, F-32, C5</td></tr>
+<tr><td>23</td><td>A requirement is a testable need, traced both ways</td><td>Hg below limit at the stack → stack test ID; net ≥ 150 kWe → 72 h test; leach pass → pH 4/7/10 test; 10 t/day cap → weighbridge</td><td>Trace matrix both ways, no orphans</td><td>F-24, F-34, C17</td></tr>
+<tr><td>24</td><td>Close the loop</td><td>Hg CEMS drives sorbent feed; pH drives lime; O₂ drives air; leach monitoring drives corrective action; annual ledger to the town board</td><td>Output measured, error compared, a named corrector acts</td><td>F-16, F-17, F-23, F-45</td></tr>
+<tr><td>25</td><td>Simplify first — eliminate, prevent, control, mitigate, warn</td><td>Eliminate Hg/F at the gate before adding scrubbing; one sorbent reactor instead of five stages; delete the unnecessary stage</td><td>Name the hierarchy level chosen and why the level above was rejected</td><td>F-01, F-02, C10, C17</td></tr>
+<tr><td>26</td><td>Draw the graph</td><td>The Ishikawa turned into a digraph: 12 edges and 4 loops; arrows are causal claims, not decoration</td><td>Graph on one page; every arrow is a claim someone will defend</td><td>E1–E12, all C</td></tr>
+<tr><td>27</td><td>Label every arrow</td><td>Edges carry sign, delay and mechanism: moisture → net kWh (−, minutes); gate miss → Hg (+ , hours); Cl → corrosion (+, months)</td><td>Every arrow has a sign, a lag in units, and a mechanism sentence</td><td>E1–E12</td></tr>
+<tr><td>28</td><td>Know the three roles</td><td>Confounder: season drives feed mix and weather; mediator: sorbent dose sits between gate and stack; collider: “passed the stack test” is caused by low feed Hg and high dose</td><td>Each adjusted variable named as one of the three; do not condition on the mediator; never select on the collider</td><td>E1–E12, F-01</td></tr>
+<tr><td>29</td><td>Loops: find the gain and the delay</td><td>Mercury-capture loop (sorbent → ash → disposal risk); budget loop; trust loop; delay causes dose-control overshoot</td><td>Name the dominant loop, gain sign, delay in units, and where you break it</td><td>E6, E7, C3, C11</td></tr>
+<tr><td>30</td><td>No causes in, no causes out</td><td>Mark every arrow measured / assumed / argued; the 1,000-year claims (cement life, F leach, Hg stability) are assumptions with owners and dates</td><td>Every assumption has a falsifier and a date; none is called observed</td><td>C8, C11, C12</td></tr>
+<tr><td>31</td><td>Go wide before deep — 6M, and add a bone</td><td>Eleven branches: 6M plus Gate, Ash path, Money/law, Time, AI/agentic workflow; all six filled before the 5 Whys dive</td><td>All six bones carry a sourced entry; every added bone dated</td><td>full Ishikawa</td></tr>
+<tr><td>32</td><td>Go and look — genchi genbutsu</td><td>Go to the landfill, the gate at 6 a.m., the ash pile, the night shift; watch the sorter miss a battery; dig the leach field</td><td>For every cause kept: what you saw, where, when</td><td>F-01, F-26, F-32</td></tr>
+<tr><td>33</td><td>Why until a cause you can change</td><td>Hg exceedance → feeder bridged → no level sensor → the design never required an alarm → fix: sensor + interlock + specification</td><td>Chain ends at a change you can make; name the next why out of reach</td><td>F-16, F-23</td></tr>
+<tr><td>34</td><td>Every candidate gets a status and a falsifier</td><td>Fishbone rows carry M/O/A, evidence date and test; ruled-out causes stay on the wall with the reason</td><td>Every candidate on the fishbone has an evidence date and a test</td><td>all Ishikawa</td></tr>
+<tr><td>35</td><td>The fishbone is a hypothesis tree</td><td>Convert the fishbone to a digraph; leaves carry tests; loops cross branches (gate → sorbent → ash → leach)</td><td>Every leaf carries a test or is deleted</td><td>E1–E12, F-26</td></tr>
+<tr><td>36</td><td>Value is defined by the receiver</td><td>Receiver is 2,500 residents now and their descendants: net kWh, waste service, clean water/air/soil, money kept, option value — not throughput or the vendor’s kW</td><td>Every step names the receiver and what changes for them</td><td>Step 1, F-42</td></tr>
+<tr><td>37</td><td>See the seven wastes — and the eighth</td><td>Overproduction (excess sorbent, excess ash, unused heat); waiting (permit, ash truck); transport (40-mile haul); overprocessing (metal separation that does not pay); inventory (char/sorbent piles); motion; defects (off-spec char); unused talent (operator ideas)</td><td>Every waste named has a location, an owner and a counterexample</td><td>F-27, F-28, C8, C10</td></tr>
+<tr><td>38</td><td>5S the place of work</td><td>Gate/sort station, sample station, spares, ash drums: labels, outlines, clean, standard, sustain; visual gauges; one place per tool and sample</td><td>A stranger finds the tool and sees what is out of place in five seconds</td><td>F-37, TM-4</td></tr>
+<tr><td>39</td><td>The constraint sets the rate</td><td>Bottleneck is the boiler/feed and the gas train, not the shredder; cap at 10 t/day; ash/char storage is WIP; only the bottleneck queue matters</td><td>Name the bottleneck with a number and show the change moved it</td><td>F-03, F-05, C1</td></tr>
+<tr><td>40</td><td>The fix ends in a standard or it isn’t done</td><td>Written operating standards for gate, quench, sorbent, ash; training; checklists; keyed connections; change control; re-score FMEA</td><td>Standard exists, abnormal visible in ten seconds, wrong assembly impossible</td><td>all FMEA actions</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="the-forty-on-agents-2026-pass"><a class="header" href="#the-forty-on-agents-2026-pass">The forty on agents (2026 pass)</a></h2>
+<p>What each principle demands when an LLM agent or a simulation pipeline carries the keyboard. The evidence for these guardrails is in <a href="./TownWasteToSteamAIAgents.html">AI and Agentic Engineering</a>; the scored failure modes are F-46 to F-57.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>CE #</th><th>Principle</th><th>What changes when an agent does the work</th><th>Guardrail and test</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>The counterfactual is the reference</td><td>An agent’s improvement claim needs the no-agent or previous-workflow baseline</td><td>Run the same case with the old tool or previous model version; compare</td></tr>
+<tr><td>3</td><td>Compare like with like — and count the missing</td><td>Benchmark sets differ; crashed, abandoned and refused cases vanish from success rates</td><td>Report denominators, failures and dropped cases, not only successes</td></tr>
+<tr><td>4</td><td>Effect size in units, against the noise floor</td><td>“88% success” hides n, case difficulty and token noise; model drift moves the number</td><td>Give n, spread and re-run; re-measure after a model change</td></tr>
+<tr><td>5</td><td>The reading is a system</td><td>An LLM output has error, bias, drift and a version; a converged plot is still a reading</td><td>Record model, version, prompt, temperature, seed, tool trace and cost</td></tr>
+<tr><td>6</td><td>Write the decision and the falsifier first</td><td>An agent will optimise whatever it was asked; the stop rule must exist before the prompt</td><td>Blind holdout and kill criterion written before the run</td></tr>
+<tr><td>9</td><td>The design buys the error bar</td><td>One agent run is n = 1; replicate and use a different model family as checker</td><td>Replicate the case; independent verifier agent or human</td></tr>
+<tr><td>10</td><td>The record is the experiment</td><td>Chat memory is not a record; file-mediated provenance is</td><td>Versioned configs, prompts, outputs, hashes; a stranger reconstructs the run</td></tr>
+<tr><td>14</td><td>Inject the fault on purpose</td><td>Conflict injection, corrupt tool input, bad config; does the chain catch or propagate it?</td><td>Deliberate bad instruction and bad tool input; measure detection</td></tr>
+<tr><td>16</td><td>Test to find, not to confirm</td><td>Run hidden and adversarial cases, not the vendor’s demo</td><td>Score drop is reported, not hidden</td></tr>
+<tr><td>17</td><td>Accelerate the clock</td><td>Monthly regression suite and drift test compress a year of model change into a check</td><td>Rerun the reference suite monthly and after any vendor release</td></tr>
+<tr><td>18</td><td>TAAF: the loop closes only when the fix survives a harder test</td><td>Fix the prompt or config, then rerun a harder suite; a benchmark win is not closure</td><td>Harsher case passes; mechanism of the gain written down</td></tr>
+<tr><td>19</td><td>Test to failure, then set the margin</td><td>Validation margin and budget cap chosen, not discovered</td><td>Threshold and cap set with a reason; cost per accepted result</td></tr>
+<tr><td>23</td><td>A requirement is a testable need, traced both ways</td><td>Every simulation requirement traces to a validation test; every agent action to a purpose</td><td>Requirement → case → metric trace matrix, no orphans</td></tr>
+<tr><td>24</td><td>Close the loop</td><td>Retry and reflection loops (error locator, CoT) need stop rules and a human gate</td><td>Retries capped and logged; loop cannot promote its own result</td></tr>
+<tr><td>25</td><td>Simplify first</td><td>Use the smallest model and fewest agents that pass; do not add an agent to patch a missing knowledge base</td><td>Ablation: remove a tool or agent and see what the score does</td></tr>
+<tr><td>27</td><td>Label every arrow</td><td>Label the provenance and assumptions between stages</td><td>Stage map: input → tool → output → check</td></tr>
+<tr><td>30</td><td>No causes in, no causes out</td><td>The agent’s physics assumptions and training-data biases are explicit; a benchmark is not a physical cause</td><td>Assumption ledger with owner and date; no assumed arrow called observed</td></tr>
+<tr><td>32</td><td>Go and look — genchi genbutsu</td><td>The agent cannot substitute for the gate, the pilot or the ash pile</td><td>Physically verify a sample; compare model to measured flame/pilot</td></tr>
+<tr><td>34</td><td>Every candidate gets a status and a falsifier</td><td>LLM-proposed hypotheses and contradictions enter as candidates, never as findings</td><td>Status A/O/M and test date on every one</td></tr>
+<tr><td>35</td><td>The fishbone is a hypothesis tree</td><td>The agent can widen the fishbone; every new leaf still needs a test</td><td>Count new testable candidates; delete leaves with no test</td></tr>
+<tr><td>36</td><td>Value is defined by the receiver</td><td>The agent optimises benchmark score or token efficiency, not town benefit</td><td>Objective and receiver remain human-owned and signed</td></tr>
+<tr><td>39</td><td>The constraint sets the rate</td><td>Agent speed moves the bottleneck to human verification and physical experiments</td><td>Manage the verification queue; do not mistake generation speed for progress</td></tr>
+<tr><td>40</td><td>The fix ends in a standard or it isn’t done</td><td>The prompt, model version and validation suite are part of the standard; change control applies</td><td>Revalidate on every model or prompt change; audit the record</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="the-forty-in-the-method"><a class="header" href="#the-forty-in-the-method">The forty in the method</a></h2>
+<ul>
+<li><strong>Steps 1–2 (boundary, Ishikawa):</strong> 1, 3, 21, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36.</li>
+<li><strong>Step 3 (contradictions):</strong> 7, 8, 12, 15, 19, 26, 27, 30.</li>
+<li><strong>Step 4 (FMEA):</strong> 4, 5, 6, 9, 10, 13, 14, 16, 17, 18, 19, 20, 29, 34, 37.</li>
+<li><strong>Step 5 (fix and ash decision):</strong> 2, 7, 11, 25, 28, 36, 37, 38, 39, 40.</li>
+<li><strong>Step 6 (verify):</strong> 1, 3, 4, 5, 6, 9, 10, 17, 18, 19, 23, 24, 30, 40.</li>
+</ul>
+<p><strong>Carrying the most weight in this case:</strong> 25 (eliminate at the gate), 35 (the fishbone is a hypothesis tree, not a wall ornament), 36 (the receiver is the 2,500, not the plant), 39 (the constraint is the rate), 21 (the boundary includes the ash cell and the descendants), 30 (assumptions are not observations), 40 (a fix without a standard is a rumour).</p>
+<p><strong>Every principle used is a check on the engineer. None of them is a substitute for going and looking.</strong></p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../1.Projects/TownWasteToSteamFMEA.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../1.Projects/TownWasteToSteamAIAgents.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../1.Projects/TownWasteToSteamFMEA.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../1.Projects/TownWasteToSteamAIAgents.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+        <!-- Livereload script (if served using the cli tool) -->
+        <script>
+            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
+            const socket = new WebSocket(wsAddress);
+            socket.onmessage = function (event) {
+                if (event.data === "reload") {
+                    socket.close();
+                    location.reload();
+                }
+            };
+
+            window.onbeforeunload = function() {
+                socket.close();
+            }
+        </script>
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

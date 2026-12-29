@@ -2,6 +2,13 @@
 
 - [I don't need ME!](Manifesto.md)
 
+- [The 2,500-Person Power Plant — Foundations in Practice](1.Projects/TownWasteToSteam.md)
+  - [Full Ishikawa — The Case](1.Projects/TownWasteToSteamIshikawa.md)
+  - [Contradictions and Matrix Cells — The Case](1.Projects/TownWasteToSteamContradictions.md)
+  - [FMEA — The Case](1.Projects/TownWasteToSteamFMEA.md)
+  - [40 Principles Applied — The Case](1.Projects/TownWasteToSteam40Principles.md)
+  - [AI and Agentic Engineering — The Case](1.Projects/TownWasteToSteamAIAgents.md)
+
 - [Applied Curiosity Engineering](nested/Roadmap.md)
   - [PARA Architecture](nested/Architecture.md)
     - [Projects](./1.Projects/Template.md)  

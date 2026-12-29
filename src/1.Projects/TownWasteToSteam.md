@@ -6,7 +6,9 @@
 
 **Short version for a skeptic:** read §2 (what it caught), §4 (how a multi-person, multi-agent, multi-terminal team runs it), §7 (how to test the method), §8 (the 30-day ask). The rest is the record.
 
-Evidence papers: [Full Ishikawa](./TownWasteToSteamIshikawa.md) · [Contradictions and matrix cells](./TownWasteToSteamContradictions.md) · [FMEA](./TownWasteToSteamFMEA.md) · [40 Principles Applied](./TownWasteToSteam40Principles.md) · [AI and Agentic Engineering (41-paper annotated bibliography)](./TownWasteToSteamAIAgents.md) · [40 Principles of Causal Engineering](../2.Areas/00_40Principles.md)
+Foundations: [I don't need ME!](../Manifesto.md) · [TRIZ Implementation Strategy](./TRIZ%20Strategy.md) · [Causal Engineering Data Framework](./CausalEngineeringTheoryBackgrounder.md) · [40 Principles of Causal Engineering](../2.Areas/00_40Principles.md)
+
+Evidence papers: [Full Ishikawa](./TownWasteToSteamIshikawa.md) · [Contradictions and matrix cells](./TownWasteToSteamContradictions.md) · [FMEA](./TownWasteToSteamFMEA.md) · [40 Principles Applied](./TownWasteToSteam40Principles.md) · [AI and Agentic Engineering (41-paper annotated bibliography)](./TownWasteToSteamAIAgents.md)
 
 ## Step 0 — the precondition
 

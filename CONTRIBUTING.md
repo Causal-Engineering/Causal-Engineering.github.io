@@ -10,6 +10,9 @@ This repository is the mdBook behind [causal-engineering.github.io]. The 52-week
 New writing in this repo uses the **spec format** — the shape of `drafts/03-spec.md`. It is the
 house format for manifestos, pages and position pieces here. The shape, in order:
 
+Worked example of the method in practice (with the multi-person, multi-agent, multi-terminal workflow):
+[The 2,500-Person Power Plant](src/1.Projects/TownWasteToSteam.md).
+
 1. **Title.** One blunt claim, no subtitle.
 2. **One-line kicker.** An italic line under the title that says what the thing is.
 3. **Preface: testimony.** First person, the experience that earned the right to write the rest.

@@ -16,6 +16,8 @@ The MOST IMPORTANT part of this plan is **gratitude discipline**: there are more
 
 **Companion method:** the [TRIZ Implementation Strategy](./TRIZ%20Strategy.md) papers and the [RSI Architecture Roadmap — 2027 and Beyond](./TRIZ%20RSI%20Architecture%20Roadmap.md) are the working method this curriculum feeds. The 52 weeks train the builder's hands and eyes; the TRIZ papers supply the precondition, the 40 principles, the contradiction matrix, the full Ishikawa, the multi-agent roster, the FMEA table, and the 2027+ RSI architecture. Section 7 is the crosswalk.
 
+**Worked example of the method with a multi-person, multi-agent, multi-terminal team:** [The 2,500-Person Power Plant](./TownWasteToSteam.md) · [AI and Agentic Engineering — 41-paper annotated bibliography](./TownWasteToSteamAIAgents.md).
+
 Every week has five parts: a **craft work** assignment (reading, sometimes sketching a design), a **hinge practice** (a short named attention exercise), one **concept**, one **quote**, and about four sentences of **teaching** written out so nobody has to improvise a lesson they do not feel ready to give.
 
 The material assumes the leader is not a professor and the participants are not students. It assumes a room of working engineers and curious builders, some of whom ship agents to production and are quietly worried about them. Everything below is written so those people stay for the hour and come back next week.

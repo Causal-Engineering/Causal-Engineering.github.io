@@ -2,6 +2,8 @@
 
 **Objective:** Maximize the discovery of surprises — new actionable insights and useful knowledge — by developing the discipline of applied curiosity and an engineering approach to causal inference.
 
+**Foundations worked example in practice:** [The 2,500-Person Power Plant](src/1.Projects/TownWasteToSteam.md) — the full causal-engineering method on one town's waste-to-steam plant: 11-branch Ishikawa, 28 matrix contradictions, 57-mode FMEA, 40 principles applied, the 1,000-year residue ledger, and the multi-person, multi-agent, multi-terminal workflow.
+
 ---
 
 # Part One: The Design

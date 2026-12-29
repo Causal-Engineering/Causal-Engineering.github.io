@@ -2,6 +2,8 @@
 
 *Sketch — sparse on purpose. Based on [I don't need ME!](../Manifesto.md).*
 
+Worked example: [The 2,500-Person Power Plant — Foundations in Practice](./TownWasteToSteam.md).
+
 ## Step 0 — the precondition
 
 | # | Test | If fail |

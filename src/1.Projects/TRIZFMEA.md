@@ -2,6 +2,8 @@
 
 *Paper 5 of 5 — sparse on purpose. Index: [TRIZ Implementation Strategy](./TRIZ%20Strategy.md)*
 
+Worked example: [FMEA — The 2,500-Person Power Plant (57 modes)](./TownWasteToSteamFMEA.md) · [Master case](./TownWasteToSteam.md).
+
 ## Step 0 — the precondition
 
 | # | Test | If fail |

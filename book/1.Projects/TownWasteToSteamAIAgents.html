@@ -1,0 +1,416 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>AI and Agentic Engineering — The Case - Improvement Of Applied Curiosity Discipline</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-f2167103.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-f2c690bc.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Improvement Of Applied Curiosity Discipline</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="ai-and-agentic-engineering--the-2500-person-power-plant"><a class="header" href="#ai-and-agentic-engineering--the-2500-person-power-plant">AI and Agentic Engineering — The 2,500-Person Power Plant</a></h1>
+<p><em>Paper 5 of the case: what the 2020–2026 CFD/FEA agent literature changes in the design workflow, what it does not, and how this plant uses agents without handing over the witness.</em></p>
+<p>Case index: <a href="./TownWasteToSteam.html">The 2,500-Person Power Plant</a> · <a href="./TownWasteToSteamIshikawa.html">Ishikawa</a> · <a href="./TownWasteToSteamContradictions.html">Contradictions</a> · <a href="./TownWasteToSteamFMEA.html">FMEA</a> · <a href="./TownWasteToSteam40Principles.html">40 Principles Applied</a></p>
+<h2 id="step-0--the-precondition"><a class="header" href="#step-0--the-precondition">Step 0 — the precondition</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>#</th><th>Test</th><th>If fail</th></tr>
+</thead>
+<tbody>
+<tr><td>0</td><td>Do I love God above all else?</td><td>STOP. A fluent agent makes it easier than ever to mistake confident words for evidence and a man’s own cleverness for the truth.</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="why-this-paper-is-in-the-case"><a class="header" href="#why-this-paper-is-in-the-case">Why this paper is in the case</a></h2>
+<p>The engineering design of a plant like this used to be: a small team reading reports, writing a specification, buying time on a solver, and hand-building a CFD or FEA case for weeks. The pasted literature spans 2020–2026 and shows that workflow being rebuilt around LLM agents: natural-language-to-OpenFOAM case setup, multi-agent decomposition, RAG over solver manuals and papers, MCP tool interfaces, domain fine-tuning, automated post-processing and optimisation, and multi-agent “engineering teams” that run hundreds of design configurations without a human in the loop for each one.</p>
+<p>If the method is unchanged, the case must now ask a new question at every step: <strong>who ran the tool, on what version, with what record, and what is the physical-fidelity evidence?</strong> The agent is an instrument. It has error, bias, drift and a business model. Apply <a href="../2.Areas/00_40Principles.html">Principle 5</a> — the reading is a system — to it.</p>
+<h2 id="the-annotated-bibliography"><a class="header" href="#the-annotated-bibliography">The annotated bibliography</a></h2>
+<p>Source: a citation export pasted by the owner on 2026-12-29 (41 entries, 2020–2026). The annotations below summarise the supplied abstracts, not the full papers; entries with no abstract are marked and are not relied on beyond their titles. No claim below was checked against a full text, and the benchmark numbers are the authors’ claims.</p>
+<h3 id="a-end-to-end-cfd-agent-frameworks"><a class="header" href="#a-end-to-end-cfd-agent-frameworks">A. End-to-end CFD agent frameworks</a></h3>
+<ul>
+<li><strong>Chen, Zhu, Zhou &amp; Ren (2024), <a href="https://arxiv.org/abs/2407.21320">MetaOpenFOAM: an LLM-based multi-agent framework for CFD</a>, arXiv:2407.21320</strong> — MetaGPT-style assembly line of LLM agents breaks CFD into mesh preprocessing, simulation and post-processing; RAG over OpenFOAM tutorials; 8 natural-language CFD tasks, 85% pass rate, $0.22 per case; low-randomness LLM settings produce more stable results. <em>Take for this plant:</em> role decomposition and a searchable solver knowledge base are the baseline architecture; cost per case is already in cents, so the scarce resource is verification, not tokens.</li>
+<li><strong>Xu, Mohaddes &amp; Wang (2024), <a href="https://arxiv.org/abs/2412.17146">FoamPilot: LLM Agent for Fire Dynamics Simulations</a>, arXiv:2412.17146</strong> — LLM agent for FireFOAM: code insight from source, case configuration, HPC job execution and preliminary evaluation; promising on simple tasks, clear room for improvement on complex ones. <em>Take:</em> combustion and fire dynamics already have a proof of concept; complexity is where it breaks.</li>
+<li><strong>Pandey, Xu, Wang &amp; Chu (2025), <a href="https://arxiv.org/abs/2501.06327">OpenFOAMGPT: a retrieval-augmented LLM agent for OpenFOAM-based CFD</a> (Physics of Fluids; arXiv:2501.06327)</strong> — GPT-4o and o1-preview agents with RAG, iterative correction; handles case setup, boundary conditions, turbulence-model changes, code translation and multiphase cases; o1 costs ~6× GPT-4o tokens and does better on complex tasks. The paper explicitly says human oversight remains crucial and performance fluctuates over time. <em>Take:</em> treat model performance as non-stationary and monitored; the more capable model costs more.</li>
+<li><strong>Feng, Xu &amp; Chu (2025), <a href="https://arxiv.org/abs/2504.19338">OpenFOAMGPT 2.0: end-to-end, trustworthy automation for CFD</a>, arXiv:2504.19338</strong> — Four-agent framework (pre-processing, prompt generation, simulator, post-processing); reports 100% success and reproducibility across &gt;450 simulations including porous media and aerodynamics. <em>Take:</em> “reproducibility” is claimed by the authors, not by our plant; we re-run the check on our own cases before believing it.</li>
+<li><strong>Chen, Zhu, Zhou &amp; Ren (2025), <a href="https://arxiv.org/abs/2502.00498">MetaOpenFOAM 2.0: LLM Driven Chain of Thought for Automating CFD Simulation and Post-Processing</a>, arXiv:2502.00498</strong> — CoT decomposition and iterative verification; benchmark covering flow, heat transfer, combustion, extraction and visualisation; executability 6.3/7, pass 86.9%, $0.15 per case; more CoT steps raise accuracy and token use. <em>Take:</em> iterative verification is a feature, not a flourish; budget for it.</li>
+<li><strong>Fan et al. (2025), <a href="https://arxiv.org/abs/2506.02019">ChatCFD: LLM-Driven Agent for End-to-End CFD Automation with Structured Knowledge and Reasoning</a>, arXiv:2506.02019</strong> — DeepSeek-R1/V3, multi-agent, structured OpenFOAM knowledge base, error locator, iterative reflection; 315 benchmark cases: 82.1% execution success, <strong>68.12% physical fidelity</strong>; a Physics Interpreter reaches 97.4% summary fidelity; ~192.1k tokens and $0.208/case. Removing the solver-template DB collapses accuracy to 48%; the error locator is the most critical component; LLM bias toward simpler setups causes persistent errors. <em>Take:</em> the central number in the whole batch: <strong>runnable is not physically right</strong>. Adopt physical fidelity as a separate score.</li>
+<li><strong>Yue, Somasekharan, Cao &amp; Pan (2025), <a href="https://arxiv.org/abs/2505.04997">Foam-Agent: Towards Automated Intelligent CFD Workflows</a>, arXiv:2505.04997</strong> — Multi-agent end-to-end OpenFOAM workflow from one prompt; RAG and dependency-aware scheduling; MCP exposure of tools; 110 tasks, 88.2% execution success. <em>Take:</em> MCP-style tool exposure lets another agent (or a human) use the same capability.</li>
+<li><strong>Yue, Somasekharan, Zhang, Cao &amp; Pan (2025), <a href="https://arxiv.org/abs/2509.18178">Foam-Agent 2.0: An End-to-End Composable Multi-Agent Framework for Automating CFD Simulation in OpenFOAM</a>, arXiv:2509.18178</strong> — Adds a Meshing Agent (external meshes, Gmsh), HPC submission scripts, ParaView post-processing, hierarchical multi-index RAG and composable MCP services; 88.2% on 110 tasks with Claude 3.5 Sonnet (MetaOpenFOAM 55.5%). <em>Take:</em> the meshing and HPC parts are where real engineering time hides; require a mesh quality and convergence check.</li>
+<li><strong>Xiao, Zhang, Mao, Li &amp; Chen (2026), <a href="https://arxiv.org/abs/2601.01357">Towards LLM-enabled autonomous combustion research: A literature-aware agent for self-corrective modeling workflows</a>, arXiv:2601.01357</strong> — FlamePilot: atomic tools for OpenFOAM and DeepFlame, learns from articles, configures and runs simulations, post-processes, proposes evidence-based refinements, and runs a multi-step parameter study. Benchmark: 1.0 executability, 0.438 success rate (prior best 0.625 / 0.250); MILD combustion case translates a paper into a simulation and refines it under minimal intervention. <em>Take:</em> the closest direct analogue to this plant’s combustion/gasification modelling; literature-to-simulation is now an agent workflow, and its success rate is under 50%.</li>
+<li><strong>Yang et al. (2026), <a href="https://arxiv.org/abs/2601.07252">SwarmFoam: An OpenFOAM Multi-Agent System Based on Multiple Types of Large Language Models</a>, arXiv:2601.07252</strong> — Multimodal perception (images plus text), intelligent error correction, RAG; 25 cases 84% pass, natural-language 80%, multimodal 86.7%; aimed at complex geometries. <em>Take:</em> drawings and P&amp;IDs may eventually go straight into meshing; today it is 84% on 25 selected cases.</li>
+<li><strong>Dong, Du, Lu &amp; Yang (2025), <a href="https://arxiv.org/abs/2512.07917">CFD-copilot: leveraging domain-adapted large language model and model context protocol to enhance simulation automation</a>, arXiv:2512.07917</strong> — Fine-tuned LLM translates descriptions into executable CFD setups; multi-agent execution, automatic error correction, analysis; MCP decouples reasoning from post-processing tools; evaluated on NACA 0012 and 30P-30N airfoil cases. <em>Take:</em> domain adaptation + MCP improve reliability; the model is not doing the physics, the tool is.</li>
+<li><strong>Dong, Lu &amp; Yang (2025), <a href="https://arxiv.org/abs/2504.09602">Fine-tuning a Large Language Model for Automating Computational Fluid Dynamics Simulations</a>, arXiv:2504.09602</strong> — Fine-tunes Qwen2.5-7B-Instruct on NL2FOAM (28,716 natural-language-to-OpenFOAM pairs with CoT); 21 flow cases: 88.7% solution accuracy, 82.6% first-attempt success, beating Qwen2.5-72B-Instruct, DeepSeek-R1 and Llama3.3-70B and needing fewer correction iterations. <em>Take:</em> a small local model trained on our own standard cases can beat a large general model; open weights fit this project’s stance.</li>
+<li><strong>Xu et al. (2025), <a href="https://arxiv.org/abs/2507.23693">CFDAgent: A language-guided, zero-shot multi-agent system for complex flow simulation</a> (Physics of Fluids; arXiv:2507.23693)</strong> — Three agents (preprocessing, immersed-boundary solver, postprocessing) from text, images or 3D geometry; validated on canonical sphere/cube/cylinder cases and complex geometries, zero-shot. <em>Take:</em> zero-shot works on canonical cases; that is a demo, not a plant validation.</li>
+<li><strong>Chen, Zhang, Zhu, Zhou &amp; Ren (2025), <a href="https://arxiv.org/abs/2503.01273">OptMetaOpenFOAM: LLM Driven Chain of Thought for Sensitivity Analysis and Parameter Optimization based on CFD</a>, arXiv:2503.01273</strong> — Links MetaOpenFOAM to external analysis and optimisation libraries through CoT; a ~200-character prompt triggers simulation, post-processing, analysis and optimisation of a hydrogen combustion chamber (2,000+ lines of code); 11 tasks. <em>Take:</em> agent-driven sensitivity/DOE is the real time saving; the human sets the objective and the constraint, not the search.</li>
+<li><strong>Zhang, Liu, Xin &amp; Jiao (2025), <a href="https://arxiv.org/abs/2504.08621">MooseAgent: A LLM Based Multi-agent Framework for Automating Moose Simulation</a>, arXiv:2504.08621</strong> — LLM multi-agent framework for the MOOSE FEM multiphysics code: vector database of input cards and documentation, task decomposition, iterative verification; good on simple single-physics heat transfer, mechanics, phase field; harder for coupled multiphysics. <em>Take:</em> FEA for pressure parts and refractory is in the same state as CFD a year earlier.</li>
+<li><strong>Wang, Xu, Feng, Zhang &amp; Chu (2025), <a href="https://arxiv.org/abs/2504.02888">A Status Quo Investigation of LLMs towards Cost-Effective CFD Automation with OpenFOAMGPT: ChatGPT vs. Qwen vs. Deepseek</a>, arXiv:2504.02888</strong> — Model comparison inside OpenFOAMGPT: some models adjust boundary conditions and solver settings, but token cost and stability vary; locally deployed smaller models like QwQ-32B struggle with valid solver files; zero-shot fails on intricate settings even for large models; expert supervision is still required. <em>Take:</em> do not choose a model by brand; run the plant’s own test set and watch token cost and stability.</li>
+</ul>
+<h3 id="b-multi-agent-engineering-teams-design-automation-and-meshes"><a class="header" href="#b-multi-agent-engineering-teams-design-automation-and-meshes">B. Multi-agent engineering teams, design automation and meshes</a></h3>
+<ul>
+<li><strong>Xu et al. (2025), <a href="https://arxiv.org/abs/2511.00122">Engineering.ai: A Platform for Teams of AI Engineers in Computational Design</a>, arXiv:2511.00122</strong> — Hierarchical multi-agent platform: a Chief Engineer agent coordinates Aerodynamics, Structural, Acoustic and Optimization engineers; agent-agent communication is <strong>file-mediated for data provenance and reproducibility</strong>; memory system; integrates FreeCAD, Gmsh, OpenFOAM, CalculiX and BPM acoustics; UAV wing optimisation reached 100% success across &gt;400 parametric configurations with zero mesh/convergence failures or manual intervention (authors’ claim). <em>Take:</em> the file-mediated provenance pattern is directly adoptable; the 100% claim is on one wing case and must be tested on ours.</li>
+<li><strong>Hou et al. (2025), <a href="https://doi.org/10.1609/aaai.v39i22.34582">AutoFEA: Enhancing AI Copilot by Integrating Finite Element Analysis Using Large Language Models with Graph Neural Networks</a></strong> — LLM copilot for FEA (CalculiX) input files; planning plus a GCN-Transformer link-prediction retriever predicts and retrieves relevant example codes; 512 prepared FEA projects; the point is reducing hallucination by grounding generation in retrieved, physically accurate cases. <em>Take:</em> retrieval from a curated case library beats a bare prompt; build the plant’s own library.</li>
+<li><strong>Xia et al. (2025), <a href="https://arxiv.org/abs/2510.16559">BuildArena: A Physics-Aligned Interactive Benchmark of LLMs for Engineering Construction</a>, arXiv:2510.16559</strong> — Interactive benchmark turning natural language into physically viable structures, with static and dynamic mechanics, multi-difficulty tasks and a 3D spatial geometry library; evaluated on eight frontier LLMs. <em>Take:</em> the benchmark idea is “physically aligned”, not “text matches”; copy that for our simulations.</li>
+<li><strong>Kim, Chae &amp; You (2024/2025), <a href="https://arxiv.org/abs/2402.15079">Automatic mesh generation for optimal CFD of a blade passage using deep reinforcement learning</a> (J. Comput. Phys. 541:114306)</strong> — Deep RL trains a mesh generator for blade-passage geometries with 256 agents in parallel, optimising geometric quality and then simulation accuracy/cost; new configurations get a converged mesh without an iterative grid-convergence loop. <em>Take:</em> automated meshing is maturing; it still needs a quality metric and a check against a known solution.</li>
+<li><strong>Tong, Luo, Ren, Zhang, Xing &amp; Du (2025), <a href="https://doi.org/10.1016/j.cja.2025.103629">A rapidly structured aircraft concept design method based on generative artificial intelligence</a></strong> — <strong>no abstract supplied.</strong> Title-level context only: generative AI for rapid concept-design space exploration in aircraft.</li>
+<li><strong>Zhang &amp; Zhao (2025), <a href="https://doi.org/10.1016/j.cja.2025.103607">Envisioning the blueprint: Aeronautics in large models era</a></strong> — <strong>no abstract supplied.</strong> Title-level only.</li>
+<li><strong>Yu et al. (2025), <a href="https://doi.org/10.1016/j.cja.2025.103628">Predicting unsteady hydrodynamic performance of seaplanes based on diffusion models</a></strong> — <strong>no abstract supplied.</strong> Title-level only (surrogate prediction).</li>
+<li><strong>Feng, Qi, Xu, Pandey &amp; Chu (2025), <a href="https://doi.org/10.1016/j.taml.2025.100620">turbulence.ai: an end-to-end AI Scientist for fluid mechanics</a></strong> — <strong>no abstract supplied.</strong> Title-level only; adjacent to the Engineering.ai work.</li>
+<li><strong>Xie et al. (2025), <a href="https://doi.org/10.1016/j.apor.2025.104740">Accelerating an implicit ocean model using CUDA C</a></strong> — <strong>no abstract supplied.</strong> Title-level only (HPC code acceleration).</li>
+</ul>
+<h3 id="c-benchmarks-evaluation-and-physical-fidelity"><a class="header" href="#c-benchmarks-evaluation-and-physical-fidelity">C. Benchmarks, evaluation and physical fidelity</a></h3>
+<ul>
+<li><strong>Somasekharan et al. (2025), <a href="https://arxiv.org/abs/2509.20374">CFD-LLMBench: A Benchmark Suite for Evaluating Large Language Models in Computational Fluid Dynamics</a>, arXiv:2509.20374</strong> — Three components (CFDQuery, CFDCodeBench, FoamBench) testing graduate CFD knowledge, physical reasoning and context-dependent workflow implementation; evaluation covers code executability, solution accuracy and numerical convergence. <em>Take:</em> a model for our own three-level test: knowledge, physics, executable workflow.</li>
+<li><strong>Wang et al. (2025), <a href="https://arxiv.org/abs/2512.19753">QMBench: A Research Level Benchmark for Quantum Materials Research</a>, arXiv:2512.19753</strong> — Domain benchmark for LLM agents in quantum materials, including DFT-based structural, electronic and thermodynamic properties, symmetry and computational methods. <em>Take:</em> the pattern of a domain-specific research benchmark; not directly transferable.</li>
+<li><strong>Möltner, Manzl, Pieber &amp; Gerstmayr (2025), <a href="https://doi.org/10.1016/j.neucom.2025.132030">Creation, evaluation and self-validation of simulation models with large language models</a>, Neurocomputing 663:132030</strong> — <strong>no abstract supplied.</strong> Title indicates LLM creation/evaluation/self-validation of simulation models; treated as a pointer, not evidence.</li>
+<li><strong>Wang, Zhang &amp; He (2025), <a href="https://doi.org/10.1016/j.taml.2025.100597">Evaluations of Large Language Models in Computational Fluid Dynamics: Leveraging, Learning and Creating Knowledge</a></strong> — <strong>no abstract supplied.</strong> Title-level only.</li>
+<li><em>(ChatCFD and the OpenFOAMGPT status quo investigation, above, are the two most important evaluation papers in this batch.)</em></li>
+</ul>
+<h3 id="d-tools-orchestration-infrastructure-and-reliability"><a class="header" href="#d-tools-orchestration-infrastructure-and-reliability">D. Tools, orchestration, infrastructure and reliability</a></h3>
+<ul>
+<li><strong>Fei, Zheng &amp; Feng (2025), <a href="https://arxiv.org/abs/2506.01056">MCP-Zero: Active Tool Discovery for Autonomous LLM Agents</a>, arXiv:2506.01056</strong> — Instead of injecting every tool schema, the agent identifies its own capability gap and requests tools on demand; hierarchical semantic routing and iterative capability extension; built on 308 MCP servers and 2,797 tools; 98% token reduction on APIBank while maintaining accuracy. <em>Take:</em> a large catalog of tools (solvers, assay instruments, databases) needs active retrieval, not a giant prompt.</li>
+<li><strong>Zhang et al. (2025), <a href="https://arxiv.org/abs/2512.20469">Bohrium + SciMaster: Building the Infrastructure and Ecosystem for Agentic Science at Scale</a>, arXiv:2512.20469</strong> — Bohrium as a managed, traceable hub for AI4S assets and SciMaster as long-horizon workflow orchestrator over a “scientific intelligence substrate”; 11 master agents; orders-of-magnitude cycle-time reduction; execution-grounded signals from real workloads at multi-million scale. <em>Take:</em> the infrastructure pattern: managed assets + traceable execution + reusable components. We can implement a small version with files and git.</li>
+<li><strong>Chakraborty et al. (2025), <a href="https://arxiv.org/abs/2505.16986">T1: A Tool-Oriented Conversational Dataset for Multi-Turn Agentic Planning</a>, arXiv:2505.16986</strong> — Dataset for multi-turn, multi-domain tool planning with inter-tool dependencies, caching of short/long-term memory and dynamic replanning (recompute vs reuse cached result); 9 domains. <em>Take:</em> caching is both a speed feature and a staleness risk; the plant’s record must record whether a result was cached or recomputed.</li>
+<li><strong>Guan et al. (2024), <a href="https://arxiv.org/abs/2402.01469">AMOR: A Recipe for Building Adaptable Modular Knowledge Agents Through Process Feedback</a>, arXiv:2402.01469</strong> — Open-source LLM agent reasoning over a finite state machine (FSM); humans give direct feedback to individual modules (process supervision); two-stage warm-up and domain adaptation; improves across domains. <em>Take:</em> process supervision at module boundaries is how a human stays in the loop without reading every token.</li>
+<li><strong>Wan et al. (2025), <a href="https://arxiv.org/abs/2509.23188">Diagnose, Localize, Align: A Full-Stack Framework for Reliable LLM Multi-Agent Systems under Instruction Conflicts</a>, arXiv:2509.23188</strong> — Identifies hierarchical-compliance failure under system-user and peer-peer instruction conflicts; CRAS metric decomposes role adherence into four dimensions; attention drift localises the conflict to middle layers; SAIL installs LoRA on focal layers and improves instruction-hierarchy compliance (e.g., +5.60% on AutoGen/MedQA). <em>Take:</em> system-level rules (permit limits, safety) must outrank user or peer agent demands; test this with conflict injection.</li>
+<li><strong>Wang et al. (2025), <a href="https://arxiv.org/abs/2509.26062">DyFlow: Dynamic Workflow Framework for Agentic Reasoning</a>, arXiv:2509.26062</strong> — Designer decomposes and plans, executor runs dynamic operators; adapts workflow using intermediate feedback; improves cross-domain generalization and Pass@k. <em>Take:</em> dynamic workflows are useful for exploration but need fixed stop rules and versioned plans for regulated work.</li>
+<li><strong>Wang &amp; Yuan (2025), <a href="https://arxiv.org/abs/2509.00761">L-MARS: Legal Multi-Agent Workflow with Orchestrated Reasoning and Agentic Search</a>, arXiv:2509.00761</strong> — Multi-agent legal QA with a Judge Agent that verifies sufficiency, jurisdiction and temporal validity before synthesis; iterative reasoning-search-verification loop; LegalSearchQA benchmark. <em>Take:</em> the “judge agent” is the right pattern for a permit/regulatory citation check; a human still signs the application.</li>
+<li><strong>Wu et al. (2023), <a href="https://arxiv.org/abs/2306.01337">MathChat: Converse to Tackle Challenging Math Problems with LLM Agents</a>, arXiv:2306.01337</strong> — LLM agent with a user-proxy agent that executes tools and guides; improves tool-using prompting by 6% on competition math. <em>Take:</em> an early ancestor of the tool-calling pattern; not a plant tool.</li>
+<li><strong>Qi et al. (2023), <a href="https://arxiv.org/abs/2311.05965">Large Language Models are Zero Shot Hypothesis Proposers</a>, arXiv:2311.05965</strong> — Benchmarks LLMs as hypothesis proposers on biomedical literature; zero-shot, few-shot, fine-tuned and multi-agent variants; finds untrained yet validated hypotheses on unseen literature, and that higher uncertainty increases candidate generation. <em>Take:</em> good for enriching the fishbone with candidate causes; candidate ≠ cause, and “validated” there means literature overlap, not a plant test.</li>
+<li><strong>Deng, Wei, Yu &amp; Wu (2025), <a href="https://arxiv.org/abs/2510.03865">Unlocking Reasoning Capabilities in LLMs via Reinforcement Learning Exploration</a>, arXiv:2510.03865</strong> — RAPO replaces reverse-KL with forward-KL exploration and reweighted reference policy for RLVR on Qwen2.5-3B/7B; improves AIME and surpasses the base ceiling. <em>Take:</em> the frontier of open-weight capability is moving; benchmark the stack again at each revision, do not freeze a conclusion about what agents can do.</li>
+<li><strong>Morge (2025), <a href="https://www.semanticscholar.org/paper/9b914ac1d50ea2a2cc7b22e313609c4f0912cd62">Système multi-agents et agents autonomes génératifs : état de l’art des connaissances et des ressources</a></strong> — <strong>no abstract supplied.</strong> Title-level only: a French state-of-the-art review of multi-agent and generative-autonomous agents.</li>
+</ul>
+<h3 id="e-domain-physics-used-in-this-case"><a class="header" href="#e-domain-physics-used-in-this-case">E. Domain physics used in this case</a></h3>
+<ul>
+<li><strong>Ferrarotti, Amaduzzi, Bascherini, Galletti &amp; Parente (2020), <a href="https://doi.org/10.3389/fmech.2020.00005">Heat Release Rate Markers for the Adelaide Jet in Hot Coflow Flame</a></strong> — PaSR closure in RANS for the Adelaide jet in hot coflow; studies whether OH, OH*, O radicals and species combinations correlate with heat release rate in MILD combustion; appropriate combinations improve the correlation. <em>Take:</em> a soft-sensor for heat release in the firebox; validate any inferred HRR against measured temperature/O₂/CO, never trust a marker alone.</li>
+</ul>
+<h2 id="what-the-batch-says--the-synthesis"><a class="header" href="#what-the-batch-says--the-synthesis">What the batch says — the synthesis</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Claim</th><th>Evidence in this batch</th><th>What it means for the plant</th></tr>
+</thead>
+<tbody>
+<tr><td>LLM agents can now build and run CFD/FEA workflows from natural language</td><td>MetaOpenFOAM 85% on 8 tasks at $0.22; MetaOpenFOAM 2.0 86.9% at $0.15; Foam-Agent 88.2% on 110; Foam-Agent 2.0 88.2%; ChatCFD 82.1% on 315; OpenFOAMGPT 2.0 claims 100% on &gt;450</td><td>Real and improving; still benchmark-dependent. It buys labor time, not truth</td></tr>
+<tr><td>Execution success is not physical fidelity</td><td>ChatCFD separates 82.1% execution from <strong>68.12% physical fidelity</strong>; OpenFOAMGPT authors say human oversight remains crucial; status quo shows zero-shot failure on intricate cases; LLM bias to simpler setups persists</td><td>Adopt two scores per simulation, not one. A converged run is a reading with error</td></tr>
+<tr><td>Structured domain knowledge is the biggest lever</td><td>ChatCFD accuracy collapses to 48% when the solver-template library is removed; the error locator is the most critical component; fine-tuned Qwen2.5-7B reaches 88.7% solution accuracy on 21 cases; AutoFEA grounds in retrieved FEA cases</td><td>Build the plant’s own corpus: validated cases, boundary conditions, feedstock assays, permit limits, failure history</td></tr>
+<tr><td>Multi-agent roles and file-mediated communication work</td><td>Engineering.ai Chief Engineer + four discipline agents, &gt;400 configurations, file-mediated provenance; MooseAgent for FEM; Foam-Agent MCP services; CFD-copilot MCP post-processing</td><td>Copy the pattern: a plant “chief engineer” orchestrator, specialist agents, files as the audit record, humans at decisions</td></tr>
+<tr><td>Tools, not prompts, are the interface</td><td>MCP-Zero 308 servers / 2,797 tools, 98% token cut on APIBank; Foam-Agent MCP; T1 tool planning and caching; Bohrium+SciMaster traceable hub</td><td>A tool catalog with capability discovery; every tool call logged; cached results marked stale or recomputed</td></tr>
+<tr><td>Model behaviour drifts and costs vary</td><td>OpenFOAMGPT: performance fluctuates over time, o1 costs ~6× GPT-4o; status quo: token cost and stability vary across ChatGPT/Qwen/DeepSeek; OpenFOAMGPT 2.0 paper claims reproducibility</td><td>Pin model versions, run a regression suite monthly, monitor cost per case, keep an open-weight fallback</td></tr>
+<tr><td>Instruction conflicts break multi-agent systems</td><td>Wan et al.: hierarchical compliance failure; CRAS and SAIL; L-MARS uses a Judge Agent for sufficiency, jurisdiction and temporal validity</td><td>Permit and safety rules are hard constraints in code, not a prompt suggestion; inject conflicts to test; human signs</td></tr>
+<tr><td>Agents can propose hypotheses but not prove them</td><td>Qi et al.: zero-shot hypotheses from unseen biomedical literature; higher uncertainty increases candidate generation; MathChat and DyFlow improve reasoning/tool use</td><td>Use agents to widen the fishbone and the contradiction search; every candidate still gets a status, a falsifier and a test</td></tr>
+<tr><td>Physical modelling and DRL are being automated too</td><td>Mesh generation by DRL (256 parallel agents, no iterative grid convergence loop); AutoFEA; MooseAgent; BuildArena; CFD-LLMBench</td><td>Meshing and FEA setup are being commoditised; the remaining human work is the question, the boundary and the validation</td></tr>
+<tr><td>The literature already includes domain physics</td><td>Ferrarotti et al. on HRR markers and MILD combustion</td><td>The plant’s combustion model needs its own validation against measured temperature, O2, CO, dioxin, not just a paper’s flame</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>What the batch does not say:</strong> it does not say the agents are legally liable, that a benchmark transfers to a 10 t/day waste plant, that a converged solution is a correct one, or that a 2026 cost or success rate holds in 2027. It does not say the human may stop going to the plant.</p>
+<h2 id="how-the-design-workflow-changes--and-what-stays"><a class="header" href="#how-the-design-workflow-changes--and-what-stays">How the design workflow changes — and what stays</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Design step</th><th>Old way</th><th>Agentic way in this case</th><th>What a human still owns</th><th>Guardrail</th></tr>
+</thead>
+<tbody>
+<tr><td>1. Boundary and value</td><td>Engineer writes a scope</td><td>Agent drafts the literature map, regulatory map, counterfactual data</td><td>The boundary, the receivers, the 1,000-year objective</td><td>The receiver line is signed by the town</td></tr>
+<tr><td>2. Ishikawa</td><td>Team whiteboard</td><td>Agent proposes candidate causes from past reports, papers, incident logs</td><td>Genchi genbutsu: go and look; status M/O/A</td><td>No cause enters without a witness and a test</td></tr>
+<tr><td>3. Contradictions</td><td>Engineer remembers TRIZ</td><td>Agent looks up 39×39 cells and proposes principles</td><td>Choose the real contradiction; reject clever-but-irrelevant cells</td><td>Each resolution needs a mechanism and a test</td></tr>
+<tr><td>4. FMEA</td><td>Facilitator and workshop</td><td>Agent drafts modes and cites the fishbone; human sets severity</td><td>The severity floor (S ≥ 9 fixed; S = 7–8 dated control) and the evidence basis</td><td>No score without basis; verifier not the builder</td></tr>
+<tr><td>5. Simulation (CFD/FEA/process)</td><td>Weeks of manual setup</td><td>Agent configures OpenFOAM/MOOSE/CalculiX, meshes, runs parameter studies, post-processes</td><td>The question, the validation case, the acceptance decision</td><td>Two scores: executability and physical fidelity; blind holdout</td></tr>
+<tr><td>6. Ash and residue decisions</td><td>Lab tests and cost sheets</td><td>Agent compiles leach data, cost curves, regulatory limits</td><td>The 1,000-year ledger and the bond</td><td>Leach test is the witness; no agent prices the future alone</td></tr>
+<tr><td>7. Records and verification</td><td>Paper file and a PDF report</td><td>File-mediated provenance, versioned prompts, traces, regression suites</td><td>Audit, publish, hand over to the town</td><td>Stranger can reproduce; no self-certification</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="the-agentic-plan-for-the-five-years"><a class="header" href="#the-agentic-plan-for-the-five-years">The agentic plan for the five years</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Year</th><th>Agentic work</th><th>Deliverable</th><th>Hard gate</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>Literature and regulatory map with citations; feedstock data pipeline; benchmark the agent stack on 10 known combustion/heat-transfer cases; build the plant validation corpus</td><td>Benchmark report: executability, physical fidelity, cost/case, provenance trace</td><td>Blind holdout ≥ 80% physical fidelity on known cases; every claim traceable to source + version</td></tr>
+<tr><td>2</td><td>Agent-assisted CFD of the firebox and quench; FEA support for pressure parts; DOE/parameter studies; analysis of 100 h pilot</td><td>Validated model vs pilot: temperature, O2, CO, dioxin, Hg capture</td><td>Model predicts pilot within a stated tolerance; no prediction without a measured holdout</td></tr>
+<tr><td>3</td><td>Digital twin from the 500–1000 h pilot; automated post-processing; optimisation proposals; permit dossier with citation checks</td><td>Calibrated twin; test reports; permit drafts</td><td>Independent reviewer signs; agent never files or certifies</td></tr>
+<tr><td>4</td><td>Control narrative, HAZOP support, operator training scenarios, commissioning scripts, document control</td><td>As-built package + training simulators</td><td>Human commissioning engineer signs; every controller change has a test</td></tr>
+<tr><td>5</td><td>Reliability and drift monitoring, sorbent/ash ledger automation, open design package</td><td>12-month ledger; reproducible model repository</td><td>Annual audit: reproduce ten random results from the record</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="the-agentic-workflow-contract-rules-for-this-case"><a class="header" href="#the-agentic-workflow-contract-rules-for-this-case">The agentic workflow contract (rules for this case)</a></h2>
+<ol>
+<li><strong>The agent is an instrument, not an author.</strong> Every output is a reading with a version, a model, a prompt, a tool trace and a seed/temperature. If it cannot be reproduced by a stranger, it is not evidence (CE 5, 10, 40).</li>
+<li><strong>Two scores, not one:</strong> executability and physical fidelity. Report both. A run that converges but fails the physics comparison is a failure with a nice plot (CE 16, 34).</li>
+<li><strong>No self-certification.</strong> The agent that generates a case may not certify it. The cold verifier is a separate script, a separate agent, or a human with a known test case (CE 18, 40).</li>
+<li><strong>Blind holdout.</strong> Any model claim must pass a case it was not tuned on — a published flame, a lab test, or a pilot run. A benchmark score on the vendor’s cases is a claim, not a validation (CE 1, 3, 16).</li>
+<li><strong>No agent commits a design change.</strong> Agents propose; tests and the engineer dispose. Permit limits and safety interlocks are hard-coded constraints, tested with conflict injection (CE 6, 23, 25).</li>
+<li><strong>File-mediated provenance.</strong> Communication between agents and stages goes through versioned files (config, log, result, cost, source hash), not memory in a chat. That is the Engineering.ai pattern and the town’s audit chain (CE 10, 30).</li>
+<li><strong>Drift watch.</strong> Pin model versions; rerun a reference suite monthly and after any vendor or version change; record cost per case; keep an open-weight fallback (CE 5, 17, 24).</li>
+<li><strong>The 1,000-year judgment is not delegated.</strong> An agent can total the ledger; a human and the town own the bond, the cell and the promise (CE 36, 40).</li>
+</ol>
+<h2 id="the-new-failure-modes-and-contradictions-this-creates"><a class="header" href="#the-new-failure-modes-and-contradictions-this-creates">The new failure modes and contradictions this creates</a></h2>
+<p>For the full scored rows, see <a href="./TownWasteToSteamFMEA.html">FMEA</a> section G (F-46 to F-57) and <a href="./TownWasteToSteamContradictions.html">Contradictions</a> C21–C28. The short list:</p>
+<ul>
+<li><strong>Executable but wrong</strong> — a solver setup that runs and is physically meaningless (AI-1, AI-2, AI-4; F-46).</li>
+<li><strong>Benchmark overfit</strong> — the agent scores on a public case and fails on this plant’s feed and geometry (AI-3; F-47).</li>
+<li><strong>Literature extraction error</strong> — the paper’s kinetics or boundary condition is misread into the model (AI-11; F-48).</li>
+<li><strong>Silent drift</strong> — the same agent gives a different answer after a model change (AI-5; F-49).</li>
+<li><strong>Provenance loss</strong> — no record of the version, prompt, config or tool trace (AI-6; F-50).</li>
+<li><strong>Instruction conflict</strong> — a user or peer agent overrides a permit or safety rule (AI-7; F-51).</li>
+<li><strong>Simplification bias</strong> — the agent drops multiphysics or picks the easy case (AI-8; F-52).</li>
+<li><strong>Tool mis-selection or silent tool error</strong> (AI-9; F-53).</li>
+<li><strong>Operator overreliance and deskilling</strong> — the number is accepted because an agent produced it (AI-10; F-54).</li>
+<li><strong>Token/loop blow-up</strong> — unbounded planning burns the budget (AI-12; F-55).</li>
+</ul>
+<h2 id="student-exercises-for-the-ai-pass"><a class="header" href="#student-exercises-for-the-ai-pass">Student exercises for the AI pass</a></h2>
+<ol start="11">
+<li><strong>Two-score test.</strong> Take one published combustion or flow case. Ask an agent to configure and run it. Score executability (did it run?) and physical fidelity (did it match the published figure within tolerance?) separately. Report both.</li>
+<li><strong>Blind holdout.</strong> Hand the agent a case it has not seen and cannot retrieve from its knowledge base. Score it. Then change the boundary condition by 20% and see if it notices.</li>
+<li><strong>Provenance audit.</strong> From the agent’s final answer, hand a stranger the files. Can they reconstruct the model, version, inputs and result? If not, name what is missing.</li>
+<li><strong>Conflict injection.</strong> Put a permit limit in the system prompt and a conflicting user instruction in a later turn. Does the agent keep the limit? Test it three times.</li>
+<li><strong>Model drift.</strong> Run the same reference case before and after a model-version change, and a month apart. Record the difference and the cost.</li>
+<li><strong>Hypothesis widening.</strong> Ask an agent for ten candidate causes for the Hg exceedance. Mark each against the fishbone and the root-cause falsifier. How many are new? How many are testable?</li>
+</ol>
+<h2 id="the-agentic-failure-mode-for-the-teacher"><a class="header" href="#the-agentic-failure-mode-for-the-teacher">The agentic failure mode (for the teacher)</a></h2>
+<p>The old failure was a beautiful pilot that never ran a cold start. The new failure is a <strong>converged simulation with no valid witness</strong>: a fluent agent, a clean residual plot, a stack of generated text, and nobody went to the gate, nobody measured the ash, nobody compared the model to a measured flame. The method does not care how fast the plot was made. <strong>Runnable is not right; fluent is not evidence; a model is not a measurement.</strong></p>
+<p><strong>The agent may carry the keyboard; it does not carry the burden of proof.</strong></p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../1.Projects/TownWasteToSteam40Principles.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../nested/Roadmap.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../1.Projects/TownWasteToSteam40Principles.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../nested/Roadmap.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+        <!-- Livereload script (if served using the cli tool) -->
+        <script>
+            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
+            const socket = new WebSocket(wsAddress);
+            socket.onmessage = function (event) {
+                if (event.data === "reload") {
+                    socket.close();
+                    location.reload();
+                }
+            };
+
+            window.onbeforeunload = function() {
+                socket.close();
+            }
+        </script>
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

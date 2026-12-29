@@ -2,6 +2,8 @@
 
 *A general-purpose root cause problem-solver, with its precondition on the first page.*
 
+Worked example of the full method: [The 2,500-Person Power Plant — Foundations in Practice](./1.Projects/TownWasteToSteam.md).
+
 ## Step 0 — the text
 
 > "Jesus said unto him, Thou shalt love the Lord thy God with all thy heart, and with all thy soul,
